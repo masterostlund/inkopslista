@@ -102,6 +102,24 @@ nav.tabs .badge{position:absolute;top:-6px;left:calc(50% + 6px);min-width:20px;h
 .srow .p{font-weight:600;font-size:15px;flex:none;padding-left:6px}
 .srow.done .p{color:var(--muted)}
 .srow .rm{border:0;background:transparent;color:var(--muted);font-size:24px;line-height:1;padding:8px 12px;cursor:pointer;min-height:44px}
+.hblock{margin:22px 0 6px;background:var(--surface);border:1.5px solid #B8322A;border-radius:16px;padding:6px 10px 10px}
+.hhead{padding:6px 4px 4px}
+.htitle{all:unset;box-sizing:border-box;cursor:pointer;display:flex;align-items:baseline;gap:10px;width:100%;min-height:44px;align-items:center}
+.htitle span:first-child{font-family:var(--display);font-weight:700;font-size:26px;color:#B8322A}
+.htitle small{font-size:14px;color:var(--muted);flex:1}
+.hchev{font-size:22px;color:var(--muted);padding:0 6px}
+.hcat{font-family:var(--display);font-weight:700;font-size:19px;margin:14px 4px 6px}
+.hblock .srow{background:var(--bg);border-color:transparent}
+.hblock .srow.done{background:transparent}
+.tag.small{font-size:18px;padding:2px 7px;flex:none;margin-left:6px}
+.hcmp{border-top:1px solid var(--line);font-size:14px;padding:8px 14px}
+.hrows{width:100%}
+.hline{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;padding:10px 0;border-top:1px solid var(--line)}
+.hbtns{display:flex;gap:8px}
+.heditor{display:grid;gap:10px;padding:10px 0}
+.heditor label{display:grid;gap:4px}
+.hinput{width:100%;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font-size:16px;font-family:var(--body)}
+textarea.hinput{min-height:220px;line-height:1.4}
 .sgroup{font-family:var(--display);font-weight:700;font-size:22px;margin:18px 0 8px;display:flex;justify-content:space-between;align-items:baseline}
 .sgroup small{font-family:var(--body);font-weight:500;font-size:14px;color:var(--muted)}
 .msg{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:0 0 16px}
@@ -199,6 +217,14 @@ body.locked nav.tabs, body.locked section, body.locked .status{display:none !imp
 .hitlink{text-decoration:none}
 .rsale .plink{min-width:24px;min-height:24px;font-size:15px}
 .chiplabel{margin:0 0 6px;font-size:14px;font-weight:600;color:var(--muted)}
+.exchips{margin:0 0 10px}
+.exchip{display:inline-flex;align-items:center;border:1.5px solid var(--line);border-radius:999px;background:var(--surface);overflow:hidden}
+.exchip.on{border-color:#B3261E;background:color-mix(in srgb,#B3261E 10%,var(--surface))}
+.exon{border:0;background:transparent;display:inline-flex;align-items:center;gap:8px;padding:0 6px 0 12px;min-height:40px;font-weight:600;font-size:15px;cursor:pointer;color:var(--ink)}
+.exbox-i{width:18px;height:18px;border:2px solid var(--muted);border-radius:5px;display:grid;place-items:center;flex:none}
+.exchip.on .exbox-i{background:#B3261E;border-color:#B3261E}
+.exchip.on .exbox-i::after{content:"";width:4px;height:8px;border:solid #fff;border-width:0 2px 2px 0;transform:translateY(-1px) rotate(45deg)}
+.exx{border:0;background:transparent;color:var(--muted);font-size:18px;min-width:36px;min-height:40px;cursor:pointer}
 /* Sök */
 .searchbox{width:100%;font-size:20px;padding:14px 16px;border-radius:14px;border:1.5px solid var(--line);background:var(--surface)}
 .searchbox:focus{border-color:var(--accent);outline:none}
@@ -270,7 +296,7 @@ const CATS = ["Kött & fisk", "Mejeri", "Frukt & grönt", "Skafferi", "Hushåll 
 
 function norm(s) {
   return (s || "").toLowerCase()
-    .replace(/[éèêë]/g, "e").replace(/[áàâ]/g, "a").replace(/[úùûü]/g, "u").replace(/[íìî]/g, "i").replace(/[óòô]/g, "o")
+    .replace(/[éèêë]/g, "e").replace(/[áàâ]/g, "a").replace(/[úùûü]/g, "u").replace(/[íìîï]/g, "i").replace(/[çc](?=lementin)/g, "k").replace(/[óòô]/g, "o")
     .replace(/&/g, " & ")
     .replace(/[^a-z0-9åäöæø&' ]+/g, " ")
     .replace(/\s+/g, " ").trim();
@@ -612,7 +638,7 @@ let db = null, uidv = null, profileRef = null, offersRef = null;
 let sharedOffers = false, cloudProfile = false;
 let editingId = null;
 
-function freshProfile() { return { items: defaultItems(), extras: [], excluded: [], bought: [], custom: [], home: [] }; }
+function freshProfile() { return { items: defaultItems(), extras: [], excluded: [], bought: [], custom: [], home: [], holidays: [] }; }
 profile = lsGet(LS_PROFILE) || freshProfile();
 offers = lsGet(LS_OFFERS);
 if (offers) stores = parseOffers(offers.text);
@@ -660,7 +686,7 @@ async function cloudRefresh(force) {
     else {
       const d = res.prof; cloudTime = res.time; lsSet(TIME_KEY, cloudTime);
       if (Array.isArray(d.items)) {
-        profile = Object.assign({ extras: [], excluded: [], hiddenStores: [], bought: [], custom: [], home: [], recipeHidden: [] }, d);
+        profile = Object.assign({ extras: [], excluded: [], hiddenStores: [], bought: [], custom: [], home: [], recipeHidden: [], holidays: [] }, d);
         lsSet(LS_PROFILE, profile); cloudState = "ok";
       } else { // listan är nyskapad för hand: börja med standardlistan
         profile = freshProfile();
@@ -686,7 +712,7 @@ setInterval(quietRefresh, 30000);
 // ---------- matching ----------
 // all = true: hela listan från alla butiker (Handla). Annars bara butikerna som visas under Erbjudanden.
 function computed(all) {
-  const res = matchAll(okStores(all ? stores : visibleStores()), profile.items);
+  const res = matchAll(all ? stores : visibleStores(), profile.items);
   const ex = new Set(profile.excluded || []);
   return { ...res, ex };
 }
@@ -747,15 +773,25 @@ function showProduct(o) {
 const PORK_WORDS = ["fläsk", "bacon", "skinka", "skink", "kassler", "karré", "kotlett", "korv", "salami", "chorizo", "salsiccia", "prosciutto", "pancetta", "serrano", "parmaskinka", "lardo", "isterband", "blandfärs", "grishals", "revbensspjäll", "spjäll", "pulled pork", "pork", "ister"];
 // Varianter som inte innehåller fläsk trots att ordet finns med (kycklingkorv, kalkonbacon, vegokorv, korvbröd …)
 const AVOID_SAFE = ["kyckling", "kalkon", "vego", "vegetar", "vegansk", "veggie", "halal", "fisk", "lax", "nötkött", "nötkorv", "korvbröd", "bröd", "quorn", "oumph", "sojakorv"];
-function avoidWords() { const a = profile.avoid; return a && a.on ? (a.words || []).map(w => norm(w)).filter(Boolean) : []; }
+// Varje regel: { id, name, words, on, pork }. Fläsk är en färdig regel med många ord; egna regler är ett ord, t.ex. senap.
+function excludeRules() {
+  if (!profile.exclude) {
+    const a = profile.avoid;
+    profile.exclude = [{ id: "pork", name: "Fläsk", words: (a && a.words) || PORK_WORDS.slice(), on: !!(a && a.on), pork: true }];
+  }
+  return profile.exclude;
+}
+function activeRules() { return excludeRules().filter(r => r.on); }
+function avoidWords() { return activeRules().flatMap(r => r.words.map(w => norm(w))).filter(Boolean); }
 function isAvoided(text) {
-  const ws = avoidWords(); if (!ws.length) return false;
   const t = norm(text);
-  if (!ws.some(w => t.includes(w))) return false;
-  return !AVOID_SAFE.some(x => t.includes(x));
+  return activeRules().some(r => {
+    const hit = r.words.map(w => norm(w)).filter(Boolean).some(w => t.includes(w));
+    return hit && !(r.pork && AVOID_SAFE.some(x => t.includes(x)));
+  });
 }
 let okMemo = { key: null, src: null, out: null };
-// samma butiker, men utan varor som ska undantas
+// samma butiker, men utan varor som ska undantas (används bara av recepten)
 function okStores(list) {
   const key = avoidWords().join(",");
   if (!key) return list;
@@ -763,21 +799,38 @@ function okStores(list) {
   const out = list.map(st => Object.assign({}, st, { offers: st.offers.filter(o => !isAvoided(o.name + " " + o.brand)) }));
   okMemo = { key, src: list, out }; return out;
 }
-function avoidBox() {
-  const a = profile.avoid || { on: false, words: PORK_WORDS.slice() };
-  const box = el("div", { class: "msg" });
-  const cb = el("input", { type: "checkbox", checked: !!a.on, onchange: () => {
-    profile.avoid = { on: cb.checked, words: (profile.avoid && profile.avoid.words) || PORK_WORDS.slice() };
-    okMemo = { key: null }; recipeMemo = { key: null, list: null }; persist(); renderAll();
-  } });
-  box.append(el("label", { class: "cb", style: "display:flex;gap:10px;align-items:center;font-weight:600" }, cb, "Inget fläsk"),
-    el("p", { class: "small muted", style: "margin:6px 0 0" }, "Döljer fläsk, bacon, skinka, korv och liknande i erbjudanden, sökningar och recept. Varianter av kyckling, kalkon eller vego räknas inte."));
-  if (a.on) {
-    const inp = el("input", { type: "text", value: (a.words || []).join(", "), style: "width:100%;margin-top:10px;padding:9px 11px;border-radius:9px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font-size:15px" });
-    box.append(el("label", { class: "small muted", style: "display:block;margin-top:10px" }, "Ord som räknas som fläsk (separera med komma)", inp),
+let editingPork = false;
+function excludeBox() {
+  const rules = excludeRules();
+  const changed = () => { okMemo = { key: null }; recipeMemo = { key: null, list: null }; persist(); recipeShow = 12; renderRecipes(); };
+  const inp = el("input", { class: "searchbox addbox", type: "text", placeholder: "Undanta, t.ex. senap", "aria-label": "Lägg till något att undanta i recepten", enterkeyhint: "done" });
+  const add = () => {
+    const parts = inp.value.split(",").map(t => t.trim().toLowerCase()).filter(Boolean); if (!parts.length) return;
+    for (const p of parts) if (!rules.some(r => norm(r.name) === norm(p))) rules.push({ id: uid(), name: p, words: [p], on: true });
+    changed(); setTimeout(() => { const i = $("#tab-recipes .exbox .addbox"); if (i) i.focus(); }, 0);
+  };
+  inp.addEventListener("keydown", e => { if (e.key === "Enter") add(); });
+  const chips = el("div", { class: "chips exchips" });
+  for (const r of rules) {
+    const chip = el("span", { class: "exchip" + (r.on ? " on" : "") },
+      el("button", { class: "exon", "aria-pressed": r.on ? "true" : "false", title: r.on ? "Undantas – tryck för att visa igen" : "Visas – tryck för att undanta", onclick: () => { r.on = !r.on; changed(); } },
+        el("span", { class: "exbox-i", "aria-hidden": "true" }), r.name.charAt(0).toUpperCase() + r.name.slice(1)),
+      r.pork ? el("button", { class: "exx", "aria-label": "Ändra orden för fläsk", onclick: () => { editingPork = !editingPork; renderRecipes(); } }, "…")
+             : el("button", { class: "exx", "aria-label": "Ta bort " + r.name, onclick: () => { profile.exclude = rules.filter(x => x !== r); changed(); } }, "×"));
+    chips.append(chip);
+  }
+  const box = el("div", { class: "homebox exbox" },
+    el("h2", { class: "homehead" }, "Undanta"),
+    el("p", { class: "small muted", style: "margin:0 0 8px" }, "Recept som innehåller det du bockar i visas inte. Tryck igen för att visa dem."),
+    chips,
+    el("div", { class: "addrow" }, inp, el("button", { class: "btn", onclick: add }, "Lägg till")));
+  if (editingPork) {
+    const pr = rules.find(r => r.pork);
+    const ta = el("input", { type: "text", value: pr.words.join(", "), class: "hinput", style: "margin-top:6px" });
+    box.append(el("label", { class: "small muted", style: "display:block;margin-top:10px" }, "Ord som räknas som fläsk (separera med komma)", ta),
       el("div", { class: "actions" },
-        el("button", { class: "btn small", onclick: () => { profile.avoid = { on: true, words: inp.value.split(",").map(w => w.trim()).filter(Boolean) }; okMemo = { key: null }; recipeMemo = { key: null, list: null }; persist(); renderAll(); } }, "Spara orden"),
-        el("button", { class: "btn ghost small", onclick: () => { profile.avoid = { on: true, words: PORK_WORDS.slice() }; okMemo = { key: null }; recipeMemo = { key: null, list: null }; persist(); renderAll(); } }, "Återställ")));
+        el("button", { class: "btn small", onclick: () => { pr.words = ta.value.split(",").map(w => w.trim()).filter(Boolean); editingPork = false; changed(); } }, "Spara orden"),
+        el("button", { class: "btn ghost small", onclick: () => { pr.words = PORK_WORDS.slice(); editingPork = false; changed(); } }, "Återställ")));
   }
   return box;
 }
@@ -830,7 +883,7 @@ function unitText(o) {
 function descOf(o) { return [o.brand, o.size].filter(Boolean).join(", ") || o.name; }
 function snapshot(o, item) { return { store: o.store, storeShort: o.storeShort, name: o.name, brand: o.brand, size: o.size, price: o.price, unit: o.unit, qty: o.qty, plus: o.plus, img: o.img || "", label: item ? item.name : "", itemId: item ? item.id : "" }; }
 function offerGroups() {
-  const res = matchAll(okStores(visibleStores()), profile.items);
+  const res = matchAll(visibleStores(), profile.items);
   const map = new Map();
   for (const s of res.byStore) for (const r of s.rows) {
     let g = map.get(r.item.id); if (!g) { g = { item: r.item, offers: [] }; map.set(r.item.id, g); }
@@ -926,7 +979,7 @@ function customHits(text) {
   const first = nq.split(" ")[0];
   const startQ = nq.split(" ").map(w => "^" + w).join(" "); // ordet måste börja så: mjölk ≠ kokosmjölk
   const hits = [];
-  for (const st of okStores(stores)) for (const o of st.offers) {
+  for (const st of stores) for (const o of st.offers) {
     const t = norm(o.name + " " + o.brand);
     if (termMatch(t, startQ)) hits.push({ o, rank: norm(o.name).startsWith(first) ? 0 : 1 });
   }
@@ -1079,7 +1132,7 @@ function renderRecipes() {
   const chips = el("div", { class: "chips", role: "group", "aria-label": "Tid" });
   for (const [v, t] of [[0, "Alla tider"], [20, "Max 20 min"], [30, "Max 30 min"], [45, "Max 45 min"]])
     chips.append(el("button", { class: "chip", "aria-pressed": recipeMax === v ? "true" : "false", onclick: () => { recipeMax = v; recipeShow = 12; renderRecipes(); } }, t));
-  root.prepend(homeBox());
+  root.prepend(homeBox(), excludeBox());
   // butiksfilter för recepten (eget, påverkar inte Erbjudanden eller Handla)
   const rh = new Set(profile.recipeHidden || []);
   const schips = el("div", { class: "chips", role: "group", "aria-label": "Butiker för recepten" });
@@ -1097,7 +1150,7 @@ function renderRecipes() {
   const all = buildRecipeIndex().filter(x => !recipeMax || (x.r.minutes && x.r.minutes <= recipeMax));
   root.append(el("p", { class: "small muted" }, (profile.home || []).length ? "Recepten som använder mest av det du har hemma och det som är på erbjudande kommer först. Salt, olja och liknande basvaror räknas inte." : "Recepten där flest ingredienser är på erbjudande kommer först. Salt, olja och liknande basvaror räknas inte."));
   const useful = x => x.sale.length || x.home.length;
-  if (avoidWords().length && recipes) { const hidden = recipes.length - buildRecipeIndex().length; if (hidden) root.append(el("p", { class: "small muted" }, `${hidden} recept med fläsk visas inte.`)); }
+  if (activeRules().length && recipes) { const hidden = recipes.length - buildRecipeIndex().length; if (hidden) root.append(el("p", { class: "small muted" }, `${hidden} recept visas inte (${activeRules().map(r => r.name.toLowerCase()).join(", ")}).`)); }
   if (!all.length || !useful(all[0])) { root.append(el("p", {}, (rh.size >= stores.length && stores.length ? "Inga recept använder det du har hemma" : "Inga recept har ingredienser på erbjudande" + (rh.size ? " i butikerna du valt" : " den här veckan")) + (recipeMax ? " med den tiden." : "."))); }
   const customTexts = new Set((profile.custom || []).map(c => norm(c.text)));
   const extraKeys = new Set((profile.extras || []).map(offerKey));
@@ -1166,7 +1219,9 @@ function renderShop() {
   const shopHidden = new Set(profile.shopHidden || []);
   const storeGroups = groups.filter(g => !g.custom);
   const everything = groups.flatMap(g => g.lines);
-  const totalLeft = everything.filter(l => !bought.has(l.key)).length;
+  const activeH = (profile.holidays || []).filter(h => h.active);
+  const holidayLeft = activeH.reduce((a, h) => a + h.cats.reduce((b, c) => b + c.items.filter(i => !i.done).length, 0), 0);
+  const totalLeft = everything.filter(l => !bought.has(l.key)).length + holidayLeft;
   updateBadge(totalLeft);
   const shown = groups.filter(g => g.custom || !shopHidden.has(g.full));
   const all = shown.flatMap(g => g.lines); const left = all.filter(l => !bought.has(l.key)).length;
@@ -1188,7 +1243,7 @@ function renderShop() {
     root.append(wrap);
   }
   if (all.length && !left) root.append(el("div", { class: "done-card", role: "status" }, el("span", { class: "dot" }, svgEl(SVG_CHECK.replace('stroke="currentColor"', 'stroke="#1A1600"'))), el("span", {}, el("b", {}, "Allt är handlat"), "Bra jobbat – vi ses nästa vecka.")));
-  if (!everything.length) root.append(el("div", { class: "msg", style: "margin-top:12px" }, el("p", {}, el("b", {}, "Listan är tom.")), el("p", { class: "muted" }, "Tryck + på varor under Erbjudanden, eller skriv in egna varor nedanför.")));
+  if (!everything.length && !activeH.length) root.append(el("div", { class: "msg", style: "margin-top:12px" }, el("p", {}, el("b", {}, "Listan är tom.")), el("p", { class: "muted" }, "Tryck + på varor under Erbjudanden, eller skriv in egna varor nedanför.")));
   const row = (l) => {
     const done = bought.has(l.key);
     return el("div", { class: "srow" + (done ? " done" : "") },
@@ -1210,6 +1265,7 @@ function renderShop() {
     root.append(el("h2", { class: "sgroup" }, g.short, el("small", {}, n ? n + " kvar" : "klart")));
     g.lines.slice().sort((a, b) => bought.has(a.key) - bought.has(b.key)).forEach(l => root.append(row(l)));
   }
+  for (const h of (profile.holidays || []).filter(h => h.active)) root.append(holidayBlock(h));
   root.append(el("h2", { class: "sgroup" }, "Egna varor"));
   const inp = el("input", { class: "searchbox addbox", type: "text", placeholder: "Något mer? T.ex. mjölk", "aria-label": "Lägg till egen vara", enterkeyhint: "done" });
   const add = () => { const t = inp.value.trim(); if (!t) return; profile.custom = [...(profile.custom || []), { id: Math.random().toString(36).slice(2, 9), text: t }]; persist(); renderShop(); setTimeout(() => $("#tab-shop .addbox").focus(), 0); };
@@ -1217,13 +1273,141 @@ function renderShop() {
   root.append(el("div", { class: "addrow" }, inp, el("button", { class: "btn", onclick: add }, "Lägg till")));
   const cg = groups.find(g => g.custom);
   if (cg) cg.lines.slice().sort((a, b) => bought.has(a.key) - bought.has(b.key)).forEach(l => root.append(row(l)));
-  if (everything.length) {
+  if (everything.length || activeH.length) {
     const toast = el("span", { class: "toast", role: "status" });
+    const hText = activeH.map(h => h.name.toLowerCase() + "\n" + "-".repeat(Math.max(4, h.name.length)) + "\n" + h.cats.flatMap(c => c.items.filter(i => !i.done).map(i => { const o = holidayHits(i.text).find(x => x.storeShort === i.store) || holidayHits(i.text)[0]; return i.text + (o ? ` – ${o.storeShort} ${priceTag(o)}` : ""); })).join("\n")).join("\n\n");
     root.append(el("div", { class: "actions" },
-      el("button", { class: "btn ghost small", onclick: () => copy(receiptText(shown, new Set()), toast, root) }, "Kopiera listan"),
+      el("button", { class: "btn ghost small", onclick: () => copy([receiptText(shown, new Set()), hText].filter(Boolean).join("\n\n"), toast, root) }, "Kopiera listan"),
       bought.size ? el("button", { class: "btn ghost small", onclick: () => { profile.bought = []; persist(); renderShop(); } }, "Avmarkera alla") : null,
       toast));
   }
+}
+
+// ---------- högtidslistor (jul, påsk, midsommar) ----------
+const CHECK_RE = /^[\s]*([☐☑☒✓✔□■▢◻◽⬜]|\[[ xX]?\]|[-*•–])\s*/;
+function stripDeco(line) { return line.replace(/[\u{1F300}-\u{1FAFF}\u{2600}-\u{27BF}\uFE0F]/gu, "").trim(); }
+function parseHoliday(text) {
+  const raw = (text || "").replace(/\r/g, "").split("\n").map(l => l.replace(/\s+$/, "")).filter(l => l.trim());
+  const hasBoxes = raw.some(l => CHECK_RE.test(l));
+  let title = "", cats = [], cur = null;
+  raw.forEach((l, i) => {
+    const isItem = hasBoxes ? CHECK_RE.test(l) : !/:\s*$/.test(l);
+    const t = stripDeco(l.replace(CHECK_RE, "")).replace(/:\s*$/, "").trim(); if (!t) return;
+    if (!isItem) {
+      if (i === 0 && /inköpslista|lista/i.test(t)) { title = t; return; }
+      cur = { name: t, items: [] }; cats.push(cur); return;
+    }
+    if (!cur) { cur = { name: "", items: [] }; cats.push(cur); }
+    cur.items.push({ id: uid(), text: t });
+  });
+  return { title, cats: cats.filter(c => c.items.length) };
+}
+function holidayText(h) { return h.cats.map(c => (c.name ? c.name + "\n" : "") + c.items.map(i => "☐ " + i.text).join("\n")).join("\n"); }
+function holidayQueries(text) {
+  const base = ingName(text.split(",")[0]).replace(/\b\d+\s*(sorter|st|förpackningar|burkar)\b/g, "").trim();
+  return base.split(/\s+eller\s+/).map(x => x.trim()).filter(x => x.length > 1);
+}
+function holidayHits(text) {
+  const out = []; const seen = new Set();
+  for (const q of holidayQueries(text)) {
+    const qw = norm(q).split(" ").filter(w => w.length > 1); if (!qw.length) continue;
+    const tries = [qw]; // alla ord måste finnas: "vegetariska köttbullar" ska inte ge vanliga köttbullar
+    for (const ws of tries) {
+      const hits = [];
+      for (const st of stores) for (const o of st.offers) { // högtidslistan letar i alla butiker, även fläsk
+        if (blocked(o, norm(q))) continue;
+        const ow = norm(o.name + " " + o.brand).split(" ");
+        if (ws.every(w => ow.some(x => homeWordMatch(x, w) || (x.endsWith(w) && ["kall", "varm"].includes(x.slice(0, -w.length)))))) hits.push(o); // kallrökt ~ rökt
+      }
+      if (hits.length) { hits.forEach(o => { const k = offerKey(o); if (!seen.has(k)) { seen.add(k); out.push(o); } }); break; }
+    }
+  }
+  const ups = out.map(unitPrices), allKg = ups.length && ups.every(u => u.kg), allL = ups.length && ups.every(u => u.l);
+  const key = o => { const u = unitPrices(o); return allKg ? u.kg[0] : allL ? u.l[0] : u.each; };
+  return out.sort((a, b) => key(a) - key(b));
+}
+let openHolidayItem = null, holidayCollapsed = {};
+function holidayBlock(h) {
+  const items = h.cats.flatMap(c => c.items);
+  const left = items.filter(i => !i.done).length;
+  const box = el("section", { class: "hblock", "aria-label": h.name });
+  const pct = items.length ? Math.round((items.length - left) / items.length * 100) : 0;
+  const collapsed = !!holidayCollapsed[h.id];
+  box.append(el("div", { class: "hhead" },
+    el("button", { class: "htitle", "aria-expanded": collapsed ? "false" : "true", onclick: () => { holidayCollapsed[h.id] = !collapsed; renderShop(); } },
+      el("span", {}, h.name), el("small", {}, left ? `${left} kvar av ${items.length}` : "allt klart"), el("span", { "aria-hidden": "true", class: "hchev" }, collapsed ? "+" : "–")),
+    el("div", { class: "bar" }, el("div", { style: `width:${pct}%` }))));
+  if (collapsed) return box;
+  for (const c of h.cats) {
+    if (c.name) box.append(el("h3", { class: "hcat" }, c.name));
+    c.items.slice().sort((a, b) => !!a.done - !!b.done).forEach(it => box.append(holidayRow(h, it)));
+  }
+  box.append(el("div", { class: "actions" },
+    el("button", { class: "btn ghost small", onclick: () => { if (confirm(`Klar med ${h.name.toLowerCase()}? Listan sparas till nästa gång, med alla rutor tomma.`)) { h.active = false; h.cats.forEach(c => c.items.forEach(i => { i.done = false; i.store = ""; })); persist(); renderShop(); renderItems(); } } }, `Klar med ${h.name.toLowerCase()}`)));
+  return box;
+}
+function holidayRow(h, it) {
+  const done = !!it.done;
+  const hits = done ? [] : holidayHits(it.text);
+  const o = hits.find(x => x.storeShort === it.store) || hits[0];
+  const row = el("div", { class: "srow" + (done ? " done" : "") },
+    el("button", { class: "tick", role: "checkbox", "aria-checked": done ? "true" : "false", onclick: () => { it.done = !done; persist(); renderShop(); } },
+      el("span", { class: "box", "aria-hidden": "true" }),
+      el("span", { class: "t" }, el("b", {}, it.text), o ? el("small", {}, `${o.storeShort} · ${descOf(o)}`) : null),
+      o ? el("span", { class: "tag small" }, priceTag(o)) : null),
+    o ? prodLink(o, it.text) : null);
+  if (hits.length > 1) {
+    const open = openHolidayItem === it.id;
+    row.append(el("button", { class: "ocmp hcmp", "aria-expanded": open ? "true" : "false", onclick: () => { openHolidayItem = open ? null : it.id; renderShop(); } },
+      el("span", {}, `Jämför ${hits.length} erbjudanden`), el("span", { "aria-hidden": "true" }, open ? "–" : "+")));
+    if (open) row.append(el("div", { class: "orows hrows" }, hits.map((x, i) => el("button", { class: "orow", "aria-pressed": x === o ? "true" : "false", onclick: () => { it.store = x.storeShort; persist(); renderShop(); } },
+      el("span", { class: "l" }, el("b", {}, x.storeShort + (i === 0 ? " · billigast" : "")), el("small", {}, x.name + (x.brand || x.size ? " · " + descOf(x) : ""))),
+      el("span", { class: "r" }, el("b", {}, priceTag(x)), el("small", {}, unitText(x) || " "))))));
+  }
+  return row;
+}
+function holidaysBox() {
+  const hs = profile.holidays || [];
+  const box = el("div", { class: "msg" });
+  box.append(el("h2", { class: "cat", style: "margin:0 0 6px" }, "Högtidslistor"),
+    el("p", { class: "small muted", style: "margin:0 0 10px" }, "Listor som kommer tillbaka varje år, som jul, påsk och midsommar. De visas i Handla när du har tryckt Visa i Handla, och ligger kvar tills du är klar."));
+  for (const h of hs) {
+    const n = h.cats.reduce((a, c) => a + c.items.length, 0);
+    const line = el("div", { class: "hline" },
+      el("div", {}, el("b", {}, h.name), el("div", { class: "small muted" }, `${n} varor` + (h.active ? " · visas i Handla" : ""))),
+      el("div", { class: "hbtns" },
+        el("button", { class: "btn small" + (h.active ? " ghost" : ""), onclick: () => { h.active = !h.active; persist(); renderItems(); renderShop(); } }, h.active ? "Dölj i Handla" : "Visa i Handla"),
+        el("button", { class: "btn ghost small", onclick: () => { editingHoliday = editingHoliday === h.id ? null : h.id; renderItems(); } }, "Ändra")));
+    box.append(line);
+    if (editingHoliday === h.id) box.append(holidayEditor(h));
+  }
+  if (editingHoliday === "new") box.append(holidayEditor(null));
+  else box.append(el("div", { class: "actions" }, el("button", { class: "btn small", onclick: () => { editingHoliday = "new"; renderItems(); } }, "Ny högtidslista")));
+  return box;
+}
+let editingHoliday = null;
+function holidayEditor(h) {
+  const name = el("input", { type: "text", value: h ? h.name : "", placeholder: "T.ex. Jul", class: "hinput" });
+  const ta = el("textarea", { class: "hinput", rows: "10", placeholder: "Klistra in listan här. Rubriker på egna rader, varor med ☐ framför eller en per rad.\n\nKött och chark\n☐ Prinskorv, 600 g\n☐ Julskinka, ca 400 g" }, h ? holidayText(h) : "");
+  const save = () => {
+    const p = parseHoliday(ta.value);
+    const nm = name.value.trim() || (p.title ? p.title.replace(/^inköpslista\s*/i, "").replace(/\s*\d{4}$/, "").trim() : "") || "Högtid";
+    const title = nm.charAt(0).toUpperCase() + nm.slice(1);
+    if (!p.cats.length) { alert("Hittade inga varor i listan."); return; }
+    if (h) { // behåll avbockningar och butiksval för varor som finns kvar
+      const old = new Map(h.cats.flatMap(c => c.items).map(i => [norm(i.text), i]));
+      p.cats.forEach(c => c.items.forEach(i => { const o = old.get(norm(i.text)); if (o) { i.id = o.id; i.done = o.done; i.store = o.store; } }));
+      h.name = title; h.cats = p.cats;
+    } else profile.holidays = (profile.holidays || []).concat([{ id: uid(), name: title, active: true, cats: p.cats }]);
+    editingHoliday = null; persist(); renderItems(); renderShop();
+  };
+  return el("div", { class: "heditor" },
+    el("label", { class: "small muted" }, "Namn", name),
+    el("label", { class: "small muted" }, "Varor", ta),
+    el("div", { class: "actions" },
+      el("button", { class: "btn small", onclick: save }, "Spara"),
+      el("button", { class: "btn ghost small", onclick: () => { editingHoliday = null; renderItems(); } }, "Avbryt"),
+      h ? el("button", { class: "btn ghost small danger", onclick: () => { if (confirm(`Ta bort ${h.name} för alltid?`)) { profile.holidays = profile.holidays.filter(x => x !== h); editingHoliday = null; persist(); renderItems(); renderShop(); } } }, "Ta bort listan") : null));
 }
 
 // ---------- render: search ----------
@@ -1234,7 +1418,7 @@ function renderSearch() {
   if (!offers) { box.append(el("p", { class: "muted" }, "Inga erbjudanden att söka bland just nu.")); return; }
   if (q.length < 2) { box.append(el("p", { class: "muted" }, "Skriv minst två bokstäver. Du söker bland alla erbjudanden, inte bara din lista.")); return; }
   const nq = norm(q); let total = 0;
-  const vis = okStores(visibleStores());
+  const vis = visibleStores();
   const added = new Set((profile.extras || []).map(offerKey));
   for (const s of vis) {
     const hits = s.offers.filter(o => termMatch(norm(o.name + " " + o.brand), nq));
@@ -1252,7 +1436,7 @@ function renderSearch() {
           el("button", { class: "btn ghost small", onclick: () => showProduct(o) }, "Visa varan"))));
     }
   }
-  if (!total) box.append(el("p", {}, `Inget erbjudande innehåller ”${q}” den här veckan` + (vis.length < stores.length ? " i butikerna du valt" : "") + (avoidWords().length && isAvoided(q) ? " (fläsk är undantaget under Mina varor)." : ".")));
+  if (!total) box.append(el("p", {}, `Inget erbjudande innehåller ”${q}” den här veckan` + (vis.length < stores.length ? " i butikerna du valt" : "") + "."));
 }
 function addExtra(o, btn) {
   const x = { store: o.store, storeShort: o.storeShort, name: o.name, brand: o.brand, size: o.size, price: o.price, unit: o.unit, qty: o.qty, plus: o.plus, img: o.img || "" };
@@ -1284,7 +1468,7 @@ function condText(it) {
 function renderItems() {
   const root = $("#tab-items"); root.replaceChildren();
   const lb = CLOUD_ON ? linkBox() : null; if (lb) root.append(lb);
-  root.append(avoidBox());
+  root.append(holidaysBox());
   root.append(el("p", { class: "muted small" }, "Det här är varorna du brukar köpa. Tryck på en vara för att ändra prisgräns, märke eller sökord."));
   for (const cat of CATS) {
     const list = profile.items.filter(i => (i.cat || "Övrigt") === cat);
@@ -1427,7 +1611,7 @@ const VALID_KEY = CODE ? "ink.valid." + CODE : null;
 function openStartTab() {
   if (userPickedTab) return;
   const bought = new Set(profile.bought || []);
-  const hasItems = pickedGroups().some(g => g.lines.some(l => !bought.has(l.key)));
+  const hasItems = pickedGroups().some(g => g.lines.some(l => !bought.has(l.key))) || (profile.holidays || []).some(h => h.active && h.cats.some(c => c.items.some(i => !i.done)));
   if (hasItems) showTab("shop");
 }
 })();
