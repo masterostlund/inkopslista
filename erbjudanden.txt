@@ -1,582 +1,566 @@
 # BUTIK: Willys Trollhättan
-Ansjovisfilé, original|Grebbestads|125 g|55,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/01875831-fcba-46af-e644-08d47f3c1412/thumb100p.jpeg
-Asiatisk krydda|Santa Maria|30-100 g|32,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/bfdd4b63-db31-483b-924a-f64580bd760b/thumb100p.jpeg
-Avfallspåse|Fixa|25-p|50,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/9494210f-b1e6-402c-b1d5-489ee2570128/thumb100p.jpeg
-Babyschampo/Babytvål|minstingen|250 ml|19,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/db3e6f20-8cb1-4f5d-9019-a84fb6cc57a0/thumb100p.jpeg
-Bacon, skivat, 3-p|Eldorado|360 g|26,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/3d0f0693-855a-4fbf-e06d-08d47f3c1412/thumb100p.jpeg
-Bakpulver, original/eko|Garant/Garant EKO|120-225 g|11,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/bcb80cd4-f290-4169-f843-08d562fe98c3/thumb100p.jpeg
-Barnfrukt, klämpåse, eko|Hipp|100 g|50,00||||||5|https://mpk-product-images.s3.eu-north-1.amazonaws.com/44dc8a9c-adf6-4b36-8913-dc349cb01d48/thumb100p.jpeg
-Batteri|Varta|10-p|89,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/f44b78da-6e2b-4a37-b905-8d76a96d9823/thumb100p.jpeg
-Blockchoklad|Eldorado|150-200 g|16,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/fbb5af4b-2c6c-40a3-4954-08d47f3b722d/thumb100p.jpeg
-Blodgrape|ca 290 g||15,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/c99f2393-f953-48bc-86db-09acec73fbb8/thumb100p.jpeg
-Blöja Comfort/Up&Go|Libero|20-47-p|159,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/d5f107fa-fab7-47fd-a278-e347c844045c/thumb100p.jpeg
-Braständare|2-p||24,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/b81a4ab7-c63c-48ef-bdd7-d4fe83f2780b/thumb100p.jpeg
-Brieost 60+|Président|200 g|29,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/8368b9db-6b92-420e-e878-08d47f3c1412/thumb100p.jpeg
-Buljongtärning|Knorr|10-p|26,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/3006a25c-2a1d-49fb-02af-08d4ca8f0093/thumb100p.jpeg
-Bärdryck, tranbär|Jokk|1 l|24,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/47cc4969-cd72-41e9-847b-adaed003dbb5/thumb100p.jpeg
-Caviar Tång-, röd/svart|Garant|70 g|30,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/994eab4d-cc13-4aeb-9102-8fd80ef7170f/thumb100p.jpeg
-Cheddarost|Kvibille|ca 1,4 kg|109,00|kg|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/e92a0b62-30db-4cd7-ea01-08d47f3c1412/thumb100p.jpeg
-Chokladask Guld|Anthon Berg|400 g|119,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/431be533-1daa-4926-971b-86056548e6e5/thumb100p.jpeg
-Chokladkaka Excellence|Lindt|100 g|95,00||||||3|https://mpk-product-images.s3.eu-north-1.amazonaws.com/17978b73-5248-4bf1-651e-08d47f480a49/thumb100p.jpeg
-Chokladknapp|Odense|150 g|24,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/cd51aa58-2464-4624-e1f2-08d4985afd7a/thumb100p.jpeg
-Chokladkulor Lindor|Lindt|200 g|69,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/282816dc-fec3-401e-a432-ca7ee84b9429/thumb100p.jpeg
-Chokladpåse Daim|Marabou|140-150 g|50,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/99db62af-aed7-4843-a00e-cab5ba5c4038/thumb100p.jpeg
-Dentastix|Pedigree|550-810 g|99,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/6f5ecdd4-6cd4-4302-8a8a-28cec09a9c6d/thumb100p.jpeg
-Dessertost|Président|200-250 g|29,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/8368b9db-6b92-420e-e878-08d47f3c1412/thumb100p.jpeg
-Digestivekex|McVitie's|400 g|24,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/560e543f-dab9-4df3-e199-08d47f3c1412/thumb100p.jpeg
-Dip Cheddar-|Kavli|185 g|24,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/0c066e9d-495b-454a-bccd-7892eafb64f7/thumb100p.jpeg
-Diskduk|Eldorado|10-p|21,90|frp|||||1|
+Amaryllis, snittblomma|||100,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/40cea013-743b-406d-83d3-40ae29a2b3a6/thumb300p.jpeg
+Apelsin|||14,90|kg|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/4ef74bdb-1611-4a1b-2044-08d4c51c93ea/thumb300p.jpeg
+Asiatisk krydda|Santa Maria|30-100 g|32,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/0b52fe2e-26df-4173-962c-db542af22f4a/thumb300p.jpeg
+Avfallspåse|Fixa|25-p|50,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/9494210f-b1e6-402c-b1d5-489ee2570128/thumb300p.jpeg
+Bacon, skivat, 3-p|Scan||33,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/3ad7ada8-8580-4cdb-bcb9-ae32cb7bfd70/thumb300p.jpeg
+Bakpulver, original/eko|Garant/Garant EKO|120-225 g|11,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/bcb80cd4-f290-4169-f843-08d562fe98c3/thumb300p.jpeg
+Bavaria blu, blåmögelost|Bergader|350 g|39,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/9d3796ff-3483-40a8-e909-08d47f3c1412/thumb300p.jpeg
+Blandfärs, eko|Garant EKO|500 g|59,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/3511dca3-e112-4dc5-ae93-3afcca0815e1/thumb300p.jpeg
+Blockchoklad|Eldorado|150-200 g|16,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/fbb5af4b-2c6c-40a3-4954-08d47f3b722d/thumb300p.jpeg
+Brieost|Kolibrie|500 g|49,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/1e149dbf-866c-41cd-e865-08d47f3c1412/thumb300p.jpeg
+Brysselkål i påse|400 g||9,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/0e21f517-9769-427b-73a9-08d4ac1a34ec/thumb300p.jpeg
+Buljong, eko|Garant EKO|6-p|18,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/3d23977e-16b8-4988-eabc-08d47f3c1412/thumb300p.jpeg
+Buljongtärning|Knorr|10-p|26,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/3006a25c-2a1d-49fb-02af-08d4ca8f0093/thumb300p.jpeg
+Caviar Tång-, röd/svart|Garant|70 g|30,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/994eab4d-cc13-4aeb-9102-8fd80ef7170f/thumb300p.jpeg
+Cheez/Chips|OLW|200-275 g|42,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/6f6e000f-0376-416f-f72e-08d47f3c1412/thumb300p.jpeg
+Chokladask|After Eight|400 g|59,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/e3d66c71-198f-4a45-b911-616ce04d4dfb/thumb100p.jpeg
+Chokladask Klassiker|Fazer|250 g|59,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/2a6459d6-83d0-48c6-89f5-db899fe008e9/thumb300p.jpeg
+Chokladknapp|Odense|150 g|24,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/cd51aa58-2464-4624-e1f2-08d4985afd7a/thumb300p.jpeg
+Chokladkulor Lindor|Lindt|200 g|69,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/282816dc-fec3-401e-a432-ca7ee84b9429/thumb300p.jpeg
+Chokladpåse Lindor|Lindt|200 g|69,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/6222a6b5-33ab-4701-3abd-08d4985afd7b/thumb300p.jpeg
+Citron|||10,00||||||3|https://mpk-product-images.s3.eu-north-1.amazonaws.com/000fabd9-ebc2-42cc-7024-08d4ac1a34ec/thumb300p.jpeg
+Dadlar, färska|Famous|ca 550 g|29,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/9d6aa7df-fdb6-452c-9693-670ed92e2237/thumb300p.jpeg
+Dentastix|Pedigree|550-810 g|99,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/6f5ecdd4-6cd4-4302-8a8a-28cec09a9c6d/thumb300p.jpeg
+Digestivekex|McVitie's|400 g|24,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/560e543f-dab9-4df3-e199-08d47f3c1412/thumb300p.jpeg
+Dill i flowpack|Garant|20 g|14,90|frp|||||1|
+Dip Cheddar-|Kavli|185 g|24,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/0c066e9d-495b-454a-bccd-7892eafb64f7/thumb300p.jpeg
 Energidryck, burk|Monster Energy|50 cl|26,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/390addad-d4d1-4bed-f152-08d47f3c1412/thumb100p.jpeg
-Falukorv|Garant|800 g|27,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/7da051f0-51eb-443a-5dd5-08d771a2d39f/thumb100p.jpeg
-Firre Frasig-, panerad, 4-p|Garant|480 g|44,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/603d89b3-0a1e-4b90-b3c9-16d2c9b7cf1a/thumb100p.jpeg
-Flergångsglas, plast|Fixa|6-p|24,90|frp|||||1|
+Fikon|||10,00||||||3|https://mpk-product-images.s3.eu-north-1.amazonaws.com/ab07e391-3db1-4081-2050-08d4c51c93ea/thumb300p.jpeg
 Flergångsglas, plast|Fixa|6-12-p|34,90|frp|||||1|
-Flingor|Nestlé|325-375 g|29,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/a92fe7e6-62bb-4b93-6e8e-08d535f00adf/thumb100p.jpeg
-Fläckborttagningsmedel|Vanish|500 ml, 470 g|54,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/831f908c-e146-40ab-e96a-08d47f3c1412/thumb100p.jpeg
-Fläskfilé|ca 500 g||149,00|kg|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/055f5122-2143-43a6-90dd-3da0770120b1/thumb100p.jpeg
-Fläskfärs|Garant|800 g|39,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/a5a3016c-6be2-436b-aed8-416cff72a23c/thumb100p.jpeg
-Fläskytterfilé, eko|Garant EKO|ca 800 g|139,00|kg|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/0f073d3e-e72e-4375-4923-08d47f3b722d/thumb100p.jpeg
-Frukt, konserv|Del Monte|415 g|49,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/721ad4b5-9cc8-4712-e31d-08d47f3c1412/thumb100p.jpeg
+Flergångsglas, plast|Fixa|6-p|24,90|frp|||||1|
+Fläskkarréspjäll|Garant|ca 1 kg|69,90|kg|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/39e94bf6-d3cd-4514-b2c4-3eb0a049c1a1/thumb100p.jpeg
+Frukt, konserv|Del Monte|415 g|49,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/721ad4b5-9cc8-4712-e31d-08d47f3c1412/thumb300p.jpeg
 Fryspåse|Fixa|30-40-p|28,00||||||2|
-Färdigrätt Dagens|Findus|340-400 g|85,00||||||3|https://mpk-product-images.s3.eu-north-1.amazonaws.com/23748a51-3a09-4fe3-e6e5-08d47f3c1412/thumb100p.jpeg
-Glass|Häagen-Dazs|4,6 dl|44,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/7adfbd28-cdae-49eb-b323-256e0a56d6fe/thumb100p.jpeg
-Glass, flerpack|GB Glace/Magnum/Twister|3-10-p|70,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/bd647e45-4f85-4f5b-f823-08d47f3c1412/thumb100p.jpeg
-Granola|Start!|500-750 g|64,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/c572b236-c3f4-4c45-8df1-08d47f4192ef/thumb100p.jpeg
-Gravljus|Bolsius||50,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/5723673d-b649-44fe-14ab-08d71b9dc131/thumb100p.jpeg
-Grädde Visp-, laktosfri|Valio Laktosfri|5 dl|19,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/da688d49-59e6-44d3-679d-08d47f480a49/thumb100p.jpeg
-Gräddost Familjefavoriter|Arla|400 g|39,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/8f206cd5-0639-4c77-a181-119807387f32/thumb100p.jpeg
-Grötbar|Goodies|23 g|20,00||||||3|https://mpk-product-images.s3.eu-north-1.amazonaws.com/286fd7f2-1934-459e-a193-149e6ae96a37/thumb100p.jpeg
-Hamburgare|452 g||39,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/6a58ed17-f9f6-40d4-be28-85c95f2f8065/thumb100p.jpeg
-Handdiskmedel|Yes|660 ml|39,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/7aec35ed-feec-4c9e-b8ff-3ff5c3952834/thumb100p.jpeg
-Havregott|Axa|350 g|31,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/8ea7a0ec-4226-477d-9ec9-3f47130d93c0/thumb100p.jpeg
-Havregryn|Gyllenhammars|1 kg|34,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/9e2f6993-045e-4919-4a29-08d47f3b722d/thumb100p.jpeg
-Havregryn/Rågflingor, eko|Garant EKO|750-800 g|28,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/c9d62b1b-4fbc-4a6c-a561-962dc2bdf6ef/thumb100p.jpeg
-Hundmat Paté, konserv|Smart Pets|150 g|48,00||||||5|https://mpk-product-images.s3.eu-north-1.amazonaws.com/77c6b9ef-706d-44fd-a230-a9759081e238/thumb100p.jpeg
-Hundmat, torrfoder|Doggy|4,75 kg|105,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/e070a8ce-4876-409f-a130-aa17968b9033/thumb100p.jpeg
-iKaffe, mjölkfri|Oatly|1 l|28,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/73373a0e-4752-4c55-9c8c-fa1c0a3bbab6/thumb100p.jpeg
+Färdigrätt Dagens|Findus|340-400 g|85,00||||||3|https://mpk-product-images.s3.eu-north-1.amazonaws.com/23748a51-3a09-4fe3-e6e5-08d47f3c1412/thumb300p.jpeg
+Färskost, vitlök & örter|Boursin|150 g|29,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/cfb13899-5eb6-4c7f-e979-08d47f3c1412/thumb300p.jpeg
+Getost|Soignon|125-150 g|40,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/010bfbc9-9950-4f04-aa1e-f1ff8d3c080d/thumb300p.jpeg
+Glass|Sia Glass|1,5 l|34,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/72ce25fd-e035-4937-f893-08d47f3c1412/thumb300p.jpeg
+Glass|Häagen-Dazs|4,6 dl|44,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/7adfbd28-cdae-49eb-b323-256e0a56d6fe/thumb300p.jpeg
+Granatäpple|||9,90|st|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/2686d9ed-4b1e-41ac-8a2c-38f5be5bd2a9/thumb300p.jpeg
+Granola|Start!|500-750 g|64,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/c572b236-c3f4-4c45-8df1-08d47f4192ef/thumb300p.jpeg
+Gravljus|Bolsius||50,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/5723673d-b649-44fe-14ab-08d71b9dc131/thumb300p.jpeg
+Gruyèreost|Wernerssons Ost|150 g|54,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/05f87f93-f3e1-4bdb-817d-a0d39ea5c9ef/thumb300p.jpeg
+Grötbar|Goodies|23 g|20,00||||||3|https://mpk-product-images.s3.eu-north-1.amazonaws.com/286fd7f2-1934-459e-a193-149e6ae96a37/thumb300p.jpeg
+Handdiskmedel|Yes|660 ml|39,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/7aec35ed-feec-4c9e-b8ff-3ff5c3952834/thumb300p.jpeg
+Hasselnötscreme|Nutella|350 g|68,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/3b1114c6-96e6-44bc-8c79-08d47f4192ef/thumb300p.jpeg
+Havregott|Axa|350 g|31,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/8ea7a0ec-4226-477d-9ec9-3f47130d93c0/thumb300p.jpeg
+Havregryn|Gyllenhammars|1 kg|34,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/9e2f6993-045e-4919-4a29-08d47f3b722d/thumb300p.jpeg
+Hundmat Paté, konserv|Smart Pets|150 g|48,00||||||5|https://mpk-product-images.s3.eu-north-1.amazonaws.com/77c6b9ef-706d-44fd-a230-a9759081e238/thumb300p.jpeg
+Hundmat, torrfoder|Doggy|4,75 kg|105,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/e070a8ce-4876-409f-a130-aa17968b9033/thumb300p.jpeg
+Jordnötssmör, eko|Garant EKO|350 g|27,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/308ddc3b-13b4-4069-bdf8-8fd35a0f8f66/thumb300p.jpeg
+Juice|Innocent|1,5 l|44,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/2925c0c3-0972-4acc-b2da-0b84516769da/thumb300p.jpeg
+Juice Citron-/Lime-, flaska, eko|Garant EKO|25 cl|32,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/ff1180d4-3402-4aa3-f03e-08d47f3c1412/thumb300p.jpeg
 Juledamerost|Bonalpi|ca 850 g|79,90|kg|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/43d23d6f-af92-4af9-9c7a-42119247ce05/thumb100p.jpeg
-Julefröjd m. russin, skivat|Pågen|600 g|32,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/787636b0-ecd9-4f29-f266-08d4985afd7a/thumb100p.jpeg
-Julgrupp|||99,00|frp|||||1|
-Julostkaka|Frödinge|750 g|54,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/db662ba2-4e46-4854-683c-08d531cc192d/thumb100p.jpeg
-Julprinskorv, skinnfri, laktosfri|Scan|600 g|39,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/98ff78f1-3db1-4e33-9dc8-a80875558ec0/thumb100p.jpeg
+Julkrydda i påse|Kockens|20-85 g|17,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/4ab3fac5-57ae-43ec-79f6-08d5e2d04776/thumb300p.jpeg
+Julkyckling/Julskinka, griljerad, skivad|Garant|250-300 g|39,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/4ea92ee6-2e6b-4b4f-2b0c-08d627f59e83/thumb300p.jpeg
+Julmust, original/light, 12-p|Nygårda||43,80|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/3b48c56e-2c46-47d9-b026-6aebb312b77a/thumb300p.jpeg
 Julrevbensspjäll av fläskkött, honungsmarinerad|Jojjen|ca 1,1 kg|89,90|kg|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/e6cca7a8-0e77-445d-bbcf-08d65f3f14b8/thumb100p.jpeg
-Julskinka, griljerad, skivad|Scan|150-160 g|34,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/72715300-d916-48a2-bc95-5dd0db25ccd4/thumb100p.jpeg
-Kaffe, hela bönor|Lavazza|1 kg|149,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/0e083733-1319-4c8e-8fc3-329a199a554e/thumb100p.jpeg
-Kaffe, hela bönor|Arvid Nordquist|450-500 g|76,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/dc8d7bb6-73c9-4b28-b4dc-963947202770/thumb100p.jpeg
-Kalkon, mini|Ingelsta Kalkon|ca 4,1 kg|59,90|kg|||||1|
-Kapris, små|Zeta|100 g|14,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/c023610f-f30c-42f4-d7a5-08d4985afd7a/thumb100p.jpeg
-Kattgodis|Latz|200 g|44,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/3fe071d3-74ca-4340-2ee9-08d627f59e83/thumb100p.jpeg
-Kattmat|Smart Pets|100 g|18,00||||||3|https://mpk-product-images.s3.eu-north-1.amazonaws.com/bdaac4f8-219c-4ecf-8704-2e33ee0c507f/thumb100p.jpeg
-Kattmat|Purina Gourmet|85 g|69,00||||||10|https://mpk-product-images.s3.eu-north-1.amazonaws.com/a242751f-affa-4928-e358-08d47f3c1412/thumb100p.jpeg
-Kattmat Menybox, 48-p|Mjau|4,08 kg|169,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/7cbf6f43-32fa-4266-a4a6-10eca8f4f631/thumb100p.jpeg
-Kattmat, torrfoder|Purina One|750-800 g|59,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/5c73cb60-2cc7-4920-b58e-b94648536e5d/thumb100p.jpeg
+Julservetter|Fixa|20-p|35,00||||||2|
+Kaffe|Arvid Nordquist/Zoegas|450-500 g|59,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/7970f543-9e98-4fa5-ebf7-08d47f3c1412/thumb300p.jpeg
+Kaffe|Gevalia|450 g|49,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/813132e6-8cc8-47db-9fb5-d9dfc837e87f/thumb300p.jpeg
+Kaffe, hela bönor|Lavazza|1 kg|149,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/0e083733-1319-4c8e-8fc3-329a199a554e/thumb300p.jpeg
+Kaffe, hela bönor|Arvid Nordquist|450-500 g|76,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/dc8d7bb6-73c9-4b28-b4dc-963947202770/thumb300p.jpeg
+Kapris, små|Zeta|100 g|14,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/c023610f-f30c-42f4-d7a5-08d4985afd7a/thumb300p.jpeg
+Kattgodis|Latz|200 g|44,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/3fe071d3-74ca-4340-2ee9-08d627f59e83/thumb300p.jpeg
+Kattmat|Smart Pets|100 g|18,00||||||3|https://mpk-product-images.s3.eu-north-1.amazonaws.com/afa63c01-aa99-41b3-a59f-f20e2b34d6be/thumb300p.jpeg
+Kattmat|Purina Gourmet|85 g|69,00||||||10|https://mpk-product-images.s3.eu-north-1.amazonaws.com/2a3a3852-d689-4e0f-e345-08d47f3c1412/thumb300p.jpeg
+Kattmat Menybox, 48-p|Mjau|4,08 kg|169,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/7cbf6f43-32fa-4266-a4a6-10eca8f4f631/thumb300p.jpeg
+Kattmat, torrfoder|Purina One|750-800 g|59,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/5c73cb60-2cc7-4920-b58e-b94648536e5d/thumb300p.jpeg
 Kattsand|Best Friend|10 l|74,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/6492fc4e-44b5-4b08-1e2b-08d9127407b0/thumb100p.jpeg
-Kavring, skivad|Pågen|550 g|29,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/2c750e5a-d8a9-41e7-4a59-08d47f3b722d/thumb100p.jpeg
-Kebab, färdiglagad|Schysst käk|275 g|99,00||||||3|https://mpk-product-images.s3.eu-north-1.amazonaws.com/8cd6f02f-54fc-4287-a6e1-e32350fe1534/thumb100p.jpeg
-Kebab, färdiglagad|Schysst käk|275 g|39,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/8cd6f02f-54fc-4287-a6e1-e32350fe1534/thumb100p.jpeg
-Kebabrullebröd, 6-p|Schysst käk|510 g|22,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/48f26494-bb6f-495a-8ca8-12b64c27f845/thumb100p.jpeg
-Kex, salta|Garant|150 g|24,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/0b11d16f-5026-430e-8b57-1d9817ace357/thumb100p.jpeg
-Kidneybönor, tetrapack, eko|Garant EKO|380 g|32,00||||||3|https://mpk-product-images.s3.eu-north-1.amazonaws.com/42e9489b-4da1-4234-8648-52ae3bacec57/thumb100p.jpeg
-Kiwi, gul i ask|500 g||14,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/c6c0732e-27de-4e5a-9399-413f9d84aecb/thumb100p.jpeg
-Kycklingbröstfilé|Garant|ca 850 g|109,00|kg|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/01a6ba81-ba1b-40a8-47ee-08d47f3b722d/thumb100p.jpeg
-Kycklingköttbullar|Eldorado|1 kg|39,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/b5558c8e-525b-4a2d-86c9-c27d179e0bbd/thumb100p.jpeg
-Kålrot/Palsternacka/Rotselleri|||7,90|kg|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/391a9993-93e5-4a20-8f90-5da56eefb1f9/thumb100p.jpeg
-Köttbullar Delikatess-|Scan|450 g|49,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/a2ebbbab-8f3c-46ce-8e67-08d47f4192ef/thumb100p.jpeg
-Leverpastej, skivbar|Garant|500 g|19,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/194e47e3-1b57-4d33-f8a0-08d562fe98c3/thumb100p.jpeg
-Läsk, 4-p|Coca-Cola/Fanta||89,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/f6e8bd00-7a19-4e4e-bdc7-d96ce7d0615f/thumb100p.jpeg
-Lök Röd-, picklad|Schysst käk|200 g|19,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/793792ae-b26f-42ba-86fe-9454464082f9/thumb100p.jpeg
-Lök, gul/röd i nät, eko|Garant EKO|500-600 g|14,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/ba7d3318-0f30-4a60-49ab-08d47f3b722d/thumb100p.jpeg
-Majonnäs|Hellmann's|400 g|22,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/64fd1f07-f5a2-4776-801f-3ae128423fa1/thumb100p.jpeg
-Majonnäs|Garant|500 g|19,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/2f7f2510-a002-4345-a13d-8f395136b8c3/thumb100p.jpeg
-Majspuffar|Goodies|30 g|22,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/c43384cb-ee67-4ba6-b530-c717cefcf27a/thumb100p.jpeg
-Makaroner Fullkorns-|Kungsörnen|800 g|19,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/9cb3ca4e-bcf9-48cb-f373-08d47f3c1412/thumb100p.jpeg
-Marshmallows, mini|Dazzley|150 g|15,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/eb65d3f4-e3dc-48a5-b1b6-4aac09600212/thumb100p.jpeg
-Marsipanbröd|Anthon Berg|33-40 g|20,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/84ca5d8f-7477-4b19-8c67-08d47f4192ef/thumb100p.jpeg
-Maskindisk Power/Ultimate|Finish|44-58-p|69,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/2c948ff7-bb8f-404e-8d9a-37ec6302849d/thumb100p.jpeg
-Maskindiskrengöring/Spolglans|Finish|250-400 ml|45,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/941e200a-6971-472a-e823-08d47f3c1412/thumb100p.jpeg
-Matkex, smaksatta|Göteborgs kex|70-74 g|20,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/67b05780-c9d3-42b5-97f3-4291ac58f938/thumb100p.jpeg
-Mjölk, eko|Garant EKO|1,5 l|36,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/fef1df1c-2e2c-4c37-dad9-08d4a1776a57/thumb100p.jpeg
-Måltidsdelar, veganska|Anamma|300-450 g|36,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/3e327539-4077-4bdd-ae0f-7b4c841565d6/thumb100p.jpeg
-Måltidsdelar, vegetariska|Felix|340-410 g|62,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/adc58920-cb12-43e0-c818-08d85fbb1daa/thumb100p.jpeg
-Nudlar Snabb-|Spicefield|85 g|32,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/d43c01fd-fe48-422c-a67f-5dcd34e93f14/thumb100p.jpeg
-Nudlar Ägg-|Spicefield|250 g|16,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/4c2207f6-42a2-4387-ae24-0efb71cf443f/thumb100p.jpeg
-Nötfärs|Garant|500 g|69,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/4b06e8df-36df-4d7d-6de6-08d535f00adf/thumb100p.jpeg
-Papper Hushålls-|Lambi|4-p|29,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/f08d3857-3d99-4be5-bc77-8eced2e1e9d3/thumb100p.jpeg
-Papper Hushålls-|Serla|3-p|55,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/32894046-b30f-46ad-a234-5c9efbc21c39/thumb100p.jpeg
-Papper Toalett-|Serla|18-p|89,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/d202659a-381d-4e1f-906b-08d5841bf50b/thumb100p.jpeg
-Papper Toalett- Decor|Lambi|8-p|42,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/ea79d84f-6fc7-4ea8-ab3b-6d72021a4499/thumb100p.jpeg
-Papper Tork-|Fixa|2-p|49,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/2dd2bd5f-3ed3-4249-a53d-e6a038e15d75/thumb100p.jpeg
-Paprika Spets-, röd i påse|200 g||14,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/4ac0bd59-3657-4e64-6fbb-08d4ac1a34ec/thumb100p.jpeg
-Pasta Snabb-|Kungsörnen|500 g|26,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/9bc4b879-0350-488b-85db-3f591cc6d168/thumb100p.jpeg
-Pasta, korta former|Monte Castello|500 g|18,00||||||3|https://mpk-product-images.s3.eu-north-1.amazonaws.com/bbddfa72-3d34-4c8e-f34f-08d47f3c1412/thumb100p.jpeg
+Ketchup|Heinz|0,46-1 kg|49,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/71db8b6a-c5c8-4e00-eb3d-08d47f3c1412/thumb300p.jpeg
+Kex|Göteborgs kex/OLW|70-74 g|20,00||||||2|
+Kex, salta|Garant|150 g|24,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/0b11d16f-5026-430e-8b57-1d9817ace357/thumb300p.jpeg
+Kidneybönor, tetrapack, eko|Garant EKO|380 g|32,00||||||3|https://mpk-product-images.s3.eu-north-1.amazonaws.com/42e9489b-4da1-4234-8648-52ae3bacec57/thumb300p.jpeg
+Kikärtor, eko|Garant EKO|380 g|20,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/6f293ea4-5701-4e04-d213-08d4f98bb95d/thumb300p.jpeg
+Knäckebröd Fäbod-, frön & havssalt|Leksands|530 g|32,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/9ce242d7-7d1b-4a88-49d5-08d8487d8491/thumb300p.jpeg
+Kronljus, vita|Fixa|10-p|44,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/4a33f3ef-6c5e-402d-ce9c-08d4f98bb95d/thumb300p.jpeg
+Kycklingbröstfilé|Lönneberga|620 g|79,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/74a133fe-f994-47fb-8e2d-d22a3d1b00de/thumb300p.jpeg
+Köttbullar|Garant|1 kg|39,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/2d13a7ea-cc84-4a3a-e7e6-08d47f3c1412/thumb300p.jpeg
+Köttbullar Delikatess-, små|Felix|600 g|59,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/b2dae089-76a7-4060-a2e0-465c52867afd/thumb300p.jpeg
+Köttbullar, eko|Garant EKO|300 g|32,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/2330eed1-1d4b-4b83-1e46-08d51a8d0cfe/thumb300p.jpeg
+Lammfiol m. ben, rökt|Fåddman|ca 1,6 kg|149,00|kg|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/76d1034f-1813-44f7-aa1d-e4fae828e62a/thumb300p.jpeg
+Lammgrytbitar|Qibbla Halal Kött AB|ca 2,2 kg|98,00|kg|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/fc8a7760-ea17-4d56-4995-08d47f3b722d/thumb300p.jpeg
+Lax, gravad/kallrökt, skivad|Falkenberg Seafood|300 g|69,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/6ede8854-1301-4390-0e10-08d8e8d1304c/thumb300p.jpeg
+Laxsida, rökt|Falkenberg Seafood|ca 1,2 kg|129,00|kg|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/c0901ab4-5bc4-4ed9-02ce-08d692e9ad3c/thumb300p.jpeg
+Leverpastej, ugnsbakad|Garant|200 g|22,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/795e51cb-b9db-4b03-919e-8fc565ea5dbc/thumb300p.jpeg
+Majonnäs|Garant|500 g|19,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/2f7f2510-a002-4345-a13d-8f395136b8c3/thumb300p.jpeg
+Majspuffar|Goodies|30 g|22,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/c43384cb-ee67-4ba6-b530-c717cefcf27a/thumb300p.jpeg
+Makaroner Fullkorns-|Kungsörnen|800 g|19,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/9cb3ca4e-bcf9-48cb-f373-08d47f3c1412/thumb300p.jpeg
+Margarin Bords-|Bregott|350-500 g|37,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/038214e3-1613-4549-9c3a-620c81eaa6fc/thumb300p.jpeg
+Margarin Bords-, eko/laktosfri|Bregott|500 g|47,80|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/4f263e3f-25d8-4100-84c6-cf6b2325de87/thumb300p.jpeg
+Marshmallows, mini|Dazzley|150 g|15,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/eb65d3f4-e3dc-48a5-b1b6-4aac09600212/thumb300p.jpeg
+Maskindisk Original/Platinum|Yes|51-70-p|99,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/279b5da0-8dd3-40a3-ac65-722d2393576a/thumb300p.jpeg
+Måltidsdelar, veganska|Anamma|300-450 g|36,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/3e327539-4077-4bdd-ae0f-7b4c841565d6/thumb300p.jpeg
+Måltidsdelar, vegetariska|Felix|340-410 g|62,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/adc58920-cb12-43e0-c818-08d85fbb1daa/thumb300p.jpeg
+Nudlar Snabb-|Spicefield|85 g|32,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/d43c01fd-fe48-422c-a67f-5dcd34e93f14/thumb300p.jpeg
+Nudlar Ägg-|Spicefield|250 g|16,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/4c2207f6-42a2-4387-ae24-0efb71cf443f/thumb300p.jpeg
+Nötfärs|800 g||79,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/47da3dfd-73d7-40ee-8905-b4aac473b0f7/thumb300p.jpeg
+Nötfärs av högrev|Garant|500 g|89,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/b0ccc7f4-cf11-4996-b8db-1c2028912d27/thumb300p.jpeg
+Ostbricka|Haute Fromager|210 g|74,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/d902778a-2be8-4698-9c05-1fa895aaaf59/thumb300p.jpeg
+Papper Hushålls-|Lambi|4-p|29,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/f08d3857-3d99-4be5-bc77-8eced2e1e9d3/thumb300p.jpeg
+Papper Toalett- Decor|Lambi|8-p|42,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/ea79d84f-6fc7-4ea8-ab3b-6d72021a4499/thumb300p.jpeg
+Papper Tork-|Fixa|2-p|49,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/2dd2bd5f-3ed3-4249-a53d-e6a038e15d75/thumb300p.jpeg
+Pasta Snabb-|Kungsörnen|500 g|26,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/9c974092-7ac3-4164-87f8-e9f579094b38/thumb300p.jpeg
+Pizza, 2-p|Dr. Oetker Ristorante|640-710 g|46,90|frp|||||1|
 Plastfolie/Ugns- & Grillfolie|Fixa||48,00||||||2|
-Pyttipanna Ox-, original|Findus|750 g|42,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/39a312d4-7c0c-4f1b-858b-08d85b58f678/thumb100p.jpeg
-Pyttipanna Ox-, original|Findus|750 g|119,00||||||3|https://mpk-product-images.s3.eu-north-1.amazonaws.com/39a312d4-7c0c-4f1b-858b-08d85b58f678/thumb100p.jpeg
-Päron Conference i korg|1 kg||9,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/3f995f53-4f44-475b-2059-08d4c51c93ea/thumb100p.jpeg
-Rengöringsspray|Ajax|750 ml|27,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/4d16fcfd-8658-42fc-96b5-578a8908a61d/thumb100p.jpeg
-Rengöringsspray|Cillit Bang|500 ml|24,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/eb975048-3339-40fc-bf27-6c9344f4c617/thumb100p.jpeg
-Revbensspjäll av fläskkött|Dalsjöfors Kött|ca 1,1 kg|59,90|kg|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/5d0e2be6-352c-4ab6-6d44-08d535f00adf/thumb100p.jpeg
-Ris, eko|Garant EKO|500 g|44,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/1ba2e0ee-53aa-4cb5-900f-08d7b1ab90b6/thumb100p.jpeg
-Risgröt, rullpack|Felix|500 g|24,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/d4371bde-586d-476a-ebdf-08d47f3c1412/thumb100p.jpeg
-Rostasfilé av nöt|Naturkött|ca 1,12 kg|229,00|kg|||||1|
-Räkor m. skal 100/140, frysta|Royal Greenland|400 g|39,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/1c751018-fe86-4244-8935-2b6aa35acda0/thumb100p.jpeg
-Rödbeta, skivad, inlagd|Garant|560 g|19,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/8948a9b3-7011-4b71-a3c8-5a51d0905d77/thumb100p.jpeg
-Rödbetssallad|Eldorado|1 kg|29,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/2fb39374-be53-462d-e9e8-08d47f3c1412/thumb100p.jpeg
-Rödbetssallad|Rydbergs|800 g|29,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/9066e991-e240-4201-9e44-6f943d18513d/thumb100p.jpeg
-Salladslök i knippe|100 g||15,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/51f3b919-1eed-4701-cdf3-08d561c36ad5/thumb100p.jpeg
-Senap|Johnny's|480 g|30,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/9f80ade0-a2c2-42b4-0a14-08d8c7d00274/thumb100p.jpeg
-Senap|Johnny's|500 g|17,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/d9ae8e33-e75b-4dfa-ee36-08d47f3c1412/thumb100p.jpeg
-Senap Dijon-|Grey Poupon|215 g|21,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/35c36d0f-e514-4c4a-ee2a-08d47f3c1412/thumb100p.jpeg
-Senap i tub|Slotts|220 g|11,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/e986239f-1b41-437b-532b-08d569d56bbf/thumb100p.jpeg
-Senap Sötstark- i tub, sockerfri|Slotts|220 g|15,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/36a6f448-2a54-41ac-2973-08d65f853001/thumb100p.jpeg
-Servetter|Fixa|20-p|35,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/92801d28-d68d-453a-b715-1f79bb08ec23/thumb100p.jpeg
-Sill i glas|Garant|200-220 g|9,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/40faf600-a697-419d-980d-c5fbb471ed53/thumb100p.jpeg
-Sill Inläggnings-, 5-minuters|Abba|430 g|34,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/bc3ad398-350b-41cc-89c6-e70b01f05561/thumb100p.jpeg
-Sköljmedel|Softlan|1 l|27,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/a975e6b4-b685-4fc5-8671-f260ab6e17e7/thumb100p.jpeg
-Smör, normalsaltat|Svenskt smör|500 g|39,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/31befa68-e96b-4f6a-48a7-08d47f3b722d/thumb100p.jpeg
+Potatis, fast/mjölig i påse|Garant|2 kg|19,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/31f26477-1be4-466d-6fef-08d4ac1a34ec/thumb300p.jpeg
+Prinskorv, laktosfri|Garant|900 g|54,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/e81380a2-3765-48cc-df7b-08d47f3c1412/thumb300p.jpeg
+Pulled Pork, förkokt|Tulip|400-500 g|100,00||||||3|https://mpk-product-images.s3.eu-north-1.amazonaws.com/b13b3449-14d7-4042-be8b-17753a3f5be7/thumb300p.jpeg
+Pulled Pork, förkokt|Tulip|400-500 g|39,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/b13b3449-14d7-4042-be8b-17753a3f5be7/thumb300p.jpeg
+Pålägg, skivat|Garant|80-120 g|30,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/d11e6845-c57d-4459-90fa-6b8fc0357e87/thumb300p.jpeg
+Rengöringsspray|Cillit Bang|500 ml|24,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/eb975048-3339-40fc-bf27-6c9344f4c617/thumb300p.jpeg
+Revbensspjäll av fläskkött|Dalsjöfors Kött|ca 1,1 kg|59,90|kg|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/04aa6c46-e1ea-41ab-93d9-3ec7292f82c9/thumb300p.jpeg
+Ris, eko|Garant EKO|500 g|44,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/1ba2e0ee-53aa-4cb5-900f-08d7b1ab90b6/thumb300p.jpeg
+Risgröt, rullpack|Felix|500 g|24,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/d4371bde-586d-476a-ebdf-08d47f3c1412/thumb300p.jpeg
+Räkor Ishavs- m. skal, 80/100, frysta|Garant|750 g|79,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/86fdb702-76e1-43ce-960b-1d187547d59a/thumb300p.jpeg
+Räkor m. skal 100/140, frysta|Royal Greenland|400 g|39,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/1c751018-fe86-4244-8935-2b6aa35acda0/thumb300p.jpeg
+Rödbeta i påse, förkokt, eko|Garant EKO|500 g|9,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/2c4fbc0a-00f9-4da6-6fdd-08d4ac1a34ec/thumb300p.jpeg
+Rödbeta, skivad, inlagd|Garant|560 g|19,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/8948a9b3-7011-4b71-a3c8-5a51d0905d77/thumb300p.jpeg
+Rödbetssallad|Rydbergs|800 g|29,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/df74daac-465a-4c75-b536-f74ed440879d/thumb300p.jpeg
+Rödkål|||9,90|kg|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/90c754d9-422d-49a0-c62e-08d4c3af03c6/thumb300p.jpeg
+Senap|Johnny's|480 g|30,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/9f80ade0-a2c2-42b4-0a14-08d8c7d00274/thumb300p.jpeg
+Senap|Johnny's|500 g|17,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/d9ae8e33-e75b-4dfa-ee36-08d47f3c1412/thumb300p.jpeg
+Senap Dijon-|Grey Poupon|215 g|21,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/35c36d0f-e514-4c4a-ee2a-08d47f3c1412/thumb300p.jpeg
+Servetter|Fixa|20-p|35,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/92801d28-d68d-453a-b715-1f79bb08ec23/thumb300p.jpeg
+Sill i småglas|Abba|220-245 g|14,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/c200fc9b-a20d-470b-89c9-9f6692bff7f9/thumb300p.jpeg
+Sill i storglas|Garant|550 g|19,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/6b93654d-935d-417d-8f07-2e6faef89a95/thumb300p.jpeg
 Smörgåsgurka, skivad, inlagd|Garant|560 g|18,83|frp|||||1|
-Snabbkaffe, original|Nescafé|250 g|74,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/0e88d9f1-b0ed-4a0a-bf7b-341b50fdd5e5/thumb100p.jpeg
-Soppa, tetrapack|Kelda|5 dl|40,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/4215ca9b-ee2e-40bf-b237-b30a1303a6c2/thumb100p.jpeg
-Spareribs av fläskkött, förkokt|Tulip|500 g|59,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/55219c5f-0516-4224-a9a4-037ea56464e2/thumb100p.jpeg
-Ströbröd|Eldorado|400 g|11,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/bc2ebf37-f5f2-4210-8faa-08d55e413998/thumb100p.jpeg
-Ströbröd, eko|Garant EKO|400 g|16,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/aef86903-0eb4-439c-48b2-08d47f3b722d/thumb100p.jpeg
-Sås Hovmästar-, klassisk, burk|Garant|2 dl|12,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/88048199-18bf-4b54-eae5-08d47f3c1412/thumb100p.jpeg
-Sås Kebab-|Schysst käk|2,5 dl|40,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/eea033d8-cbeb-47ea-88aa-c0b58bd89ea2/thumb100p.jpeg
-Sås Rom-, klassisk, burk|Garant|2 dl|17,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/62820815-0c7f-482b-9cd0-fa47b9d1c98f/thumb100p.jpeg
-Tacosås|Garant|230 g|32,00||||||3|https://mpk-product-images.s3.eu-north-1.amazonaws.com/332bafc7-5a93-48e1-9450-f6154efbb17a/thumb100p.jpeg
-Tepåse|Clipper|20-p|49,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/c18fb0cb-a20e-40e2-0c6e-08d8c7d00274/thumb100p.jpeg
-Toalettrengöring Block|WC Bref|2-p|48,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/0b5123cd-8328-4a38-b0fc-08d58b155a6b/thumb100p.jpeg
-Tomat Babyplommon- i ask|250 g||14,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/8f4c2b76-a696-48df-2863-08d665916b21/thumb100p.jpeg
-Tonfisk, konserv|Garant|160 g|34,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/af41f2c6-6798-490c-8605-4b5a1d3fd93f/thumb100p.jpeg
-Tortilla Majs-|El Taco Truck|250 g|19,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/108406ae-3932-4778-8b88-86742ea3cf26/thumb100p.jpeg
-Tortilla Soft-, fullkorn, 8-p|Garant|320 g|33,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/3471423d-62d5-41fa-f0be-08d47f3c1412/thumb100p.jpeg
-Tuggummi|Extra|67-84 g|29,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/78bb6c25-0079-4c32-f8d0-08d47f3c1412/thumb100p.jpeg
-Tulpaner|7-p||59,90|frp|||||1|
-Tvättmedel, flytande|A+|760-920 ml|65,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/7805f62f-7218-4ea0-155d-08d71b9dc131/thumb100p.jpeg
-Tvättmedel, flytande|Via|1,76 l|84,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/60a73662-c514-467e-83c1-ba486b1de4fc/thumb100p.jpeg
-Vanillinsocker|Garant|140 g|7,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/c46ee3f1-e2b3-4d03-f844-08d562fe98c3/thumb100p.jpeg
-Våtservetter Baby-|minstingen|64-p|38,00||||||3|https://mpk-product-images.s3.eu-north-1.amazonaws.com/614d563a-89cc-456d-8b85-b2a609753c69/thumb100p.jpeg
-Vörtbröd, skivat|Östras bröd|700 g|24,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/436a7401-6816-4516-f479-08d752490d14/thumb100p.jpeg
-Yoghurt Mild-, vanilj|Garant|1 kg|32,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/9e8e013d-5c65-4ebe-0041-08d7c7acd40d/thumb100p.jpeg
-Ägg|Garant|10-p|17,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/875aa8a3-e0c5-4eb3-8973-aa7641bb2489/thumb100p.jpeg
-Äraost, lagrad|Allerum|670 g|59,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/8124d2ab-fd13-400c-b28e-0a938d53487c/thumb100p.jpeg
-Öl, alkoholfri, flaska|Mariestads/Melleruds|33 cl|28,00||||||3|https://mpk-product-images.s3.eu-north-1.amazonaws.com/c955a418-e49a-4ec4-f24e-08d47f3c1412/thumb100p.jpeg
+Snabbkaffe, eko|Garant EKO|150 g|66,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/d7f38b77-90c3-4562-ec77-08d47f3c1412/thumb300p.jpeg
+Snabbkaffe, original|Nescafé|250 g|74,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/0e88d9f1-b0ed-4a0a-bf7b-341b50fdd5e5/thumb300p.jpeg
+Ströbröd|Eldorado|400 g|11,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/bc2ebf37-f5f2-4210-8faa-08d55e413998/thumb300p.jpeg
+Ströbröd, eko|Garant EKO|400 g|16,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/aef86903-0eb4-439c-48b2-08d47f3b722d/thumb300p.jpeg
+Tacosås|Garant|230 g|32,00||||||3|https://mpk-product-images.s3.eu-north-1.amazonaws.com/98b30ec3-3347-4441-ba75-1b43d6831bf2/thumb300p.jpeg
+Tepåse, eko|Clipper|20-p|49,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/c18fb0cb-a20e-40e2-0c6e-08d8c7d00274/thumb300p.jpeg
+Tonfisk, konserv|Garant|160 g|34,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/af41f2c6-6798-490c-8605-4b5a1d3fd93f/thumb300p.jpeg
+Tortilla Majs-|El Taco Truck|250 g|19,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/108406ae-3932-4778-8b88-86742ea3cf26/thumb300p.jpeg
+Tortilla Soft-, fullkorn, 8-p|Garant|320 g|33,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/3471423d-62d5-41fa-f0be-08d47f3c1412/thumb300p.jpeg
+Tunnbröd Abisko/Sarek, mjölkfri|Polarbröd|405-422 g|20,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/237f8de3-8a1c-412a-af03-e6f4d6494fa9/thumb300p.jpeg
+Tvättmedel, flytande|Via|1,76 l|84,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/60a73662-c514-467e-83c1-ba486b1de4fc/thumb300p.jpeg
+Vanillinsocker|Garant|140 g|7,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/c46ee3f1-e2b3-4d03-f844-08d562fe98c3/thumb300p.jpeg
+Vetemjöl|Garant|2 kg|13,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/7fb33bd9-5ecf-4e7e-f847-08d562fe98c3/thumb300p.jpeg
+Vetemjöl, eko|Garant EKO|2 kg|19,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/107f393e-5337-46e0-8bd2-9e6226ba455c/thumb300p.jpeg
+Vildsvinsfärs|Åke P|ca 500 g|119,00|kg|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/e06f1616-63a0-4fc7-29b3-08d627f59e83/thumb300p.jpeg
+Våffelmix Kejsar-|Kungsörnen|400 g|12,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/b071b9c9-6abf-4e56-4925-08d47f3b722d/thumb300p.jpeg
+Våtservetter Baby-|minstingen|64-p|38,00||||||3|https://mpk-product-images.s3.eu-north-1.amazonaws.com/614d563a-89cc-456d-8b85-b2a609753c69/thumb300p.jpeg
+Vörtbröd utan russin, skivat|Pågen|500 g|24,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/6ec24027-542c-4fdf-79cc-08d481d05088/thumb300p.jpeg
+Vörtbröd, skivat|Östras bröd|700 g|24,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/436a7401-6816-4516-f479-08d752490d14/thumb300p.jpeg
+Yoghurt Turkisk-|Salakis|1 kg|26,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/6adc4d8a-d6f4-4f0e-47f1-08d47f3b722d/thumb300p.jpeg
+Ädelost|Kvibille|140 g|48,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/22452f5d-2d29-4272-e8a2-08d47f3c1412/thumb300p.jpeg
+Äpple|||19,90|kg|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/0fd2b249-2bd8-493b-1193-08d4985afd7b/thumb300p.jpeg
+Öl, alkoholfri, flaska|Mariestads/Melleruds|33 cl|28,00||||||3|https://mpk-product-images.s3.eu-north-1.amazonaws.com/c955a418-e49a-4ec4-f24e-08d47f3c1412/thumb300p.jpeg
 # BUTIK: Lidl Trollhättan
-Abiskoost/Höga Kustenost, lagrad|Norrmejerier|470 g|49,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/d20a9515-b904-423c-9014-75a083884383/thumb100p.jpeg
-Amaryllis, 2-stänglad i kruka|||59,90|frp|||||1|https://mpk-campaign-images.s3.eu-north-1.amazonaws.com/febde4b4-3c43-43e8-a61b-44645e2905fa/thumb100p.jpeg
-Anka, stekt|Chef Select|320 g|89,90|frp|||||1|https://mpk-campaign-images.s3.eu-north-1.amazonaws.com/349e17b7-77e7-4c7e-b054-38a21acad9c0/thumb100p.jpeg
-Ansjovisfilé, konserv|Nautica|125 g|25,90|frp|||||1|https://mpk-campaign-images.s3.eu-north-1.amazonaws.com/80b8ed6d-68e4-466e-8040-cc6ae759e733/thumb100p.jpeg
-Avfallspåse|Purio|50-p|22,00||||||2|https://mpk-campaign-images.s3.eu-north-1.amazonaws.com/28c0ec97-ea5b-4606-8dee-3e4ace2f86de/thumb100p.jpeg
-Avokado i nät|700 g||24,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/91d3a6c0-df9d-4f01-8444-a2472679e707/thumb100p.jpeg
-Banan|||14,90|kg|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/3efa9539-466b-4ca0-818f-a642c38e538d/thumb100p.jpeg
-Blöja Comfort/Up & Go|Libero|24-43-p|79,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/d5f107fa-fab7-47fd-a278-e347c844045c/thumb100p.jpeg
-Bondbröd|Butiksbakat|600 g|20,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/2dfe8f68-1f59-487c-545a-08d4985afd7b/thumb100p.jpeg
-Brysselkål/Grönkål, hackad|Findus|500-550 g|19,90|frp|||||1|https://mpk-campaign-images.s3.eu-north-1.amazonaws.com/4cd5313e-426c-470b-aaaa-7b09144ac63e/thumb100p.jpeg
-Brödpinnar|DeLuxe|250 g|19,90|frp|||||1|https://mpk-campaign-images.s3.eu-north-1.amazonaws.com/cddbf22e-5a14-41d7-9158-b56ba804c2b0/thumb100p.jpeg
-Chips Lant-, saltade, grytfriterade|Svenska Lantchips|350 g|29,90|frp|||||1|https://mpk-campaign-images.s3.eu-north-1.amazonaws.com/76a08991-60fc-4117-8ef3-698d4f812b1b/thumb100p.jpeg
-Chokladpralin Treats|Anthon Berg|112 g|29,90|frp|||||1|https://mpk-campaign-images.s3.eu-north-1.amazonaws.com/754aa217-002e-4fe5-b551-eac76c8bb0ee/thumb100p.jpeg
-Clementin|1 kg||19,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/fc86b185-dd50-4dcd-a9a1-8c73828e5bff/thumb100p.jpeg
-Clementin i låda|2|3 kg|49,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/fc86b185-dd50-4dcd-a9a1-8c73828e5bff/thumb100p.jpeg
-Dammsugare 2-i-1|Silvercrest||1749,00|frp|||||1|
-Dammsugare 2-i-1|Silvercrest||399,00|frp|||||1|
-Dammsugare Kvalster-|Silvercrest||399,00|frp|||||1|
-Doftljus i glas|Livarno Home||39,90|frp|||||1|
-Filmjölk, pepparkaka|Matriket|1 kg|14,90|frp|||||1|https://mpk-campaign-images.s3.eu-north-1.amazonaws.com/cc8889a3-5ac2-4846-a6f5-0303a9a5dfd9/thumb100p.jpeg
-Flankstek av nöt, vitlöksmarinerad|Butcher's|ca 600 g|179,00|kg|||||1|https://mpk-campaign-images-dev.s3.eu-north-1.amazonaws.com/4edf56b9-daa2-46ad-8d89-92cacd26ca84/thumb100p.jpeg
-Fläskkotlett, benfri, skivad|Butcher's|400 g|29,90|frp|||||1|https://mpk-campaign-images.s3.eu-north-1.amazonaws.com/bb2929af-f4d8-42b9-a33c-739d1338c5cf/thumb100p.jpeg
-Franskbröd|Butiksbakat|300 g|9,00|frp|||||1|
-Frukt m. choklad, kanderade|DeLuxe|150 g|37,90|frp|||||1|https://mpk-campaign-images.s3.eu-north-1.amazonaws.com/13fd12be-fd43-4f25-a211-684a6eb1e544/thumb100p.jpeg
-Grisfötter|Jojjen|600 g|69,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/8378f68e-8afe-4615-bd85-6444a9e73a2d/thumb100p.jpeg
-Gurka|||9,90|st|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/8d653c46-604e-44e7-6fa9-08d4ac1a34ec/thumb100p.jpeg
-Handdammsugare|Silvercrest||199,00|frp|||||1|
-Honung Manuka|DeLuxe|250 g|99,00|frp|||||1|https://mpk-campaign-images.s3.eu-north-1.amazonaws.com/3f072a89-89b9-4729-8657-b428636712b7/thumb100p.jpeg
-Hyacint i korg|||59,90|frp|||||1|https://mpk-campaign-images.s3.eu-north-1.amazonaws.com/8e1a153e-bbb7-4489-b87a-579397d09b53/thumb100p.jpeg
-Hyacint i kruka|||35,00||||||3|https://mpk-campaign-images.s3.eu-north-1.amazonaws.com/9a56f347-4f0b-4aae-bfd4-55b55a7e66dd/thumb100p.jpeg
-Ischoklad|Moritz|300 g|29,90|frp|||||1|https://mpk-campaign-images.s3.eu-north-1.amazonaws.com/4ed24d10-a367-4abe-963c-bb038abd27f5/thumb100p.jpeg
-Janssons Frestelse, Mannerström|Dafgårds|600 g|36,90|frp|||||1|https://mpk-campaign-images.s3.eu-north-1.amazonaws.com/7714b9c2-5500-459d-a85a-56465bd6d72a/thumb100p.jpeg
-Julebrunost|Synnöve|480 g|49,90|frp|||||1|https://mpk-campaign-images.s3.eu-north-1.amazonaws.com/d1d2e6c1-bab8-4ef4-a529-6352eb9dcc8b/thumb100p.jpeg
-Juledamerost|Kroon|ca 1,9 kg|99,00|kg|||||1|https://mpk-campaign-images.s3.eu-north-1.amazonaws.com/bfa4b980-9052-4ba0-af6b-1b4a9bc3c066/thumb100p.jpeg
-Julgodis, mjölkchokladfigurer i ask|Favorina|125 g|19,90|frp|||||1|https://mpk-campaign-images.s3.eu-north-1.amazonaws.com/d4d0ba25-ce54-426d-824f-5106b1c81219/thumb100p.jpeg
-Julknäcke|Leksands|530 g|39,90|frp|||||1|https://mpk-campaign-images.s3.eu-north-1.amazonaws.com/1f8e4b2f-f8a4-43c7-a468-68e577d64e90/thumb100p.jpeg
-Julkorv, rökt|Matriket|300 g|24,90|frp|||||1|https://mpk-campaign-images.s3.eu-north-1.amazonaws.com/46c460be-8952-4a8d-b2e4-cce49477acec/thumb100p.jpeg
-Julmjölk|Matriket|1 l|11,90|frp|||||1|https://mpk-campaign-images.s3.eu-north-1.amazonaws.com/e3fb49dc-5766-4b0e-baaa-8fd594f9bd02/thumb100p.jpeg
-Julmust|Nygårda|33 cl|29,00||||||3|https://mpk-campaign-images.s3.eu-north-1.amazonaws.com/5b36449d-1ebb-43ef-830f-9ce1b69e5ccc/thumb100p.jpeg
-Julpressylta|Scan|400 g|34,90|frp|||||1|https://mpk-campaign-images.s3.eu-north-1.amazonaws.com/5f76d1d9-c8f7-4193-8793-c787a750524d/thumb100p.jpeg
-Julprinskorv|Scan|600 g|44,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/98ff78f1-3db1-4e33-9dc8-a80875558ec0/thumb100p.jpeg
-Julrevbensspjäll av fläskkött, tunna|Jojjen|475 g|54,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/ca08d85b-0862-46c0-9ee0-2f0b5eba86c7/thumb100p.jpeg
-Julskinka, kokt|Matriket|ca 3 kg|59,90|kg|||||1|https://mpk-campaign-images.s3.eu-north-1.amazonaws.com/383f919b-ed3c-4513-ba9b-8ded2ada4b61/thumb100p.jpeg
-Julskinka, skivad|Matriket|300 g|39,90|frp|||||1|
-Julstjärna Jester|||44,90|frp|||||1|https://mpk-campaign-images.s3.eu-north-1.amazonaws.com/0fef258b-d300-45cf-8aa0-d52c2bf15c70/thumb100p.jpeg
-Julstjärna, mini|||19,90|frp|||||1|
-Julsylta|Scan|350 g|27,90|frp|||||1|https://mpk-campaign-images.s3.eu-north-1.amazonaws.com/90b1d79d-af11-45b5-9de6-287e5202deb6/thumb100p.jpeg
+Ankbröstfilé|DeLuxe|350 g|84,90|frp|||||1|https://mpk-campaign-images.s3.eu-north-1.amazonaws.com/a0ec0a31-b631-485c-a11e-7e76d27d1a0e/thumb100p.jpeg
+Apelsin|||13,90|kg|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/f02c8c9f-a105-4d7a-b2ca-002c775561bd/thumb100p.jpeg
+Bakelse Profiteroles-, fylld|Milbona|450 g|44,90|frp|||||1|
+Balsamvinäger|Acentino|150 ml|19,90|frp|||||1|https://mpk-campaign-images.s3.eu-north-1.amazonaws.com/c7e77ca5-83f7-4176-a1c8-8502353d0e9c/thumb100p.jpeg
+Banan|||14,90|kg|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/3efa9539-466b-4ca0-818f-a642c38e538d/thumb300p.jpeg
+Bar Nötkrokant-|DeLuxe|100 g|23,90|frp|||||1|
+Beef Ribs|ca 1 kg||89,90|kg|||||1|https://mpk-campaign-images.s3.eu-north-1.amazonaws.com/cadacb75-382b-400b-9869-b275a9a46d38/thumb100p.jpeg
+Blandfärs|Matriket|ca 1-1,8 kg|89,90|kg|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/66627531-fbac-425c-9790-579d6a4de173/thumb300p.jpeg
+Blåbär, frysta|Freshona|500 g|55,00||||||2|https://mpk-campaign-images.s3.eu-north-1.amazonaws.com/a78ec3e6-7cdb-4eb2-b51c-b07801634197/thumb100p.jpeg
+Brioche Croissant- m. choklad/pistagefyllning|DeLuxe|98-100 g|20,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/8474c22e-8cdb-40b6-ac17-bc813507e8a5/thumb100p.jpeg
+Brysselkål|Freshona|1 kg|24,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/41353ebc-3446-4a10-ac1c-8da7e764f4e3/thumb100p.jpeg
+Brysselkål|500 g||9,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/2403c46f-588d-43fa-98ac-affdbd0f1337/thumb300p.jpeg
+Brännvinsost|Wernerssons Ost|ca 720 g|99,00|kg|||||1|https://mpk-campaign-images.s3.eu-north-1.amazonaws.com/0aeaeff4-f68e-45fe-95a5-e478031d1028/thumb100p.jpeg
+Cantuccini, hasselnötter/pistagenötter|DeLuxe|200 g|32,90|frp|||||1|https://mpk-campaign-images.s3.eu-north-1.amazonaws.com/9334ce27-29ef-423b-9246-381d00c2433f/thumb100p.jpeg
+Carpaccio m. Parmigiano Reggiano, skivad|DeLuxe|120 g|44,90|frp|||||1|https://mpk-campaign-images.s3.eu-north-1.amazonaws.com/847a5fdc-fcec-4a68-9851-0aadc9fbaa8a/thumb100p.jpeg
+Caviarmix, röd|Lysekils|75 g|19,90|frp|||||1|https://mpk-campaign-images.s3.eu-north-1.amazonaws.com/40a45c82-7470-4682-a339-5d763902be40/thumb100p.jpeg
+Chili, inlagd|DeLuxe|170 g|24,90|frp|||||1|https://mpk-campaign-images.s3.eu-north-1.amazonaws.com/84670b4b-5b31-4441-b162-3552ef74d53b/thumb100p.jpeg
+Chips Rotfrukts-, havssalt|DeLuxe|100 g|17,90|frp|||||1|
+Chokladask, pralin|J.D Gross|130 g|49,90|frp|||||1|https://mpk-campaign-images.s3.eu-north-1.amazonaws.com/d3ad4ea8-2349-480a-82c9-7de63454a0ef/thumb100p.jpeg
+Chokladkaka, mint|J.D Gross|125 g|22,90|frp|||||1|
+Citron|1 kg||19,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/45726754-ac8b-4192-89ca-a93512929281/thumb300p.jpeg
+Dadlar Mazafati|600 g||29,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/d147bb16-8eb2-4a79-22ed-08d4985afd7b/thumb100p.jpeg
+Dessert Citron-/Tiramisu i glas, 2-p|DeLuxe||29,90|frp|||||1|
+Digestivekex Oliv-|DeLuxe|130 g|19,90|frp|||||1|https://mpk-campaign-images.s3.eu-north-1.amazonaws.com/4510c9a6-3485-4f5f-808d-9e599d962404/thumb100p.jpeg
+Dill i knippe|100 g||14,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/6441f5fe-9a0a-4962-851b-a8d6019180ef/thumb300p.jpeg
+Fläskytterfilé, varmrökt|Allmans|ca 1 kg|74,90|kg|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/0e5fd372-22f7-4494-3e4e-08d61e8be335/thumb300p.jpeg
+Fondue set, elektrisk|Silvercrest||299,00|frp|||||1|
+Frukt- & Nötmix|Alesto|200 g|29,90|frp|||||1|https://mpk-campaign-images-dev.s3.eu-north-1.amazonaws.com/a80de48a-cf42-4a76-bc71-53fe0abcbd3b/thumb100p.jpeg
+Frukt, chokladdoppad|J.D Gross|200 g|39,90|frp|||||1|
+Glas|Silvercrest|6-p|129,00|frp|||||1|
+Glass, pepparkaka/saffran|Kling Glass|5 dl|19,90|frp|||||1|https://mpk-campaign-images.s3.eu-north-1.amazonaws.com/b70fb017-0722-4b97-9e4a-856b564276d9/thumb100p.jpeg
+Grädde Visp-|Matriket|5 dl|19,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/b70caebc-ff78-4836-9ade-99d0fa051de8/thumb100p.jpeg
+Gräddfil|Matriket|5 dl|12,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/4437e85d-b150-47e8-9cfa-52aa50903930/thumb300p.jpeg
+Gubbröra|Chef Select|200 g|18,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/28ef1d1f-111f-4bc7-83f9-ba0991316c8a/thumb100p.jpeg
+Hamburgare, mini|Mcennedy|165 g|59,90|frp|||||1|https://mpk-campaign-images.s3.eu-north-1.amazonaws.com/fad3fd47-2ab4-466b-82d1-db3e05c1051f/thumb100p.jpeg
+Himalayasalt|DeLuxe|420 g|39,90|frp|||||1|https://mpk-campaign-images.s3.eu-north-1.amazonaws.com/8b0685c2-b126-4d3a-9f2a-b141763ee939/thumb100p.jpeg
+Hundgodis|Max & Mila's World|150 g|29,90|frp|||||1|
+Hundmat, paté, 12-p|Max & Mila's World||69,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/e52ff075-5a58-4e9a-9eb4-c88ebedb7315/thumb300p.jpeg
+Hushållsost|Arla|ca 2,2 kg|84,90|kg|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/4d0bb5ea-0a4e-4e44-ea63-08d47f3c1412/thumb300p.jpeg
+Janssons Frestelse, Mannerström|Dafgårds|600 g|36,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/f275e3fd-7db2-46cd-905b-9181245f1b78/thumb300p.jpeg
+Juice/Smoothie|Innocent|75-90 cl|27,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/d70bae16-41b9-467a-9c7f-db28ca1bcd63/thumb100p.jpeg
+Julkorv, kokt|Gudruns|300 g|14,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/df38beea-25c8-44e7-4fd9-08d540f05ad6/thumb300p.jpeg
+Julmust, original/light|Freeway|1,5 l|22,00||||||3|https://mpk-product-images.s3.eu-north-1.amazonaws.com/11975440-eb4e-4f72-bcd3-51dd7d58d247/thumb100p.jpeg
+Julskinka, skivad|Scan|400 g|64,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/44c6ff7f-8b46-4c86-acc0-398f0a5607eb/thumb300p.jpeg
+Julvört m./utan russin, skivad|Matriket|600 g|17,90|frp|||||1|https://mpk-campaign-images.s3.eu-north-1.amazonaws.com/7f635d0a-62f4-4ae2-813a-87deb69764bd/thumb100p.jpeg
+Kaffe|Arvid Nordquist/Zoegas|500 g|49,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/7970f543-9e98-4fa5-ebf7-08d47f3c1412/thumb300p.jpeg
+Kaffebryggare|Russell Hobbs||499,00|frp|||||1|
+Kaffekvarn, elektrisk|Silvercrest||99,90|frp|||||1|
 Kakifrukt|||26,90|kg|||||1|https://mpk-campaign-images.s3.eu-north-1.amazonaws.com/deb0301f-01a7-4a81-8c99-e43cbba89e72/thumb100p.jpeg
-Kalkon m. paprika, skivad|Pärsons|150 g|26,90|frp|||||1|https://mpk-campaign-images.s3.eu-north-1.amazonaws.com/29bec1f5-9251-4c69-863c-9a1547d20d9f/thumb100p.jpeg
-Kalkonköttbullar|Ingelsta Kalkon|400 g|44,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/aac5ee16-8b7c-4989-cfab-08d5782d674b/thumb100p.jpeg
-Kaviar, original/dill i tub|Isbjörnens|250 g|19,90|frp|||||1|https://mpk-campaign-images.s3.eu-north-1.amazonaws.com/dcf5b838-eed9-4a14-af36-9bc85cf9457e/thumb100p.jpeg
-Knäck Julens-|Grenna|170 g|44,90|frp|||||1|https://mpk-campaign-images.s3.eu-north-1.amazonaws.com/e873cbcb-d5c6-4787-822d-8c8d37ea9893/thumb100p.jpeg
-Kycklingbröstfilé XXL|Matriket|1 kg|99,00|frp|||||1|https://mpk-campaign-images.s3.eu-north-1.amazonaws.com/c8367337-6659-452d-ac0c-c83fcb5b8e43/thumb100p.jpeg
-Kycklingfärs|Kronfågel|800 g|64,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/1c38ba00-99f4-4415-1c7b-08d4985afd7b/thumb100p.jpeg
-Kycklingschnitzel XXL|Chef Select|500 g|69,90|frp|||||1|https://mpk-campaign-images.s3.eu-north-1.amazonaws.com/87535bb2-5cb7-4fe8-bb55-300a8160fc4f/thumb100p.jpeg
-Köttbullar|Matriket|1 kg|44,90|frp|||||1|https://mpk-campaign-images-dev.s3.eu-north-1.amazonaws.com/75d37dad-6cfc-4589-8cd1-0ddbece56688/thumb100p.jpeg
-Lakritskulor, burk|DeLuxe|300 g|49,90|frp|||||1|https://mpk-campaign-images.s3.eu-north-1.amazonaws.com/64ef5046-ac2f-415a-a692-c15df07b1e3a/thumb100p.jpeg
-Lammfiol|Proud Farmer|ca 2,3 kg|159,00|kg|||||1|https://mpk-campaign-images.s3.eu-north-1.amazonaws.com/63d30185-0192-43ec-a4b7-d373206c9844/thumb100p.jpeg
-Lammstek, skivad|Qibbla Halal Kött AB|ca 2,2 kg|129,00|kg|||||1|https://mpk-campaign-images.s3.eu-north-1.amazonaws.com/d33ece36-10eb-48e7-922c-85304ef24123/thumb100p.jpeg
-Lantbröd Grekiskt-|Butiksbakat|560 g|20,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/12615776-fd9a-440b-b35e-df869b358d2d/thumb100p.jpeg
-Laxfilé, hel sida, färsk|ca 1 kg||119,00|kg|||||1|https://mpk-campaign-images.s3.eu-north-1.amazonaws.com/61f95db3-2230-4399-8758-3377c2056f0f/thumb100p.jpeg
-Laxfilé, hel sida, färsk|ca 1 kg||129,00|kg|||||1|https://mpk-campaign-images.s3.eu-north-1.amazonaws.com/61f95db3-2230-4399-8758-3377c2056f0f/thumb100p.jpeg
-Levain, surdeg|Butiksbakat|680 g|22,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/8a7eef24-738f-470d-a6cc-2fecb21a06d3/thumb100p.jpeg
-Läsk, burk, 30-p|Coca-Cola/Coca-Cola Zero||129,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/076808fd-2c9e-4f07-9fc6-79bad060715d/thumb100p.jpeg
-Marsipan Lübecker/Nougatpraliner|Favorina|125 g|24,90|frp|||||1|https://mpk-campaign-images.s3.eu-north-1.amazonaws.com/5088709d-a0f2-44cc-aad4-22a1aa5dfef8/thumb100p.jpeg
-Moppset|Vileda||299,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/3c879017-00c1-4331-e6c5-08d47f3c1412/thumb100p.jpeg
-Mördegskakor Danska- i plåtask|750 g||69,90|frp|||||1|https://mpk-campaign-images.s3.eu-north-1.amazonaws.com/eba799af-cf92-4bf7-b351-9dae07b2f494/thumb100p.jpeg
-Mördegskakor, vanilj|Favorina|150 g|24,90|frp|||||1|
-Nürnberger Pepparkaka Lebkuchen|Favorina|300 g|39,90|frp|||||1|https://mpk-campaign-images.s3.eu-north-1.amazonaws.com/ed576316-1480-4116-bd02-6c639fbd94f4/thumb100p.jpeg
-Nötstek|ca 1 kg||149,00|kg|||||1|https://mpk-campaign-images.s3.eu-north-1.amazonaws.com/9441db3c-ba3a-489a-ba24-3ebfd73201a9/thumb100p.jpeg
-Ostfralla m. goudaost|Butiksbakat|80 g|15,00||||||5|
-Panettone, mini|Favorina|100 g|19,90|frp|||||1|https://mpk-campaign-images.s3.eu-north-1.amazonaws.com/2f0f1a94-72d9-48f3-935f-7e4a2c4e2e1e/thumb100p.jpeg
-Paprikamix i påse|1 kg||34,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/fd28b8e1-9d35-4e21-8ddd-dffb4caadd07/thumb100p.jpeg
-Parmesanost Parmigiano Reggiano + kniv|DeLuxe|850 g|299,00|frp|||||1|https://mpk-campaign-images.s3.eu-north-1.amazonaws.com/353d12f5-7480-4dab-a550-93f356f756c7/thumb100p.jpeg
-Paté Vilt-|DeLuxe|250 g|34,90|frp|||||1|
-Pepparkaka Lebkuchen, aprikosfylld|Favorina|300 g|39,90|frp|||||1|https://mpk-campaign-images.s3.eu-north-1.amazonaws.com/af19bfbb-a273-407e-8656-e5ae86fccef1/thumb100p.jpeg
-Pepparkakor|Sondey|300 g|10,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/b742b619-d053-4524-8ccb-839a0fe456cd/thumb100p.jpeg
-Potatis, fast sort|Matriket||7,90|kg|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/bc50c084-c209-4d72-fa41-08d4985afd7a/thumb100p.jpeg
-Prinskorv Delikatess-|Matriket|300 g|29,90|frp|||||1|https://mpk-campaign-images.s3.eu-north-1.amazonaws.com/0df0313f-41b5-4bb6-a903-8215afb07cac/thumb100p.jpeg
-Revbensspjäll av fläskkött, knäckta|Gudruns|ca 1 kg|49,90|kg|||||1|
-Rulltårta Maräng-, pekannöt & toffee|DeLuxe|420 g|84,90|frp|||||1|https://mpk-campaign-images.s3.eu-north-1.amazonaws.com/dfec6d27-03c1-42bf-bf8c-ba72ce9002b1/thumb100p.jpeg
-Rödbetssallad|Chef Select|1 kg|24,90|frp|||||1|https://mpk-campaign-images.s3.eu-north-1.amazonaws.com/b0f31329-b8a3-4b9b-aa84-f5eecbd8583c/thumb100p.jpeg
-Salami, lufttorkad|DeLuxe|120 g|37,90|frp|||||1|https://mpk-campaign-images.s3.eu-north-1.amazonaws.com/782f165d-d94a-42da-adcd-5c0e63c3819f/thumb100p.jpeg
-Senap|Graveleij|280 g|24,90|frp|||||1|https://mpk-campaign-images.s3.eu-north-1.amazonaws.com/96510c95-22fc-4035-a096-1d0870610b9f/thumb100p.jpeg
-Senap, stark|Västerviks|300 g|29,90|frp|||||1|https://mpk-campaign-images.s3.eu-north-1.amazonaws.com/78ee6e58-6508-4fe5-bb18-b1225c47cb21/thumb100p.jpeg
-Sill Inläggnings-, 5-minuters|Abba|430 g|36,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/bc3ad398-350b-41cc-89c6-e70b01f05561/thumb100p.jpeg
-Sill, inlagd|Nautica|215-220 g|35,00||||||3|https://mpk-campaign-images.s3.eu-north-1.amazonaws.com/62b51d0d-3c6b-4a32-8a75-caf71e045544/thumb100p.jpeg
-Smör|Valio|500 g|37,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/00e61355-6ef3-4678-6a8f-08d535f00adf/thumb100p.jpeg
-Smör Svenskt, normalsaltat|Matriket|500 g|29,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/33a28a16-36f4-47f7-a97f-dee07b87035f/thumb100p.jpeg
-Stollen, mini|Favorina|350 g|39,90|frp|||||1|https://mpk-campaign-images.s3.eu-north-1.amazonaws.com/1638bf32-48ef-43e5-9afa-7ff1f8068285/thumb100p.jpeg
-Ströbröd|Matriket|400 g|9,90|frp|||||1|https://mpk-campaign-images.s3.eu-north-1.amazonaws.com/433477b4-f9bb-443b-b9dd-628f61da2664/thumb100p.jpeg
-Städredskap|W5||19,90|frp|||||1|
-Tandborste ZIg Zag|Colgate|1-p|9,90|frp|||||1|
-Tandkräm Karies Kontroll/Sensation White|Colgate|75 ml|13,90|frp|||||1|https://mpk-campaign-images.s3.eu-north-1.amazonaws.com/5a891fbf-c066-4c0a-a02a-f8b42b2b9808/thumb100p.jpeg
-Tomat Babyplommon- i ask|500 g||24,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/cf077218-88ef-4f44-9003-a1d81528d780/thumb100p.jpeg
-Tvättmedel Color, pulver|Via|3 kg|109,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/8c2affee-edc6-48e5-a6d4-98b45d8de073/thumb100p.jpeg
-Tvättmedel Wonder Wash, flytande|Via|840 ml|39,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/778a3986-a811-4f46-ab83-5cee323e9e62/thumb100p.jpeg
-Vaktelägg|DeLuxe|18-p|49,90|frp|||||1|https://mpk-campaign-images.s3.eu-north-1.amazonaws.com/96eda90e-8914-44fd-8000-2452aac6ad28/thumb100p.jpeg
-Valnötsbröd|Butiksbakat|380 g|20,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/917913f3-e3b3-4056-9790-08d4b6ea4f9f/thumb100p.jpeg
-Valnötter Grenoble m. skal|1 kg||59,90|frp|||||1|https://mpk-campaign-images.s3.eu-north-1.amazonaws.com/cb043875-af25-45c5-81c3-413e5a74ee6c/thumb100p.jpeg
-Vegofärs, original/formbar, vegansk|Anamma|0,85-1 kg|67,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/d4b9e585-62f0-4fb3-a179-d7ed0307cddf/thumb100p.jpeg
-Vetelimpa|Butiksbakat|1 kg|23,00|frp|||||1|
-Vörtbröd utan russin, skivat|Pågen|500 g|24,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/6ec24027-542c-4fdf-79cc-08d481d05088/thumb100p.jpeg
-Ångstrykjärn|Silvercrest||249,00|frp|||||1|
-Ägg|Kronägg/Stjärnägg|15-p|24,90|frp|||||1|
+Kattmat, mousse|Max & Mila's World|85 g|12,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/a3252f1b-fec9-4b7f-8fe6-17a11de2c09d/thumb300p.jpeg
+Kaviar, original i tub|Kalles|350 g|32,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/cd95326e-1e79-43fc-97fa-392a8241ab28/thumb300p.jpeg
+Kavring|Matriket|550 g|19,90|frp|||||1|https://mpk-campaign-images.s3.eu-north-1.amazonaws.com/0c0bff46-4609-44f2-9506-6f7240aaff3e/thumb100p.jpeg
+Knut Saffrans-|Butiksbakat|90 g|20,00||||||2|
+Krustad Smördegs-, mini|DeLuxe|80 g|19,90|frp|||||1|https://mpk-campaign-images.s3.eu-north-1.amazonaws.com/7bce76a3-a1e7-45a7-898f-38f03ac5e953/thumb100p.jpeg
+Krysantemum Flower Rockets|||69,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/8057a8d2-b7e7-4c62-5dde-08d7460cd12c/thumb100p.jpeg
+Kycklingköttbullar|Matriket|350 g|45,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/69691411-dd9c-4bda-8823-b7f17c8599e0/thumb300p.jpeg
+Kycklinglårfilé XXL|Matriket|1 kg|109,00|frp|||||1|https://mpk-campaign-images.s3.eu-north-1.amazonaws.com/c632cff3-b575-4f66-9869-340c68f42e91/thumb100p.jpeg
+Kycklingprinskorv|Gudruns|400 g|24,90|frp|||||1|https://mpk-campaign-images.s3.eu-north-1.amazonaws.com/68d38db7-75f3-40df-9232-8395a55449d0/thumb100p.jpeg
+Köksredskap|Silvercrest||40,00||||||2|
+Köttbullar Delikatess-, vegetariska|Felix|340 g|32,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/adc58920-cb12-43e0-c818-08d85fbb1daa/thumb300p.jpeg
+Köttbullar Delikatess-/Klassiska-|Felix|600-700 g|64,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/4159a8e6-3e09-4b1a-aec7-733884af1616/thumb300p.jpeg
+Köttbullar Gourmet-|Matriket|440 g|39,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/f54633a6-4854-4e2b-b22c-3a66e04c9214/thumb300p.jpeg
+Köttbullar Mammas-|Scan|350 g|22,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/aaaa4969-dbc7-4798-8725-7b792b4ebc89/thumb300p.jpeg
+Lax, gravad/kallrökt, skivad|Norsk Sjömat AS|400 g|84,90|frp|||||1|https://mpk-campaign-images.s3.eu-north-1.amazonaws.com/245483f7-473a-4d64-a616-8fcf1e7515d4/thumb100p.jpeg
+Leverpastej, bredbar/skivbar i ask|Matriket|200-250 g|9,90|frp|||||1|https://mpk-campaign-images.s3.eu-north-1.amazonaws.com/7f6fd41c-46f1-4cce-b842-e72e46b9a65c/thumb100p.jpeg
+Lussekatt|Butiksbakat|ca 70 g|26,00||||||4|https://mpk-product-images.s3.eu-north-1.amazonaws.com/6a095e3a-4851-40fd-99b7-c8c4244e1bfe/thumb100p.jpeg
+Läsk/Vatten/Öl 2,1%, 20-p|Cuba Cola/Grängesberg/Loka/Trocadero||85,00||||||20|https://mpk-product-images.s3.eu-north-1.amazonaws.com/ccad3d02-7bec-4591-9a90-67a5ee4280d4/thumb300p.jpeg
+Lök, gul|Matriket||6,90|kg|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/333e6ca9-e040-47e7-89d5-2557bf2dc762/thumb100p.jpeg
+Majonnäs i flaska|Kania|473 g|19,90|frp|||||1|
+Mandelpotatisgratäng m. västerbottensost|DeLuxe|800 g|25,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/e2e42872-7b8c-4a84-ab66-fac07de4d67f/thumb100p.jpeg
+Margarin Bords- Havssalt|Bregott|350 g|39,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/d8fb9d0d-955f-468d-a369-75fb6ba2f9ce/thumb300p.jpeg
+Marmelad, 3-p|DeLuxe||24,90|frp|||||1|https://mpk-campaign-images.s3.eu-north-1.amazonaws.com/1ba8dc14-982e-4984-b079-cd427ad3862a/thumb100p.jpeg
+Matjessill, konserv|Abba|215 g|17,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/b2149d0d-7311-4328-9f29-1911a94e1e59/thumb300p.jpeg
+Matlåda m. lock, glas|Silvercrest|3-p|129,00|frp|||||1|
+Nougat Torrone-, mjuk|DeLuxe|100 g|22,90|frp|||||1|
+Nötblandning i påse|Alesto|500 g|69,90|frp|||||1|
+Olivolja, smaksatt|DeLuxe|125 ml|29,90|frp|||||1|https://mpk-campaign-images.s3.eu-north-1.amazonaws.com/53313079-5de8-4622-b2ab-c0b2c0e4b07e/thumb100p.jpeg
+Orkidé Brud- i keramikkruka|||199,00|frp|||||1|https://mpk-campaign-images.s3.eu-north-1.amazonaws.com/0d33c8bc-996e-4aca-8632-9f151533470e/thumb100p.jpeg
+Orkidé Brud- i kruka|||249,00|frp|||||1|
+Paté Skaldjurs-|Smålandskräftan|160 g|39,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/45d82e72-ab00-49ce-4991-08d4985afd7b/thumb300p.jpeg
+Pesto|DeLuxe|190 g|24,90|frp|||||1|https://mpk-campaign-images.s3.eu-north-1.amazonaws.com/4a8479b9-a08c-4268-bfde-c54570de19e0/thumb100p.jpeg
+Pizzaugn|Silvercrest||499,00|frp|||||1|
+Potatis|Matriket||7,90|kg|||||1|https://mpk-campaign-images.s3.eu-north-1.amazonaws.com/cef82671-081f-4efb-b719-a0d7b833a924/thumb100p.jpeg
+Potatis Duchesse-|Harvest Basket|600 g|19,90|frp|||||1|https://mpk-campaign-images.s3.eu-north-1.amazonaws.com/8a8f09b6-b9f2-4349-a991-946e31ac1e6f/thumb100p.jpeg
+Prinskorv m. skinn|Matriket|900 g|59,90|frp|||||1|https://mpk-campaign-images.s3.eu-north-1.amazonaws.com/96656778-8ce8-4221-a236-2796f00e1f70/thumb100p.jpeg
+Revbensspjäll av fläskkött, tjocka, julkryddade|Matriket|ca 1,25 kg|69,90|kg|||||1|https://mpk-campaign-images.s3.eu-north-1.amazonaws.com/1e89d6c7-560f-4ba8-b895-8085240c7a65/thumb100p.jpeg
+Rivjärn, elektrisk|Silvercrest||249,00|frp|||||1|
+Roast'n Toast, skivad|Pågen|800 g|23,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/a6c8a680-f18e-4066-128a-08d55a87c1e8/thumb300p.jpeg
+Rosor i kruka|||89,90|frp|||||1|https://mpk-campaign-images.s3.eu-north-1.amazonaws.com/1263f1a2-ff87-43c2-acf4-cb1fee31fd10/thumb100p.jpeg
+Rödbetssallad|Rydbergs|400 g|14,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/e2ab0b91-9d83-4227-ea2c-08d47f3c1412/thumb300p.jpeg
+Rödkål Klassisk-|Felix|550 g|17,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/c219511f-ba2e-48b9-d3ef-08d4985afd7a/thumb300p.jpeg
+Salami, skivad|Dulano|120 g|37,90|frp|||||1|https://mpk-campaign-images.s3.eu-north-1.amazonaws.com/44084c26-2c74-47b7-adb7-831be0883d92/thumb100p.jpeg
+Sill i glas|Abba|220-240 g|16,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/26d233b1-2228-4ae6-8a26-49a9edd522f3/thumb300p.jpeg
+Sill, inlagd|Nautica|550 g|24,90|frp|||||1|https://mpk-campaign-images.s3.eu-north-1.amazonaws.com/d31e5066-b831-4f73-8550-e15c5787745d/thumb100p.jpeg
+Skärbräda|Silvercrest|1-2-p|39,90|frp|||||1|
+Smörgåsgrill|Silvercrest||249,00|frp|||||1|
+Specialbestick, rostfritt stål|Silvercrest|16-p|39,90|frp|||||1|
+St Paulia i kruka|||34,90|frp|||||1|https://mpk-campaign-images.s3.eu-north-1.amazonaws.com/ec3e0fde-014a-46d1-a6e2-05e6733330e6/thumb100p.jpeg
+Stavmixer|Tefal||279,00|frp|||||1|
+Stekpanna|Tefal|2-p|449,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/551c733d-068d-4f9b-ae4d-843bb1efd032/thumb300p.jpeg
+Surdegsbröd|DeLuxe|550 g|22,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/2aa7bb3c-ea0d-4fac-9fcb-353f8a333742/thumb100p.jpeg
+Sushiredskap|Silvercrest||20,00|frp|||||1|
+Sås Hovmästar-|Chef Select|200 g|11,90|frp|||||1|https://mpk-campaign-images.s3.eu-north-1.amazonaws.com/041b3808-8c15-40d0-8432-71a879939a4c/thumb100p.jpeg
+Termoskanna|Silvercrest||99,90|frp|||||1|
+Termosmugg, rostfritt stål|Tefal||149,00|frp|||||1|
+Tiramisu|DeLuxe|500 g|44,90|frp|||||1|
+Tomat Kvist-|||29,90|kg|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/43c8463c-2473-4d21-fa03-08d4985afd7a/thumb100p.jpeg
+Tomatsås|DeLuxe|350 g|21,90|frp|||||1|https://mpk-campaign-images.s3.eu-north-1.amazonaws.com/64cd0f0d-e045-47c7-92a8-f39963008fa0/thumb100p.jpeg
+Tuggpinne|Max & Mila's World|350 g|54,90|frp|||||1|
+Ugnsform, stengods|Silvercrest||129,00|frp|||||1|
+Valnötsbröd|Butiksbakat|380 g|20,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/d662eea3-bb8a-4a58-8add-b5b8b5008a0b/thumb300p.jpeg
+Växt, grön i kruka|||34,90|frp|||||1|https://mpk-campaign-images.s3.eu-north-1.amazonaws.com/7fb26cdb-ae86-4407-84e8-c5d09c93ee7a/thumb100p.jpeg
+Äpple Red Chief|||19,90|kg|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/37de88f8-38b8-4c6a-7595-08d49846e02b/thumb100p.jpeg
 # BUTIK: ICA Maxi Trollhättan
-Ansjovisfilé, original|Grebbestads|125 g|59,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/01875831-fcba-46af-e644-08d47f3c1412/thumb100p.jpeg
-Apelsin i nät|ICA|1 kg|15,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/184c5a15-44c6-45da-10a8-08d4985afd7b/thumb100p.jpeg
-Avokado|ca 165 g||30,00||||||3|https://mpk-product-images.s3.eu-north-1.amazonaws.com/0d357d04-e2dd-483c-fd8b-08d4985afd7a/thumb100p.jpeg
-Balsam/Schampo|By Veira|300 ml|89,00||||||2|
-Blandfärs 50/50|ICA|1,6 kg|79,00|kg|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/5cb9c94c-20e9-4eca-a92d-90e0c05bb7db/thumb100p.jpeg
-Blåbär, stora i ask|ICA|225 g|39,00|frp|||||1|
-Blåmögelost|Saint Agur|115-150 g|31,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/dae20405-dd87-4d0c-0993-08d8c7d00274/thumb100p.jpeg
-Blöja|Pampers|27-48-p|179,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/f71b5289-cf1f-448a-9562-c1def6160c3c/thumb100p.jpeg
-Brieost/Camembertost/Getost|Président|170-250 g|29,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/8368b9db-6b92-420e-e878-08d47f3c1412/thumb100p.jpeg
-Brysselkål i påse|ICA|500 g|15,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/1afff314-518e-457b-fa50-08d4985afd7a/thumb100p.jpeg
-Cheddarost Mild|Kvibille|ca 0,5-1,4 kg|109,00|kg|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/caccf8d8-2714-44af-af18-eff15c69f3f7/thumb100p.jpeg
-Chokladask|After Eight|400 g|59,90|st|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/e3d66c71-198f-4a45-b911-616ce04d4dfb/thumb100p.jpeg
-Chokladask Champs Elysées|Lindt|469-482 g|189,00|st|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/d725c69b-120a-45e0-b374-3c88c6cc65f7/thumb100p.jpeg
-Chokladask Lindor Cornet|Lindt|337 g|109,00|st|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/6e111f8c-3567-42ef-a999-1509b326d8ae/thumb100p.jpeg
-Chokladbox|Fazer/Karl Fazer|228-300 g|120,00||||||3|https://mpk-product-images.s3.eu-north-1.amazonaws.com/3dacff7a-21be-4dbd-4856-08d8487d8491/thumb100p.jpeg
-Chokladknapp/Mandelmassa|Odense|150-200 g|50,00||||||2|
-Chokladpåse Twist|Marabou|300 g|49,90|st|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/022036c5-aa03-4723-f5c4-08d47f3c1412/thumb100p.jpeg
-Dagkräm/Nattkräm/Ögonkräm Q10|Nivea|15-50 ml|159,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/17331ab5-db7d-4144-8ba4-82edb24be038/thumb100p.jpeg
-Fläskkarré, benfri|Scan|ca 1,1 kg|89,00|kg|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/c9f88923-4e06-4a75-b6e1-5cef0295f93f/thumb100p.jpeg
-Fläskkotlett m. ben, skivad|ICA|ca 0,9-2 kg|85,00|kg|||||1|
-Fruit Crush/Juice|God Morgon|1 l|20,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/161641dc-05bf-4c93-8f45-08d47f4192ef/thumb100p.jpeg
-Grädde Visp-, laktosfri|Valio Laktosfri|5 dl|40,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/da688d49-59e6-44d3-679d-08d47f480a49/thumb100p.jpeg
-Gräddglass|Triumf Glass|1,75 l|69,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/e243c3fc-3b5f-4fe2-828b-dbd7617d5cb9/thumb100p.jpeg
-Hushållsost|Arla|ca 1,1-2,2 kg|84,90|kg|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/7559162b-dec2-4678-a2f9-8e8952d3c005/thumb100p.jpeg
-Hårfärg/Hårtoning|Schwarzkopf||59,90|frp|||||1|
-Julgrupp|ICA||129,00|frp|||||1|
-Julmust|Apotekarnes|1,4 l|30,00||||||3|https://mpk-product-images.s3.eu-north-1.amazonaws.com/920369fe-1306-4418-3706-08d4985afd7b/thumb100p.jpeg
-Julprinskorv|Scan|600 g|45,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/98ff78f1-3db1-4e33-9dc8-a80875558ec0/thumb100p.jpeg
-Julskinka, skivad|Scan|400 g|59,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/44c6ff7f-8b46-4c86-acc0-398f0a5607eb/thumb100p.jpeg
-Julvört/Vörtlimpa, skivad|Skogaholm|600 g|25,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/2beece02-b23c-47dd-a0a7-8c4a16c0a922/thumb100p.jpeg
-Kalkon, hel|Ingelsta Kalkon|ca 4 kg|64,90|kg|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/0953852b-742c-4105-7755-08d535f00adf/thumb100p.jpeg
-Kalkonköttbullar/-prinskorv|Ingelsta Kalkon|320-400 g|47,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/aac5ee16-8b7c-4989-cfab-08d5782d674b/thumb100p.jpeg
-Kassler|Scan|ca 1 kg|89,00|kg|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/7ed6b2a8-7d42-4a88-a4c1-5d61865eeaca/thumb100p.jpeg
-Kaviar i tub|Kalles|250-300 g|65,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/6159f678-593d-4408-be6b-3fe61d7bdf12/thumb100p.jpeg
-Kefir/Yoghurt, smaksatt, laktosfri|Valio Laktosfri|1 kg|45,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/ca424b14-a849-4b1e-f0c8-08d47f3c1412/thumb100p.jpeg
-Kex|Göteborgs kex Utvalda|100-200 g|42,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/dcd07801-5d1e-4d59-e263-08d47f3c1412/thumb100p.jpeg
-Knäckebröd Spelt-/Spis-|Pyramidbageriet|550 g|37,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/2ebf623d-3f3b-477b-91db-08d47f4192ef/thumb100p.jpeg
-Korv/Tofu, vegansk|Peas of heaven|210-540 g|55,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/4d8f1cf4-3dda-42a4-9c00-ab5bbce9d696/thumb100p.jpeg
-Kycklingbröstfilé|GuldFågeln|1 kg|169,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/3738a71e-08da-4ec8-f7b5-08d4985afd7a/thumb100p.jpeg
-Kycklingfärs|Kronfågel|800 g|62,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/1c38ba00-99f4-4415-1c7b-08d4985afd7b/thumb100p.jpeg
-Köttbullar Mammas-|Scan|1 kg|65,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/0fcc79d0-8aa3-4f91-8a2d-f2a5d84dfb30/thumb100p.jpeg
-Leverpastej, skivbar|Arbogapastej|250 g|23,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/77d58f52-4820-4611-e18b-08d47f3c1412/thumb100p.jpeg
-Läsk, 4-p|Coca-Cola/Coca-Cola Zero||89,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/c643067e-45a9-4359-26a6-08d4985afd7b/thumb100p.jpeg
-Majonnäs Citron-/Lätt-/Äkta- i tub|Kavli|275 g|30,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/3d9ecd0f-2d28-44ee-eec0-08d47f3c1412/thumb100p.jpeg
-Margarin Bords-|Bregott|500 g|70,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/038214e3-1613-4549-9c3a-620c81eaa6fc/thumb100p.jpeg
-Marsipanbröd, 5-p|Anthon Berg||38,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/0a9e7eb2-c21e-45ac-8c6a-08d47f4192ef/thumb100p.jpeg
-Maskindisk Original/Platinum|Yes|51-70-p|189,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/279b5da0-8dd3-40a3-ac65-722d2393576a/thumb100p.jpeg
-Mjölk, karamelliserad/kondenserad|ICA|397 g|45,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/b3e49755-39d7-4867-0536-08d793ceaaae/thumb100p.jpeg
-Mjölkdryck, lätt/mellan/standard, laktosfri|Arla Laktosfri|1,5 l|35,00||||||2|https://d3hlz95t29ptj0.cloudfront.net/0354c607-9ab9-4986-dbc6-08d4a1776a57/thumb100p.jpeg
-Morot i påse, eko|ICA I love eco|1 kg|15,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/74432ad3-63ac-49f5-107d-08d4985afd7b/thumb100p.jpeg
-Olivolja Extra Virgin|ICA|750 ml|55,00|st|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/a10eaac1-8347-4901-f83f-08d4985afd7a/thumb100p.jpeg
-Onsalakorv|Lönneberga|200-300 g|29,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/d4924940-28b0-48f4-e201-08d47f3c1412/thumb100p.jpeg
-Pepparkakshjärtan, små|Gille|425 g|46,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/5f71f7cd-6b6f-41c6-01d6-08d4985afd7b/thumb100p.jpeg
-Pizza|ICA|350-380 g|45,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/e08883f3-5f35-4444-f6bf-08d4985afd7a/thumb100p.jpeg
-Pommes|Felix|600-900 g|46,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/7c1fcda0-3193-47f3-a6c8-75948fa26747/thumb100p.jpeg
-Potatis i påse, eko|ICA I love eco|2 kg|25,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/932146bf-4ed0-475d-fa42-08d4985afd7a/thumb100p.jpeg
-Potatisgratäng|Peka|2 kg|52,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/346caa1b-8de3-457c-e9ad-08d47f3c1412/thumb100p.jpeg
-Päron Migo, 6-p|ICA|900 g|25,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/12162a57-9f76-4dfb-9402-444f44629cd7/thumb100p.jpeg
-Risgröt, rullpack|Felix|500 g|50,00||||||4|https://mpk-product-images.s3.eu-north-1.amazonaws.com/d4371bde-586d-476a-ebdf-08d47f3c1412/thumb100p.jpeg
-Rostbiff av nöt|ICA|ca 900 g|199,00|kg|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/1f00ab0a-71fc-40a3-af9b-f1380aefebde/thumb100p.jpeg
-Rödkål|||12,00|kg|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/90c754d9-422d-49a0-c62e-08d4c3af03c6/thumb100p.jpeg
-Senap, flaska|Johnny's|500 g|35,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/d9ae8e33-e75b-4dfa-ee36-08d47f3c1412/thumb100p.jpeg
-Sill i glas|Klädesholmen|250 g|50,00||||||3|https://mpk-product-images.s3.eu-north-1.amazonaws.com/fb6a6caf-1caf-4696-94c8-7c1c26ec8351/thumb100p.jpeg
-Skorpa Kardemumma-|ICA|225 g|24,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/f41d3710-e6c1-402c-eee3-08d4985afd7a/thumb100p.jpeg
-Smoothie|Bravo|1 l|29,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/982a1979-0545-45a8-7524-08d49bf741d5/thumb100p.jpeg
-Snabbkaffe, softpack|Nescafé|200 g|81,90|st|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/0ee82835-dce3-487c-a8a4-08d557864634/thumb100p.jpeg
-Städservetter|ICA|20-70-p|39,00||||||3|https://mpk-product-images.s3.eu-north-1.amazonaws.com/fbc21736-1a01-49ee-bcfe-f1632267ff97/thumb100p.jpeg
-Tomat Romantica- i ask|ICA|300 g|30,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/37ef0089-df37-4044-00bc-08d79dd5d8c1/thumb100p.jpeg
-Tonfisk|ICA|260 g|79,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/d13306b8-f138-41eb-afa5-556c2ec041c3/thumb100p.jpeg
-Torskfilé i bitar|Royal Greenland|375 g|129,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/524e38b6-541e-474c-2cee-08d627f59e83/thumb100p.jpeg
-Tulpaner|ICA|9-p|69,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/60c518ae-3279-47c0-ffa9-08d79dd5d8c0/thumb100p.jpeg
-Tvål Pump-/Tvål, refill|Mirelle|500-750 ml|25,00||||||2|
-Tvål, flytande|Lactacyd|500 ml|69,00||||||2|
-Vegetariska produkter|Anamma|0,75-1 kg|129,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/d4b9e585-62f0-4fb3-a179-d7ed0307cddf/thumb100p.jpeg
-Äpple|ICA||20,00|kg|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/a6cc425b-049a-4f9a-dbf2-08d4a1776a57/thumb100p.jpeg
-Öl 3,5% Bayerskt/Extra Brew, burk, 6-p|Falcon||50,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/d85e853c-bfe9-4deb-aef9-e8f63b757ba2/thumb100p.jpeg
-Öl, alkoholfri, burk, 6-p|Mariestads/Norrlands Guld||65,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/2a1ed1be-47e1-48cc-f25d-08d47f3c1412/thumb100p.jpeg
+Apelsin i nät|ICA|1 kg|15,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/184c5a15-44c6-45da-10a8-08d4985afd7b/thumb300p.jpeg
+Batteri Knappcells-|Energizer|6-p|59,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/39b4c30e-58b9-4ef7-4bf1-08d8eee4b72e/thumb300p.jpeg
+Batteri Max|Energizer|12-p|79,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/0f94f662-aaac-4aea-9edc-30681ae8679e/thumb100p.png
+Brysselkål/Ärtor i påse|ICA|550-600 g|30,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/682b8026-e269-4e5b-f578-08d4985afd7a/thumb300p.jpeg
+Bågar/Chips/Ringar|Estrella|200-275 g|69,00||||||3|https://mpk-product-images.s3.eu-north-1.amazonaws.com/dd05c135-35b1-4a31-9a37-fcc22e1891f9/thumb300p.jpeg
+Caviarmix|ICA|75 g|19,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/da23f3a5-ec26-4025-f2a1-08d4985afd7a/thumb300p.jpeg
+Cheez Dippers/Mini Babybelost/Mini Cubes|Babybel/Skrattande Kon|120-175 g|45,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/cbb9fbbc-82a2-40d1-a3e6-f853fde2b415/thumb300p.jpeg
+Chokladask|Merci|210-250 g|54,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/79149c18-9b30-4367-bc2c-c01c35f2c907/thumb300p.jpeg
+Chokladask|Anthon Berg|387-400 g|129,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/431be533-1daa-4926-971b-86056548e6e5/thumb300p.jpeg
+Dackeost/Grevéost/Herrgårdsost/Prästost/Sveciaost|Arla Ko|ca 667-730 g|89,90|kg|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/e88cdd02-ed67-49aa-b5c9-e8b80b5e884a/thumb100p.jpeg
+Dadlar i ask, färska|ICA|400 g|25,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/b5c88997-a3f0-49d3-85be-08d890aa3ed5/thumb300p.jpeg
+Dammsugare|Electrolux||1299,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/2121d379-4798-4854-0037-08d79dd5d8c1/thumb300p.jpeg
+Dammsugare|Electrolux||999,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/2121d379-4798-4854-0037-08d79dd5d8c1/thumb300p.jpeg
+Dammsugare Ergorapido|Electrolux||999,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/2121d379-4798-4854-0037-08d79dd5d8c1/thumb300p.jpeg
+Deo Roll-on|Dove|50 ml|55,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/79c466f5-5f51-4e40-8b51-2e9ef6cca855/thumb300p.jpeg
+Dessertost|Castello|150 g|45,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/143e2737-2b6d-40bc-e8c4-08d47f3c1412/thumb300p.jpeg
+Digestivekex, original|McVitie's|400 g|24,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/560e543f-dab9-4df3-e199-08d47f3c1412/thumb300p.jpeg
+Dressing/Sås|Eriks|1,7-2,55 dl|35,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/3b45a107-fb34-452b-9358-356940b95e2f/thumb300p.jpeg
+Eltandborste|Oral-B||249,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/106e21b7-5994-42cb-bc3f-71a8968201d5/thumb300p.jpeg
+Fläskkotlett, benfri|ICA|ca 800 g|85,00|kg|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/81ffe68c-4a93-4d14-bdc5-afd3877d0fa3/thumb100p.jpeg
+Färskost|Philadelphia|145-200 g|35,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/428b6601-253d-473f-e95b-08d47f3c1412/thumb300p.jpeg
+Godispåse Bilar/Gott & Blandat|Ahlgrens bilar/Malaco|130-210 g|35,00||||||3|https://mpk-product-images.s3.eu-north-1.amazonaws.com/486da1c6-55e6-4260-f520-08d47f3c1412/thumb300p.jpeg
+Granatäpple|ca 290-350 g||22,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/572eabe9-b119-4d4b-b7c8-cbc9b20e8303/thumb100p.jpeg
+Grevéost/Herrgårdsost/Morfars/Prästost, lagrad|Falbygdens ost|ca 500-720 g|119,00|kg|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/fded0a36-3ef7-4c25-9544-d9c1b19b9ffa/thumb100p.jpeg
+Grilloumiost|Fontana|750 g|79,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/6aa23767-e462-4084-4b42-08d801221ce7/thumb300p.jpeg
+Grisfötter, kokta|Jojjen|600 g|65,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/8378f68e-8afe-4615-bd85-6444a9e73a2d/thumb300p.jpeg
+Grädde Visp-|Arla|5 dl|50,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/da688d49-59e6-44d3-679d-08d47f480a49/thumb300p.jpeg
+Hårstylingprodukter Got2b|Schwarzkopf|16-300 ml|65,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/597e700a-4f81-42ea-84cb-73a4228327cb/thumb300p.jpeg
+Jordnötter|OLW|150-300 g|36,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/ae800353-7ced-45cc-b399-ddf35cbb1e70/thumb300p.jpeg
+Julbukett|||79,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/48c25384-a837-42ba-b03b-9ba1d2b5a5f6/thumb300p.jpeg
+Julkorv, rå|ICA|400 g|35,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/b923cbb7-1e05-4370-5cd7-08d771a2d39f/thumb300p.jpeg
+Julmust, flaska, 12-p|Nygårda||80,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/3b48c56e-2c46-47d9-b026-6aebb312b77a/thumb300p.jpeg
+Julostkaka|Frödinge|750 g|49,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/db662ba2-4e46-4854-683c-08d531cc192d/thumb300p.jpeg
+Julrevbensspjäll av fläskkött, förkokta|ICA|ca 1,25 kg|69,00|kg|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/48235f7c-8c5e-4599-d6ab-08d7681bba89/thumb300p.jpeg
+Julskinka, griljerad, skivad|ICA|500 g|59,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/337f746b-cd4c-4f70-3084-08d627f59e83/thumb300p.jpeg
+Kaffe, hela bönor|Zoegas|450-500 g|155,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/07941cb3-8831-475b-b87a-391f9a9e645e/thumb300p.jpeg
+Kaffekapsel|Starbucks/Zoegas|10-p|89,00||||||3|https://mpk-product-images.s3.eu-north-1.amazonaws.com/d9475b6b-4148-4958-9a06-a6e35fd7bce1/thumb100p.jpeg
+Kakifrukt|ICA|ca 140-175 g|15,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/f3a92e56-84a8-4d00-f45d-08d6cd6642d0/thumb300p.jpeg
+Kapselmaskin Dolce Gusto Minime|Nescafé||449,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/774b238d-ec40-4471-b6f0-cb5c85914ead/thumb300p.jpeg
+Knäckebröd Fäbod-, original/surdeg|Leksands|365-415 g|25,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/791cb5e6-ad26-49fe-a8b0-316a47b67ef5/thumb300p.jpeg
+Kycklinginnerfilé/Kycklinglårfilé|Kronfågel|700 g|100,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/d901be1d-c801-4b83-bd09-38a23eb80a52/thumb300p.jpeg
+Köttbullar Delikatess-, små|Felix|420 g|85,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/0832e1e2-1684-4c9c-fd6d-08d619e10ca3/thumb300p.jpeg
+Köttbullar, original, råa|ICA|300 g|39,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/c285533c-cff2-44f8-fa68-08d562fe98c3/thumb300p.jpeg
+Lax, gravad/kallrökt/najad, skivad|ICA|150 g|75,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/ef4df0fb-afd0-49a9-fc95-08d7999a4fa8/thumb300p.jpeg
+Läsk|Coca-Cola/Fanta/Sprite|2 l|45,00||||||3|https://mpk-product-images.s3.eu-north-1.amazonaws.com/dbeb636b-9e2e-4a9f-ba6e-b9ab346700e1/thumb100p.jpeg
+Lök, röd i nät|ICA|1 kg|13,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/c1e55ecd-5d94-4509-fd9b-08d4985afd7a/thumb300p.jpeg
+Majonnäs i glas|Hellmann's|400 g|47,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/64fd1f07-f5a2-4776-801f-3ae128423fa1/thumb300p.jpeg
+Maskindisk All in 1 Power/Ultimate|Finish|58-76-p|175,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/100c7560-e74c-4d1e-ad83-133fb0998e49/thumb300p.jpeg
+Nötstek av fransyska, nätad|ICA|ca 1,2 kg|149,00|kg|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/b245f10c-d05a-453a-8d7b-d2e52f45baeb/thumb100p.jpeg
+Papper Hushålls-|ICA|8-p|80,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/c70e8794-0e2c-4b6c-ad49-3bcb8bc01581/thumb100p.jpeg
+Papper Toalett-|ICA|6-p|75,00||||||3|https://mpk-product-images.s3.eu-north-1.amazonaws.com/e9744374-9b51-4653-898c-1d846423b8d9/thumb300p.jpeg
+Pepparkakor|ICA|300 g|30,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/afa82b0f-d0b9-4b08-6826-08d47f480a49/thumb300p.jpeg
+Potatis, fast sort i påse|ICA|2 kg|15,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/b3d26d83-b967-4511-fa46-08d4985afd7a/thumb300p.jpeg
+Prinskorv m. tunt skinn|Scan|1 kg|59,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/06d7ce31-b41e-4a2e-69e2-08d535f00adf/thumb300p.jpeg
+Revbensspjäll av fläskkött|ICA|ca 1,1 kg|59,00|kg|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/633a9c89-2807-4cc0-8551-63082161b0c2/thumb300p.jpeg
+Räkor, stora i lake|ICA|170 g|69,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/0b464592-ed3b-4d86-f16a-08d4985afd7a/thumb300p.jpeg
+Rödbetssallad|Rydbergs|400 g|30,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/e2ab0b91-9d83-4227-ea2c-08d47f3c1412/thumb300p.jpeg
+Sallad i påse, eko|ICA I love eco|65 g|29,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/b91008b1-f8a4-48df-fa1c-08d4985afd7a/thumb300p.jpeg
+Senap i tub|Slotts|220 g|25,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/e986239f-1b41-437b-532b-08d569d56bbf/thumb300p.jpeg
+Småcitrus i nät|ICA|1 kg|20,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/2abc1698-45b7-406c-9f59-2c5266c1873f/thumb100p.jpeg
+Smör|Svenskt smör|500 g|40,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/31befa68-e96b-4f6a-48a7-08d47f3b722d/thumb300p.jpeg
+Tandborsthuvud iO, refill|Oral-B|4-p|299,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/054ed777-a2a8-43b4-9514-82014b00924c/thumb300p.jpeg
+Tandborsthuvud, refill|Oral-B|6-p|199,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/fddafbc6-11db-4154-a0be-634fc03f24de/thumb300p.jpeg
+Tandkräm|Zendium|75 ml|39,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/a109bd46-290f-400e-8256-08d49846e02b/thumb300p.jpeg
+Tofu, naturell|ICA|230 g|30,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/5192279b-48d6-4cd0-9e6d-05cc1440f70d/thumb300p.jpeg
+Tomat Babyplommon- i ask|ICA|500 g|30,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/37ef0089-df37-4044-00bc-08d79dd5d8c1/thumb300p.jpeg
+Tonic Water|Fever-Tree|50 cl|59,00||||||3|https://mpk-product-images.s3.eu-north-1.amazonaws.com/da7d0b37-c159-48a0-574c-08d5a1248497/thumb300p.jpeg
+Tuggben|PrimaDog|550 g|99,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/9a19d0d9-3c84-47a7-8f66-08d7b1ab90b6/thumb300p.jpeg
+Tvättmedel, flytande|A+|880-920 ml|110,00||||||3|https://mpk-product-images.s3.eu-north-1.amazonaws.com/7805f62f-7218-4ea0-155d-08d71b9dc131/thumb300p.jpeg
+Vatten, kolsyrat|Loka|1,5 l|29,00||||||3|https://mpk-product-images.s3.eu-north-1.amazonaws.com/b4d4a438-7a1e-4d80-bd2c-4c47d7c9a952/thumb100p.jpeg
+Värmeljus|ICA|50-p|99,00||||||3|https://mpk-product-images.s3.eu-north-1.amazonaws.com/73a39c9d-b821-47fe-b470-fb71ac149871/thumb300p.jpeg
+Yoghurt Mild-, naturell/vanilj|Arla|1 kg|30,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/86604cde-60dd-44e6-64d9-08d68c0a56fe/thumb300p.jpeg
+Äpple Jazz|ICA||30,00|kg|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/24998659-940f-4a4f-fc0a-08d4985afd7a/thumb300p.jpeg
+Öl 3,5%, burk, 6-p|Heineken/Mariestads||57,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/d1726112-7186-4929-f2af-08d47f3c1412/thumb300p.jpeg
 # BUTIK: City Gross Trollhättan
-Antipasti/Tapas de España, skivad|Garant|120 g|39,95|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/7d176865-118e-4a3d-e3f2-08d47f3c1412/thumb100p.jpeg
-Asiatisk färs/Salsicciafärs|Köttkultur|350-400 g|49,95|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/722043d1-5607-4776-b676-1e28c1db8c92/thumb100p.jpeg
-Avokado, 3-p|320 g||19,95|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/f2950552-716a-48a2-8a9d-b971846fe1ae/thumb100p.jpeg
-Bao Buns Gua-, 8-p|Twin Dragon|360 g|34,95|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/bcfa8149-2e93-4f26-98b1-cd8a733a3274/thumb100p.jpeg
-Bestickset|Day|16-p|149,00|frp|||||1|
-Binda|Intuition|10-16-p|48,00||||||3|
-Blandfärs 70/30|City Gross||69,95|kg|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/91f25b20-291b-4ae6-93b2-392d702cd433/thumb100p.jpeg
-Blodgrape|ca 290 g||15,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/c99f2393-f953-48bc-86db-09acec73fbb8/thumb100p.jpeg
-Blue Stiltonost|Clawson||24,95|hg|||||1|
-Brieost Kolibrie|Wernerssons Ost|500 g|54,95|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/6e84fba5-6994-4dfe-eaac-08d47f3c1412/thumb100p.jpeg
-Budapeststubbe/Julstubbe|Butiksbakat|ca 520-565 g|99,95|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/7af9b2bf-d6e0-484e-be6e-b160353dfe2b/thumb100p.jpeg
-Bulle Saffrans-, 8-p|Butiksbakat|ca 430 g|29,95|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/8c982a44-3b45-4707-95d9-bf02eeb2be2e/thumb100p.jpeg
-Byxblöja Baby Dry, maxibox|Pampers|54-78-p|159,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/9f528fd2-d49f-4efa-b08f-41996ae765b6/thumb100p.jpeg
-Chips/Nötmix|Gårdschips/Gårdsnötter|140-150 g|59,00||||||3|https://mpk-product-images.s3.eu-north-1.amazonaws.com/9c4c8c8b-6cad-4603-9494-08d47f4192ef/thumb100p.jpeg
-Chokladask|Ferrero Collection|359 g|129,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/115ccfaf-36aa-484f-8999-08d52aef4f5a/thumb100p.jpeg
-Chokladask|After Eight|400 g|59,95|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/e3d66c71-198f-4a45-b911-616ce04d4dfb/thumb100p.jpeg
-Chokladask Noblesse|Marabou|150 g|34,95|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/0484f3ff-7a97-4a6d-6eaf-08d535f00adf/thumb100p.jpeg
-Chokladbox|Fazer|228-300 g|149,00||||||3|https://mpk-product-images.s3.eu-north-1.amazonaws.com/3dacff7a-21be-4dbd-4856-08d8487d8491/thumb100p.jpeg
-Cider/Öl, alkoholfri, flaska|Carlsberg/Somersby|33 cl|199,00||||||24|
-Citron, eko|Garant EKO|ca 120 g|10,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/c49a8414-c7c6-4594-f3a3-08d4985afd7a/thumb100p.jpeg
-Clementin i låda|2|3 kg|59,95|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/9ee2b003-77ad-492b-bc77-c9a653d16f59/thumb100p.jpeg
-Crème Fraiche|Garant|5 dl|22,95|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/548ed4f0-fd7b-4b30-cfa7-08d5782d674b/thumb100p.jpeg
-Crunchy, choco/yoghurt & jordgubb|Garant|700-725 g|34,95|frp|||||1|
-Dessertost|Castello|150 g|24,95|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/143e2737-2b6d-40bc-e8c4-08d47f3c1412/thumb100p.jpeg
-Dryck Mousserande|Premier|1,5 l|25,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/7d4046e6-e865-463f-81c4-739e9e847891/thumb100p.jpeg
-Energidryck|Nocco|33-35,5 cl|30,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/a3325baf-7f88-4169-9bdf-03f066c3d6ac/thumb100p.jpeg
-Fläskkarré|Dahlbergs Slakteri|ca 2 kg|49,95|kg|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/9eddb30e-072c-4b06-98a6-cc4a15ce596b/thumb100p.jpeg
-Fläskschnitzel av picnicbog, skivad|City Gross||79,95|kg|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/75b80b8a-2655-4b51-9857-ab68318e6d33/thumb100p.jpeg
-Fläskstek av picnicbog|City Gross||69,95|kg|||||1|https://d3hlz95t29ptj0.cloudfront.net/6423cddb-1256-4746-9329-2e0b452c604a/thumb100p.jpeg
-Fritös Varmlufts-|Emerio||699,00|frp|||||1|
-Fryspåse/Plastpåse|Fixa|30-70-p|28,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/336d4400-6d13-4916-93ec-42a0f3fa5c77/thumb100p.jpeg
-Glas Tumbler|Alpina|6-p|79,95|frp|||||1|
-Grevéost/Herrgårdsost/Prästost, lagrad|Allerum|530-675 g|69,95|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/9b9a1aa7-3c15-4873-85f3-0ca0509d190d/thumb100p.jpeg
-Gryta m. glaslock|Master||229,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/518454f2-54f0-46fb-af2c-30bde1f02ef7/thumb100p.jpeg
-Gryta m. glaslock|Master||399,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/518454f2-54f0-46fb-af2c-30bde1f02ef7/thumb100p.jpeg
-Gryta, gjutjärn|Senso Kitchen||499,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/04c7a076-40d9-4827-81f2-591addb55da9/thumb100p.jpeg
-Gryta, gjutjärn|Senso Kitchen||599,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/04c7a076-40d9-4827-81f2-591addb55da9/thumb100p.jpeg
-Hamburgare av nöt/högrev, 2-4-p|Garant|300-452 g|129,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/45bef08f-ad44-4f63-e80f-08d47f3c1412/thumb100p.jpeg
-Hårfärg Blonde/Brilliance/Live|Schwarzkopf||69,95|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/3ff463ec-f963-498e-949a-5eb2e76cb6cf/thumb100p.jpeg
-Juice/Lemonad/Nektar|God Morgon|1 l|45,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/161641dc-05bf-4c93-8f45-08d47f4192ef/thumb100p.jpeg
-Julgran, mini|Hedlunds||249,00|frp|||||1|
-Julgrupp Julmys|||99,95|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/ce38ec73-fbdb-4843-979b-85ed5cb299e2/thumb100p.jpeg
-Julmust, original/sockerfri|Premier|1,5 l|22,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/ed3e8a91-9f22-4d45-8149-de311252eef9/thumb100p.jpeg
-Julmust, original/sockerfri, 12-p|Nygårda||79,00||||||2|
-Julostkaka|Frödinge|750 g|59,95|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/db662ba2-4e46-4854-683c-08d531cc192d/thumb100p.jpeg
-Julservetter|Fixa|20-p|19,95|frp|||||1|
-Julskinka, skivad|Garant|300 g|49,95|frp|||||1|
-Julvört m. russin/Vörtlimpa, skivad|Skogaholm|600 g|28,95|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/2beece02-b23c-47dd-a0a7-8c4a16c0a922/thumb100p.jpeg
-Kaffe, hela bönor|Lavazza|1 kg|179,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/0e083733-1319-4c8e-8fc3-329a199a554e/thumb100p.jpeg
-Kalkon, mini|Ingelsta Kalkon|ca 4,1 kg|74,95|kg|||||1|
-Knivset Chef|Senso Kitchen|4-p|199,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/8f00b39d-d7d3-4646-8e4c-b7434b483fd3/thumb100p.jpeg
-Korv Westerviks-|Jojjen||19,95|hg|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/7a5bd703-4fc7-4b44-b619-db8d3ab1079c/thumb100p.jpeg
-Kyckling Ätklar, skivad/tärnad|Kronfågel|200 g|37,95|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/c4242b8d-5726-4f06-84cb-fbfb6c60db35/thumb100p.jpeg
-Kycklingben|Kronfågel|1 kg|24,95|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/2f1ba7b9-3344-483b-473e-08d47f3b722d/thumb100p.jpeg
-Kycklingköttbullar|Kronfågel|800 g|59,95|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/542b122b-5862-4e5f-bbf8-2721f010f2eb/thumb100p.jpeg
-Köttbullar m. grönsaker|Garant|350 g|22,95|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/876b1c7f-1c41-4d4e-b382-11171b944d4d/thumb100p.jpeg
-Lax, gravad/kallrökt, skivad|Falkenberg Seafood|150 g|69,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/3db20a57-dc23-4233-0e0a-08d8e8d1304c/thumb100p.jpeg
-Laxfilé, hel sida, färsk|Falkenberg Seafood|ca 1,4 kg|129,00|kg|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/50d9e007-ace3-4852-a459-b99e10acccfb/thumb100p.jpeg
-Lök, gul/röd i nät|Garant|1 kg|9,95|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/71cc3e30-b7cb-481d-85af-72f7135fe6ac/thumb100p.jpeg
-Majonnäs i tub|Kavli|275 g|15,95|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/3561c381-8993-4bae-a86e-f6834504942f/thumb100p.jpeg
-Maskindisk All in 1 Power/Ultimate|Finish|70-90-p|199,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/b984701d-436f-4f9f-bc34-1ae39580a199/thumb100p.jpeg
-Maskindiskrengöring|Finish|250-400 ml, 1-p|49,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/941e200a-6971-472a-e823-08d47f3c1412/thumb100p.jpeg
-Matbröd|City Gross|ca 500-900 g|21,95|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/3c30a5c0-b21d-4dd0-b313-51264eca8795/thumb100p.jpeg
-Melon Honungs-, hel|||24,95|kg|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/9cc7bfa9-5295-48a7-9571-5865ecd26376/thumb100p.jpeg
-Minutbiff av nöt, skivad|City Gross||179,00|kg|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/bc3422c0-ad37-48c0-a8c0-39de05dbe2f3/thumb100p.jpeg
-Nudlar, färska|Twin Dragon|180-200 g|25,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/a40275d2-9cd6-4571-99ff-544fcbfcf756/thumb100p.jpeg
-Nötgrytbitar av nötytterlår|City Gross||159,00|kg|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/6a1263ef-77d4-48e3-b979-08d8b8e1b720/thumb100p.jpeg
-Papper Toalett-|Serla|18-p|119,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/d202659a-381d-4e1f-906b-08d5841bf50b/thumb100p.jpeg
-Pastej Grönpeppar-/Gästgifare-|Heberleins||9,95|hg|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/c6f699c3-702c-42f7-acc6-d8cbbb6a13ac/thumb100p.jpeg
-Prinskorv, laktosfri|Garant|240 g|45,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/70b2255b-6880-4231-df6a-08d47f3c1412/thumb100p.jpeg
-Pålägg, skivat, plånboksp.|Jakobsdals|80-120 g|24,95|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/672862f8-3417-465e-a370-1d6df9bab7be/thumb100p.jpeg
-Rosor Rainbow|9-p||99,95|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/91a7f54f-b69d-4a43-bccd-bd002b732402/thumb100p.jpeg
-Rågbröd Danskt-|Garant|320 g|25,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/e3c4c647-6ccb-4567-00b0-08d79dd5d8c1/thumb100p.jpeg
-Rågbröd, 6-p|Garant|300-420 g|30,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/05c691f5-a68a-4ee4-56f9-08d5a1248497/thumb100p.jpeg
-Räkor, skalade, frysta|Omega|400 g|74,95|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/e908853c-68d6-4582-88c5-062019bc0570/thumb100p.jpeg
-Rödbetssallad|Eldorado|400 g|12,95|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/0494b425-be24-478f-e9ed-08d47f3c1412/thumb100p.jpeg
-Sallad Roman- i påse|200 g||14,95|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/9df71594-3264-489d-6fc1-08d4ac1a34ec/thumb100p.jpeg
-Senap Grovstark-/Sötstark-|Johnny's|500 g|18,95|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/d9ae8e33-e75b-4dfa-ee36-08d47f3c1412/thumb100p.jpeg
-Senap Sötstark-, finmalen, flaska|Garant|500 g|14,95|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/c9660b99-23f9-4ecf-ee24-08d47f3c1412/thumb100p.jpeg
-Servetter|Fixa|50-p|69,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/5b0d0e79-599f-4ab4-92d4-08d47f4192ef/thumb100p.jpeg
-Sesamfrön Vita, rostade|Twin Dragon|150 g|29,95|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/52fa28d9-3414-46cd-a372-3c76d753b550/thumb100p.jpeg
-Sill Inläggnings-, 5-minuters|Abba|430 g|39,95|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/bc3ad398-350b-41cc-89c6-e70b01f05561/thumb100p.jpeg
-Sill Senaps- i glas|Garant|220 g|19,95|frp|||||1|
-Sill, inlagd|Klädesholmen|420 g|29,95|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/408beb3f-9184-4c00-b7e1-3e981c4fcff1/thumb100p.jpeg
-Smör & Raps, bredbart|Gårdens Guld|500 g|36,95|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/21aaf36b-d846-4687-9e60-7ebd1c1b5f43/thumb100p.jpeg
-Snäcka Kanel-/Pistage-/Vanilj-, 10-p|Butiksbakat|ca 810-950 g|47,95|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/e03277e7-bef3-47b9-8055-97f0f2c80173/thumb100p.jpeg
-Spareribs av fläskkött|Dahlbergs Slakteri/Dalsjöfors Kött/Scan|ca 1,1-1,3 kg|59,95|kg|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/a54ba2ab-4102-46d8-fb60-08d50583f42b/thumb100p.jpeg
-Stektermometer, digital|Fixa||99,95|frp|||||1|
-Ströbröd Panko-|Twin Dragon|500 g|31,95|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/f8265af7-bc5f-4781-a5a4-94ea1a9cbcba/thumb100p.jpeg
-Sås Koreansk|Twin Dragon|2,2 dl|29,95|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/2018dc18-aac4-4f20-885d-86fff465de87/thumb100p.jpeg
-T-bone Steak av nöt, hängmörad|Blue Smoke|ca 550 g|199,00|kg|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/9848b12e-1451-450c-a9fc-6fcff62479b2/thumb100p.jpeg
-Tacokrydda/Tacosås/Tortilla Soft-|Santa Maria|28-320 g|99,00||||||10|https://mpk-product-images.s3.eu-north-1.amazonaws.com/4c0b7a56-9557-4c72-f104-08d47f3c1412/thumb100p.jpeg
-Tampong|Intuition|16-p|32,00||||||2|
-Toalettrengöring Aktiv Gel|Duck|750 ml|35,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/32f2d2b1-b700-4331-bb46-b3359387a932/thumb100p.jpeg
-Trosskydd|Intuition|30-p|35,00||||||2|
-Vinglas|Alpina|6-p|149,00|frp|||||1|
-Värmeljus|Fixa|50-p|39,95|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/dfc746c1-e329-4975-89cc-dba6bbf7f756/thumb100p.jpeg
-Västerbottensost, mittbit, lagrad|Norrmejerier|ca 1 kg|259,00|kg|||||1|
-Äpple i påse, röda|1 kg||14,95|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/e0144e18-683a-4146-831c-2474635ccf84/thumb100p.jpeg
+Aluminiumfolie|Toppits||26,95|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/2cc8bf31-dd7e-4145-151a-08d71b9dc131/thumb300p.jpeg
+Brillat Savarin|Briarde||34,95|hg|||||1|
+Brysselkål i påse|400 g||12,95|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/0e21f517-9769-427b-73a9-08d4ac1a34ec/thumb300p.jpeg
+Carlssons Fyrkant/Originalrost, skivad|Skogaholm|0,7-1 kg|23,95|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/4c2e9350-ad28-449c-49e7-08d47f3b722d/thumb300p.jpeg
+Champagneglas|Alpina|6-p|149,00|frp|||||1|
+Cheddarost|Kvibille|ca 0,5-1,4 kg|99,95|kg|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/caccf8d8-2714-44af-af18-eff15c69f3f7/thumb100p.jpeg
+Chips|Pringles|160-165 g|55,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/ef47ffae-b6a1-435a-8c3f-e4e933c75702/thumb300p.jpeg
+Chokladask Champs Elysées|Lindt|469 g|219,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/d725c69b-120a-45e0-b374-3c88c6cc65f7/thumb300p.jpeg
+Chokladask Guld|Anthon Berg|400 g|119,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/431be533-1daa-4926-971b-86056548e6e5/thumb300p.jpeg
+Chokladask Klassiker Deluxe|Fazer|380 g|69,95|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/eb608231-28e6-428f-bdaf-a923a0825090/thumb300p.jpeg
+Clementin i korg|900 g||19,95|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/c38d5fd9-d7d5-4900-b7d1-5f4a790c418c/thumb300p.jpeg
+Dammsugarmunstycke NXT|Twinner||249,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/07384e29-875b-4500-a48a-79e0d3a91249/thumb300p.jpeg
+Dammsugarpåse|Swirl|4-p|79,95|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/e2712b45-9b43-4d2b-02c7-08d692e9ad3c/thumb300p.jpeg
+Energidryck, burk|Monster Energy/Reign|35,5-50 cl|99,00||||||8|https://mpk-product-images.s3.eu-north-1.amazonaws.com/390addad-d4d1-4bed-f152-08d47f3c1412/thumb100p.jpeg
+Fläskkarré, benfri|City Gross||89,95|kg|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/eaf5362f-ccc0-422c-adb7-46a9675282a8/thumb100p.jpeg
+Fläskkarré, benfri, skivad|City Gross||99,95|kg|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/255d8cd8-8281-4320-a244-2dc8f516b346/thumb300p.jpeg
+Fläskytterfilé|Scan|ca 1 kg|89,95|kg|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/a3c57f10-72cd-4d5e-8b7a-a690ba4c7a0c/thumb300p.jpeg
+Fralla, 10-p|Butiksbakat|ca 540-675 g|37,95|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/75b57798-84b3-4a05-bcd0-d4724b19d9ed/thumb300p.jpeg
+Fryspåse|Toppits|20-45-p|32,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/9d4bad6b-efa4-417c-a93b-8a5954353cdc/thumb300p.jpeg
+Glögg, smaksatt|Saturnus 1893|50 cl|24,95|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/46167191-680e-423d-9c75-fdfd9e3994ee/thumb300p.jpeg
+Granatäpple|ca 289 g||30,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/4c92bbc4-451d-4539-94e1-04323533613c/thumb300p.jpeg
+Grevéost/Herrgårdsost/Prästost|Garant|ca 650-730 g|79,95|kg|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/9afd4ec9-52ad-4ce2-9247-c357d29ad2e1/thumb100p.jpeg
+Gruyèreost|Lustenberger le Superbe|150 g|49,95|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/1b72d72c-3196-4ee2-abe8-cd1ec965d1cd/thumb300p.jpeg
+Grönkål i påse, eko|Garant EKO|250 g|24,95|frp|||||1|
+Hamburgerbröd Frisco, 4-p|Korvbrödsbagarn|324 g|19,95|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/e7360cfb-3e26-4ac0-e14a-08d47f3c1412/thumb300p.jpeg
+Helgskinka av kalkon|Ingelsta Kalkon|ca 1,4 kg|139,00|kg|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/bda873db-0951-4c74-a3c6-a2bbd6594c62/thumb100p.jpeg
+Hårfärg Nutrisse|Garnier||64,95|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/0f49c276-20ec-4821-5655-08d569d56bbf/thumb300p.jpeg
+iKaffe, mjölkfri|Oatly|1 l|30,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/73373a0e-4752-4c55-9c8c-fa1c0a3bbab6/thumb300p.jpeg
+Juice|Bravo|1,75-2 l|32,95|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/83f564ff-59d5-41ef-815e-0d35b4973e9b/thumb300p.jpeg
+Julgrupp Julefrid|||149,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/9cd89447-3d3c-46f9-b0b1-08d892608d97/thumb300p.jpeg
+Julmust/Läsk, burk, 20-p|Apotekarnes/Pepsi Max||99,00|frp|||||1|
+Julprinsesstårta, 6-8 port.|Butiksbakat|ca 795 g|149,00|frp|||||1|
+Julprinskorv|Scan|600 g|44,95|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/98ff78f1-3db1-4e33-9dc8-a80875558ec0/thumb300p.jpeg
+Julrevbensspjäll av fläskkött, mörmarinerade|Dahlbergs Slakteri|ca 1 kg|49,95|kg|||||1|
+Julskinka, griljerad, skivad|Brödernas||19,95|hg|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/a52edcab-5685-4db0-9491-84fd61ba3f81/thumb300p.jpeg
+Kalkon, mini|Ingelsta Kalkon|ca 3,2 kg|99,95|kg|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/f20c424b-e214-4e0c-3e0b-08d525be06e9/thumb100p.jpeg
+Kalvsylta/Pressylta Gammaldags|Jojjen||21,95|hg|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/7625ed67-e5d9-4a7f-995b-b946a47390a6/thumb100p.jpeg
+Kattgodis|Dreamies|60 g|30,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/f0e2e67c-5a67-428b-90de-08d47f4192ef/thumb300p.jpeg
+Kattmat Menybox, 48-p|Mjau||179,00|frp|||||1|
+Kattmat, mousse|Mjau|85 g|40,00||||||5|
+Kavring/Vörtbröd, utan russin|Pågen|500-550 g|29,95|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/6ec24027-542c-4fdf-79cc-08d481d05088/thumb300p.jpeg
+Kex|TUC|100 g|20,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/5b98e73e-42a0-421e-e1a7-08d47f3c1412/thumb300p.jpeg
+Kex|Göteborgs kex Utvalda|100-150 g|21,95|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/dcd07801-5d1e-4d59-e263-08d47f3c1412/thumb300p.jpeg
+Korvbröd Durum-, stora, 8-p|Korvbrödsbagarn|400 g|27,95|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/13839e46-9cc2-4cce-6777-08d47f480a49/thumb300p.jpeg
+Krydda i flowpack, färsk|Garant|15-30 g|9,95|frp|||||1|
+Köttbullar Delikatess-, små|Felix|600 g|69,95|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/b2dae089-76a7-4060-a2e0-465c52867afd/thumb300p.jpeg
+Köttbullar Mammas-|Scan|1 kg|69,95|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/0fcc79d0-8aa3-4f91-8a2d-f2a5d84dfb30/thumb300p.jpeg
+Laxfilé, dubbel, varmrökt|Manuella disken||249,00|kg|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/081928a0-64f2-4af1-8165-f252767aa7ab/thumb100p.jpeg
+Läsk|Coca-Cola/Coca-Cola Zero/Fanta/Sprite|1,5 l|59,00||||||5|https://mpk-product-images.s3.eu-north-1.amazonaws.com/a7d4ebba-b2f8-49f0-a8ce-29fa8fb34bef/thumb300p.jpeg
+Majonnäs i glas|Hellmann's|400 g|24,95|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/64fd1f07-f5a2-4776-801f-3ae128423fa1/thumb300p.jpeg
+Margarin Bords-|Bregott|350-500 g|34,95|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/038214e3-1613-4549-9c3a-620c81eaa6fc/thumb300p.jpeg
+Marschall|Fixa|2-p|19,95|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/9335653b-2c62-4396-f3c7-08d752490d14/thumb300p.jpeg
+Marschall, stor|Fixa||29,95|frp|||||1|
+Matlåda, glas m. lock|Fixa||24,95|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/310ead47-50a8-45c2-8dca-5ffd3648cfd0/thumb300p.jpeg
+Medwurst Cognacs-|Garant|350 g|29,95|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/acb7aacd-ece4-4e97-b981-342d3b5ca412/thumb300p.jpeg
+Nötrulle|City Gross||169,00|kg|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/640b762d-6cbf-4e73-922e-44cf15a4519c/thumb300p.jpeg
+Onsalakorv|Lönneberga|250-300 g|34,95|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/d4924940-28b0-48f4-e201-08d47f3c1412/thumb300p.jpeg
+Parmesanost Parmigiano Reggiano, lagrad|Garant|150 g|44,95|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/bd0b3a22-3fb9-46d5-1e57-08d9127407b0/thumb300p.jpeg
+Persimon|ca 170 g||20,00||||||3|https://mpk-product-images.s3.eu-north-1.amazonaws.com/950f0b16-0b0d-4178-9052-f26f52c1aff9/thumb300p.jpeg
+Pommes|Garant|0,6-1 kg|45,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/c41a641a-2bfd-4a51-e409-08d47f3c1412/thumb300p.jpeg
+Potatis, fast/mjölig i påse|Garant|900 g|12,95|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/f7d29d51-9e72-4750-9634-08d73c9d753d/thumb300p.jpeg
+Risgröt, rullpack|Felix|500 g|25,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/d4371bde-586d-476a-ebdf-08d47f3c1412/thumb300p.jpeg
+Rostbiffstek av nöt|City Gross||199,00|kg|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/ef69e489-9fa7-48a1-b938-98b91255c762/thumb300p.jpeg
+Räkor m. skal 70/90, frysta|Royal Greenland|700 g|84,95|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/18f43f1a-d930-4b51-b030-f5861460c593/thumb300p.jpeg
+Rödbetssallad|Rydbergs|400 g|15,95|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/e2ab0b91-9d83-4227-ea2c-08d47f3c1412/thumb300p.jpeg
+Rödkål/Vitkål|||9,95|kg|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/1b02e56b-0f99-4efc-73a5-08d4ac1a34ec/thumb300p.jpeg
+Servetter Nyårs-|Hedlunds|16-p|39,95|frp|||||1|
+Sillinläggning|Manuella disken||15,95|hg|||||1|
+Sjömansbiff av nöt|City Gross||179,00|kg|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/543748ec-e5b6-4233-9e2b-e7e590c9a0eb/thumb100p.jpeg
+Smör|Valio|500 g|49,95|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/00e61355-6ef3-4678-6a8f-08d535f00adf/thumb100p.jpeg
+Spareribs av fläskkött, grillade|Dalsjöfors Kött||79,95|kg|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/fd085cb2-1557-43d2-9460-c9c81543288d/thumb100p.jpeg
+Surdegsbröd|Butiksbakat||49,95|kg|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/983b7a33-088b-4b5b-9fc4-f1311a512e26/thumb100p.jpeg
+Sås Rom-, laktosfri|Manuella disken||11,95|hg|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/fa8c127b-bd0f-4f45-0ee7-08d8c7d00274/thumb300p.jpeg
+Tvättmedel, flytande/pulver|A+|880-920 ml, 725 g|75,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/7805f62f-7218-4ea0-155d-08d71b9dc131/thumb300p.jpeg
+Vin, mousserande, alkoholfritt|Richard Juhlin|75 cl|79,95|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/46405ef3-1c0a-47ef-4bc4-08d8487d8491/thumb300p.jpeg
+Västerbottensost, lagrad|Norrmejerier|450 g|89,95|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/fa9026ba-53fe-478d-7669-08d535f00adf/thumb300p.jpeg
+Ädelost, klassisk/grädd/special|Kvibille|140 g|23,95|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/ce63bfeb-23de-4d79-a941-75a0f7f610d9/thumb300p.jpeg
+Ägg|Stjärnägg|15-p|20,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/6a436f3d-11cb-44ac-bce3-08d48ae6d3d8/thumb300p.jpeg
+Äpple Ingrid Marie|||24,95|kg|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/0288bcb8-2c44-4f09-ff67-08d4ca8f0092/thumb300p.jpeg
 # BUTIK: Hemköp Trollhättan Kungsgatan
-Apelsin Navelinas|||20,00|kg|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/4ef74bdb-1611-4a1b-2044-08d4c51c93ea/thumb100p.jpeg
-Avokado i nät|700 g||25,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/91d3a6c0-df9d-4f01-8444-a2472679e707/thumb100p.jpeg
-Blandfärs, eko|Garant EKO|500 g|67,95|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/3511dca3-e112-4dc5-ae93-3afcca0815e1/thumb100p.jpeg
-Blodgrape|||5,00|st|||||1|
-Brieost/Camembertost|Président|200-250 g|33,95|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/8368b9db-6b92-420e-e878-08d47f3c1412/thumb100p.jpeg
-Bärdryck/Fruktdryck, koncentrat|Kiviks Musteri|20 cl|6,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/a26cdd2e-98d3-40fb-84da-f6213046316b/thumb100p.jpeg
-Cheddarost, lagrad/mild|Kvibille|ca 0,5-1,4 kg|129,00|kg|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/caccf8d8-2714-44af-af18-eff15c69f3f7/thumb100p.jpeg
-Chips|Doritos/Lay's|160-185 g|49,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/6246682b-9216-489f-f70c-08d47f3c1412/thumb100p.jpeg
-Chokladask|Fazer|228-300 g|49,95|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/3dacff7a-21be-4dbd-4856-08d8487d8491/thumb100p.jpeg
-Chokladask|Merci|400 g|99,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/cf769642-ec68-472b-98db-adba138188f0/thumb100p.jpeg
-Chokladask Guld|Anthon Berg|400 g|129,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/431be533-1daa-4926-971b-86056548e6e5/thumb100p.jpeg
-Chokladask Klassiker|Fazer|250 g|59,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/2a6459d6-83d0-48c6-89f5-db899fe008e9/thumb100p.jpeg
-Chokladask Lindor|Lindt|337 g|109,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/19522ad7-a1f4-4fec-89f6-baaa29df8835/thumb100p.jpeg
-Chokladask Noblesse|Marabou|150 g|30,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/0484f3ff-7a97-4a6d-6eaf-08d535f00adf/thumb100p.jpeg
-Citron, eko|||5,00|st|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/6fb11efe-7788-41da-bd7d-378b6115a51c/thumb100p.jpeg
-Crème Fraiche, eko|Garant EKO|2 dl|13,95|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/f4d85589-bfdb-4c87-82eb-7fc83a2a6f28/thumb100p.jpeg
-Fish & Fun/Fiskfilé Sprödbakad/Fiskpinnar Frasiga|Findus|352-450 g|35,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/5ddf7566-31ca-4ae6-faed-08d6191b1ea2/thumb100p.jpeg
-Frukt, konserv|Del Monte|415 g|24,95|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/721ad4b5-9cc8-4712-e31d-08d47f3c1412/thumb100p.jpeg
-Gelé, röd/svart|Garant|225 g|16,95|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/c7c4a5b7-864e-4fba-e0c9-08d47f3c1412/thumb100p.jpeg
-Grevéost/Herrgårdsost/Prästost|Allerum|400 g|55,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/6b459162-9673-45df-5428-08d569d56bbf/thumb100p.jpeg
-Gruyèreost|Engelmanns|ca 140 g|38,95|hg|||||1|
-Grädde Visp-|Arla|5 dl|25,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/82eaccd2-bbdc-44b8-7743-08d49846e02b/thumb100p.jpeg
-Gurka|||10,00|st|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/8d653c46-604e-44e7-6fa9-08d4ac1a34ec/thumb100p.jpeg
-Jubileumsbröd|Östras bröd|1 kg|25,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/23bcd195-0b62-4c8a-8f5e-3a25db8172b3/thumb100p.jpeg
-Julmust|Nygårda|1,5 l|12,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/f25dd8c4-5946-467e-b700-afaf6075e9cd/thumb100p.jpeg
-Julostkaka|Frödinge|750 g|59,95|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/db662ba2-4e46-4854-683c-08d531cc192d/thumb100p.jpeg
-Julskinka, kokt, utan svål|Garant|ca 1 kg|69,95|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/6de71e2d-a7bc-43c8-b023-61ac7d3025be/thumb100p.jpeg
-Julvört/Vörtlimpa, skivad|Skogaholm|600 g|32,95|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/2beece02-b23c-47dd-a0a7-8c4a16c0a922/thumb100p.jpeg
-Kaffe, hela bönor|Lavazza|1 kg|149,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/0e083733-1319-4c8e-8fc3-329a199a554e/thumb100p.jpeg
-Kokosmjölk, tetrapack|Garant|2,5 dl|12,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/4c45bc5a-9c94-42be-b877-1498b6565fba/thumb100p.jpeg
-Kronljus|Fixa|10-p|49,95|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/4a33f3ef-6c5e-402d-ce9c-08d4f98bb95d/thumb100p.jpeg
-Kycklingbröstfilé|Garant|1 kg|89,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/804ee4fc-d98e-4664-4729-08d47f3b722d/thumb100p.jpeg
-Kycklingdelar|GuldFågeln|350-500 g|34,95|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/15941910-86be-4c74-478d-08d47f3b722d/thumb100p.jpeg
-Köttbullar|Garant|350 g|18,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/66a17b5f-327d-4858-e798-08d47f3c1412/thumb100p.jpeg
-Köttbullar Delikatess-, små|Felix|420 g|49,95|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/57ab2ca3-4be1-4b29-b1c4-e29e6744623a/thumb100p.jpeg
-Laxfilé, hel sida, färsk|Falkenberg Seafood|ca 1,4 kg|129,00|kg|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/0bc9998d-8499-471b-9793-b3ccb010c0a1/thumb100p.jpeg
-Lussekatt|Bonjour/Dafgårds|60-70 g|6,00|st|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/1f8db994-72b0-4bfd-848c-2c5988bcdf9a/thumb100p.jpeg
-Läsk, 6-p|Pepsi/Zingo||31,95|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/2ca12293-9af7-442a-bc0f-ea609915ec0d/thumb100p.jpeg
-Majonnäs i tub|Kavli|275 g|16,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/3561c381-8993-4bae-a86e-f6834504942f/thumb100p.jpeg
-Mandelmassa|Odense|200 g|26,95|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/f5b07afd-c886-49f5-e218-08d4985afd7a/thumb100p.jpeg
-Marschall|Fixa|2-p|35,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/9335653b-2c62-4396-f3c7-08d752490d14/thumb100p.jpeg
-Maskindisk All in 1 Power/Ultimate|Finish|58-76-p|69,95|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/fad0b4d0-76f8-4488-820f-03a5da5b9385/thumb100p.jpeg
-Matjessill, i bit|Eldorado|200 g|10,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/b7eb94dd-1ec7-4f38-b2f8-a1420d55fde0/thumb100p.jpeg
-Matlagningsvin|Garant|25 cl|25,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/2a7a3dc9-1148-4132-14a6-08d71b9dc131/thumb100p.jpeg
-Nudlar Ägg-|Spicefield|250 g|8,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/4c2207f6-42a2-4387-ae24-0efb71cf443f/thumb100p.jpeg
-Nötfärs|Garant|800 g|99,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/fc2a9b48-c498-46ad-9ddd-1c463e1d6e86/thumb100p.jpeg
-Papper Toalett- Natur|Fixa|16-p|69,95|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/4aa71097-ebf3-485d-a90d-35ab64e25968/thumb100p.jpeg
-Pasta, korta former, eko|Garant EKO|500 g|13,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/7174e905-d01d-4c83-45a6-08d7e1df2c06/thumb100p.jpeg
-Pizza|Dr. Oetker Ristorante|320-385 g|30,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/27055bae-1dd7-4158-92de-1836ce0d8725/thumb100p.jpeg
-Prinskorv Jul-, skinnfri|Scan|600 g|49,95|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/98ff78f1-3db1-4e33-9dc8-a80875558ec0/thumb100p.jpeg
-Proteinbar, soft|Powerking|45 g|13,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/088606e9-04b6-45de-b112-16ec66e688b2/thumb100p.jpeg
-Revbensspjäll av fläskkött, tjocka|Dalsjöfors Kött|ca 1,1 kg|69,95|kg|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/4b1cd867-a5dc-4276-895a-08d54bf98937/thumb100p.jpeg
-Rödbetssallad|Rydbergs|200 g|10,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/a6a0560c-6bd4-4e66-ea30-08d47f3c1412/thumb100p.jpeg
-Salamichips/-snacks/-sticks|Gøl|70-80 g|20,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/9892dad1-35d4-429c-dff0-08d47f3c1412/thumb100p.jpeg
-Schnitzel av fläskkött, panerad|Garant|300 g|39,95|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/f6945c86-2cc7-4622-81e5-292e3547fe32/thumb100p.jpeg
-Senap Grovstark-/Sötstark-|Johnny's|500 g|18,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/d9ae8e33-e75b-4dfa-ee36-08d47f3c1412/thumb100p.jpeg
-Sill i småglas|Abba|220-245 g|40,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/c200fc9b-a20d-470b-89c9-9f6692bff7f9/thumb100p.jpeg
-Smör, normalsaltat|Svenskt smör|500 g|45,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/31befa68-e96b-4f6a-48a7-08d47f3b722d/thumb100p.jpeg
-Snabbkaffe Gold|Nescafé|150 g|69,95|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/3d04fe85-2bdd-4469-536e-08d569d56bbf/thumb100p.jpeg
-Sås Aioli-/Bearnaise-|Lohmanders|2,3 dl|20,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/1a1726ef-878f-4287-3e01-08d61e8be335/thumb100p.jpeg
-Tampong|O.b.|16-p|25,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/8b3c25fb-d94c-4890-9a6a-8649349f6635/thumb100p.jpeg
-Tandkräm|Oral-B|75 ml|16,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/d948aebd-d0d7-48b1-a9d9-406f65b6e733/thumb100p.jpeg
-Toalettrengöring Aktiv Gel|Duck|750 ml|20,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/32f2d2b1-b700-4331-bb46-b3359387a932/thumb100p.jpeg
-Tofu, eko|Yipin|200-400 g|25,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/9e1d62b1-1a36-404f-d2c9-08d4f98bb95d/thumb100p.jpeg
-Tulpaner|7-p||49,95|frp|||||1|
-Tvättmedel, flytande|Via|760 ml|79,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/b4b96d89-04c7-48ac-bbf2-a315535d8ec0/thumb100p.jpeg
-Vallmobröd, butiksbakat|Dafgårds|280 g|15,00|st|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/7cc02c1b-e30b-48a4-a1aa-4036be0f1265/thumb100p.jpeg
-Yoghurt|Yoggi|1 kg|20,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/c4040c42-e2b1-416b-f10e-08d47f3c1412/thumb100p.jpeg
-Ädelost|Kvibille|140 g|25,95|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/22452f5d-2d29-4272-e8a2-08d47f3c1412/thumb100p.jpeg
-Äpple i påse|1 kg||15,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/c98c448d-8fee-4ff2-3eae-08d61e8be335/thumb100p.jpeg
+Barnmat, klämpåse, eko|minstingen|90 g|8,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/f09d28a0-c0a5-4854-dae5-08d4a1776a57/thumb300p.jpeg
+Binda/Trosskydd|Always|12-60-p|45,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/0cff16b3-1823-46b9-f5bb-08d47f3c1412/thumb300p.jpeg
+Blodapelsin i nät|1 kg||25,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/d91c7e56-eb10-4a11-ff69-08d4ca8f0092/thumb300p.jpeg
+Brysselkål i påse|400 g||10,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/0e21f517-9769-427b-73a9-08d4ac1a34ec/thumb300p.jpeg
+Cambozolaost|Käserei Champingnon/Wernerssons Ost||22,95|hg|||||1|
+Cheez Dippers/Mini cubes/Mjukost i ask/Smältost|Skrattande Kon|125-175 g|19,95|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/125fa3af-3b47-4577-ba69-d9b7290a26e3/thumb300p.jpeg
+Chips/Nötmix|Gårdschips/Gårdsnötter|140-150 g|18,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/9c4c8c8b-6cad-4603-9494-08d47f4192ef/thumb300p.jpeg
+Chokladask|After Eight|200 g|30,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/2b3c679d-684d-490d-f598-08d47f3c1412/thumb300p.jpeg
+Chokladask|Ferrero Rocher|200 g|59,95|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/b2da1624-fe94-4d21-f564-08d47f3c1412/thumb300p.jpeg
+Chokladask Guld|Anthon Berg|400 g|129,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/431be533-1daa-4926-971b-86056548e6e5/thumb300p.jpeg
+Chokladask Klassiker Deluxe|Fazer|380 g|99,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/eb608231-28e6-428f-bdaf-a923a0825090/thumb300p.jpeg
+Chokladask Wienernougat|Fazer|210 g|69,95|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/179dbd11-8ecc-47c6-1485-08d4985afd7b/thumb300p.jpeg
+Ciabatta, butiksbakad|Dafgårds|150 g|8,00|st|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/0c88f3b6-55ef-4b17-92c6-9e0762550486/thumb300p.jpeg
+Citron i nät|500 g||10,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/b7911019-ea98-41ae-7023-08d4ac1a34ec/thumb300p.jpeg
+Clementin|||20,00|kg|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/17cea272-5c90-407b-fef6-08d4ca8f0092/thumb300p.jpeg
+Crème Fraiche|Garant|2 dl|8,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/640b610d-6355-4d76-d860-08d4985afd7a/thumb300p.jpeg
+Dammvippa/Golvmopp, refill|Swiffer|5-18-p|49,95|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/f3cbe5ae-9e36-499f-bb75-29015baf5e3e/thumb300p.jpeg
+Dill/Gräslök i påse|Garant|15-20 g|10,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/5daabaf2-df57-41f5-8dc5-4c5ba8b3ce29/thumb300p.jpeg
+Falukorv|Garant|300 g|12,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/e599893d-a74f-42db-a1fd-0f1611e49b00/thumb300p.jpeg
+Fish & Crisp|Findus|480-490 g|49,95|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/b8d09ad2-c820-41bc-fc45-08d562fe98c3/thumb300p.jpeg
+Flingsalt|Garant|170 g|17,95|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/95582710-f3d5-4859-84b2-280bdc2e8437/thumb300p.jpeg
+Fläskkarré, vedrökt|Jokkmokks korv & Rökeri||19,95|hg|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/9f803d06-92c9-48d2-ad25-f6d71b5ffe7b/thumb300p.jpeg
+Färskost|Philadelphia|145-200 g|18,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/428b6601-253d-473f-e95b-08d47f3c1412/thumb300p.jpeg
+Färskpasta, fylld|Giovanni Rana|250 g|37,95|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/a8ef7c55-fd02-4443-906c-04ff76ee0a8b/thumb300p.jpeg
+Glassås|Dazzley|3 dl|24,95|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/0dc8d6cf-bee6-473f-9c4e-c6e553a2a914/thumb300p.jpeg
+Granatäpple|||10,00|st|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/2686d9ed-4b1e-41ac-8a2c-38f5be5bd2a9/thumb300p.jpeg
+Grädde Visp-|Garant|3 dl|15,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/458a7d59-bc82-433b-92b1-f9c53811945d/thumb300p.jpeg
+Gräddglass|Sia Glass|5 dl|15,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/c764ea92-2897-4229-f89a-08d47f3c1412/thumb300p.jpeg
+Grönkål i påse, eko|Garant EKO|225 g|22,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/b7fa4538-9174-4390-a622-08d7358bd1b3/thumb300p.jpeg
+Gurka Smörgås-/Rödbetor, skivad, inlagd|Felix|240-280 g|19,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/4ec09d23-f112-4827-9342-7da83d1a909a/thumb300p.jpeg
+Haricots verts i påse, eko|Garant EKO|450 g|15,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/cbfe53ba-0947-420c-b5d1-ecc8cfefdf2b/thumb300p.jpeg
+iKaffe, mjölkfri|Oatly|1 l|15,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/73373a0e-4752-4c55-9c8c-fa1c0a3bbab6/thumb300p.jpeg
+Juice|Bravo|1 l|20,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/fc885081-d923-444d-a553-e1588f1d984a/thumb300p.jpeg
+Julefröjd/Kavring/Vörtbröd, skivat|Pågen|500-600 g|30,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/6ec24027-542c-4fdf-79cc-08d481d05088/thumb300p.jpeg
+Julkorv, rå|Garant|ca 400 g|69,95|kg|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/d0961b72-3138-4589-6a55-08d535f00adf/thumb100p.jpeg
+Kaffe, hela bönor, original/eko|Arvid Nordquist|450-500 g|79,95|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/7970f543-9e98-4fa5-ebf7-08d47f3c1412/thumb300p.jpeg
+Kebab, färdiglagad|Schysst käk|275 g|79,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/8cd6f02f-54fc-4287-a6e1-e32350fe1534/thumb300p.jpeg
+Kex|TUC|100 g|10,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/5b98e73e-42a0-421e-e1a7-08d47f3c1412/thumb300p.jpeg
+Kex|Göteborgs kex Utvalda|100-150 g|24,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/dcd07801-5d1e-4d59-e263-08d47f3c1412/thumb300p.jpeg
+Kladdkaka, mjölkfri|Fria|400 g|39,95|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/8c5a1b19-e508-424e-547c-08d569d56bbf/thumb300p.jpeg
+Kycklingklubba, grillad, 2-p|Kronfågel||30,00|st|||||1|
+Köttbullar Delikatess-|Garant|450 g|30,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/0872897b-534e-418f-aa60-d5ec5d3bfd8a/thumb300p.jpeg
+Lax, gravad/kallrökt, skivad|Falkenberg Seafood|150 g|35,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/3db20a57-dc23-4233-0e0a-08d8e8d1304c/thumb300p.jpeg
+Läsk, burk, 6-p|Coca-Cola/Fanta||30,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/c31dbcf8-cdcf-4f72-abc1-2f393b108d4a/thumb300p.jpeg
+Lök, gul/röd i nät|Garant|1 kg|8,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/20ee2ab6-a6be-460e-6fae-08d4ac1a34ec/thumb300p.jpeg
+Majonnäs|Garant|350 g|17,95|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/6c91bf90-267c-4d8e-2b62-08d82f085c64/thumb300p.jpeg
+Margarin Bords-|Bregott|350-500 g|39,95|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/038214e3-1613-4549-9c3a-620c81eaa6fc/thumb300p.jpeg
+Morot i påse|Garant|1 kg|6,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/d97b94bd-fba7-4c69-9fdc-08d5695a56b9/thumb300p.jpeg
+Muffins|Aunt Mabel|95 g|8,00|st|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/65be1496-1cc4-43f0-2de0-08d7ec3403cc/thumb300p.jpeg
+Naturgodis|Pick & Mix||14,95|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/2c484d2d-fe43-4c0c-8fac-b1a815c116e4/thumb100p.jpeg
+Nötfärs, eko|Garant EKO|500 g|84,95|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/6e53d30e-ce36-4605-a621-122841606b00/thumb300p.jpeg
+Paj|Carolines kök|300 g|44,95|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/3ab3ffbc-e45c-413f-b1bc-25e1c9a8a044/thumb300p.jpeg
+Pajdeg/Smördeg|Garant|230-250 g|15,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/a6f76739-a175-43a2-bf9c-77fe0ead5263/thumb300p.jpeg
+Papper Hushålls-|Fixa|4-p|28,95|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/c05134d5-560a-4ee9-b528-f15b5b4d5593/thumb300p.jpeg
+Pizza|Grandiosa|350 g|69,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/20f0b56e-1e85-40dc-a145-057a088c9df3/thumb300p.jpeg
+Potatisgratäng/Rotfruktsgratäng|Peka|700-800 g|25,95|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/1cb7a0a4-c852-445e-e9b1-08d47f3c1412/thumb300p.jpeg
+Prinskorv, laktosfri|Garant|240 g|15,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/70b2255b-6880-4231-df6a-08d47f3c1412/thumb300p.jpeg
+Pulled Pork, förkokt|Garant|450 g|39,95|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/813132e6-8cc8-47db-9fb5-d9dfc837e87f/thumb300p.jpeg
+Pålägg, skivat, plånboksp.|Garant|80-120 g|15,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/d11e6845-c57d-4459-90fa-6b8fc0357e87/thumb300p.jpeg
+Rengöringsspray|Ajax|0,75-1 l|28,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/4d16fcfd-8658-42fc-96b5-578a8908a61d/thumb300p.jpeg
+Risgröt, rullpack|Felix|500 g|25,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/d4371bde-586d-476a-ebdf-08d47f3c1412/thumb300p.jpeg
+Rödbetssallad|Manuella disken||5,95|hg|||||1|
+Rödbetssallad|Eldorado|200 g|10,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/7abbcc42-50e7-408d-81c5-12343383c91f/thumb300p.jpeg
+Salami Magnifico-, skivad|Negroni||24,95|hg|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/926b3834-328d-4141-d97d-08d4a1776a57/thumb100p.jpeg
+Sill i småglas|Garant|110-220 g|10,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/07656be5-30ad-427a-a32f-9af97d11c5ea/thumb300p.jpeg
+Snacks|OLW|200-275 g|39,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/a558c787-609e-4ba0-f731-08d47f3c1412/thumb300p.jpeg
+Ströbröd, eko|Garant EKO|400 g|16,95|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/aef86903-0eb4-439c-48b2-08d47f3b722d/thumb300p.jpeg
+Sås|Eriks|1,7-2,3 dl|22,95|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/3b45a107-fb34-452b-9358-356940b95e2f/thumb300p.jpeg
+Sås Kebab-|Schysst käk|2,5 dl|44,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/eea033d8-cbeb-47ea-88aa-c0b58bd89ea2/thumb300p.jpeg
+Tomat, krossad/passerad, tetrapack, eko|Garant EKO|390 g|11,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/19061682-39d1-4ff8-95e3-fd57af02c347/thumb300p.jpeg
+Tulpaner, 12-p|Sverige||99,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/51752b1e-fbb9-4042-a0ed-2314127f39cf/thumb100p.jpeg
+Vatten, kolsyrat, 12-p|Loka||35,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/185431d8-33ae-4b34-ae78-bf50fb49a860/thumb300p.jpeg
+Vegobullar/Vegofärs|Garant|850-900 g|49,95|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/81d61ccf-1f0f-4f43-923f-cc800a91864c/thumb300p.jpeg
+Vesterhavsost, eko|Thise Mejeri||34,95|hg|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/fc47a184-6d66-4b04-b5cc-d89aef3536ab/thumb300p.jpeg
+Västerbottensost, lagrad|Norrmejerier|450 g|89,95|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/fa9026ba-53fe-478d-7669-08d535f00adf/thumb300p.jpeg
+Äpple Aroma/Ingrid Marie/Rubinola/Santana|||25,00|kg|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/0288bcb8-2c44-4f09-ff67-08d4ca8f0092/thumb300p.jpeg
+Ölkorv|Ridderheims|50 g|25,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/9ea31ef7-644f-43e2-a0ae-5e90301abc15/thumb300p.jpeg
 # BUTIK: ÖoB Trollhättan
-Allrengöring|Klorin|1,5 l|30,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/ce692cb5-7383-4fd9-4191-08d7e1df2c06/thumb100p.jpeg
-Batteri|Voltage Power|10-p|50,00||||||2|
-Batteri|Varta|12-p|149,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/6b66fe53-8360-4363-a5ab-d1053cd892ab/thumb100p.jpeg
-Batteri|Voltage Power|24-p|59,00|frp|||||1|
-Blockljus|6-p||150,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/43162371-043d-4669-bd1b-601d32a871eb/thumb100p.jpeg
-Chips|Pringles|165 g|25,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/ef47ffae-b6a1-435a-8c3f-e4e933c75702/thumb100p.jpeg
-Chokladask|Jakobsen|370-520 g|109,00|frp|||||1|
-Chokladask|After Eight||59,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/16c897f6-b080-4963-b501-08d875456128/thumb100p.jpeg
-Chokladask Dumle/Geisha|Fazer||149,00||||||3|https://mpk-product-images.s3.eu-north-1.amazonaws.com/3dacff7a-21be-4dbd-4856-08d8487d8491/thumb100p.jpeg
-Chokladask Finest Selection|Merci|400 g|112,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/cf769642-ec68-472b-98db-adba138188f0/thumb100p.jpeg
-Chokladask Klassiker|Fazer|250 g|79,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/2a6459d6-83d0-48c6-89f5-db899fe008e9/thumb100p.jpeg
-Chokladask Merry Christmas Green|Elit|158 g|75,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/f60194d6-c209-4c74-941e-0ad4e631244f/thumb100p.jpeg
-Chokladask Sjöfrukter|Con Amore|250-500 g|55,00|frp|||||1|
-Chokladask Toffifee|Toffifee||35,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/e185186f-87a4-40fe-6eaa-08d535f00adf/thumb100p.jpeg
-Chokladtomte|60-150 g||10,90|frp|||||1|
+Allrengöring|Effekt|5 l|69,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/b37c4bb3-ceed-4e62-9382-823782b25057/thumb300p.jpeg
+Allrengöring|Effekt|5 l|59,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/b37c4bb3-ceed-4e62-9382-823782b25057/thumb300p.jpeg
+Aluminiumfolie/Ugns- & Grillfolie|||24,90|frp|||||1|
+Avfallspåse|Quick|50-p|34,90|frp|||||1|
+Avfallspåse|Saplex|15-50 p|19,90|frp|||||1|
+Avfallspåse|Quick|20-p|10,00|frp|||||1|
+Bakplåtspapper/Plastfolie|||30,00||||||3|https://mpk-product-images.s3.eu-north-1.amazonaws.com/a6efbd1e-3f99-43a7-85db-6b8505a085a3/thumb300p.jpeg
+Chips|Gårdschips|150 g|40,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/9c4c8c8b-6cad-4603-9494-08d47f4192ef/thumb300p.jpeg
+Chokladask|After Eight||59,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/16c897f6-b080-4963-b501-08d875456128/thumb300p.jpeg
+Chokladask|Elit|507 g|179,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/954210ee-1731-4c17-a865-2023c09eae7e/thumb300p.jpeg
+Chokladask|Jakobsen|370 g|99,00|frp|||||1|
+Chokladask|Terry's|145 g|49,90|frp|||||1|
+Chokladask|Jakobsen|520 g|129,00|frp|||||1|
+Chokladask Finest Selection|Merci|400 g|112,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/cf769642-ec68-472b-98db-adba138188f0/thumb300p.jpeg
+Chokladask Guld|Anthon Berg|305 g|79,00|frp|||||1|
+Chokladask Toffifee|Toffifee||35,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/e185186f-87a4-40fe-6eaa-08d535f00adf/thumb300p.jpeg
+Chokladask, 15-p|Ferrero Collection|172 g|89,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/80ebe83b-7466-4c37-ff82-08d7b0190e02/thumb300p.jpeg
+Chokladbox|Fazer||149,00||||||3|
+Chokladkaka|Marabou|160 g|100,00||||||5|https://mpk-product-images.s3.eu-north-1.amazonaws.com/ec2fa1e4-2bca-470b-bb59-1b0fbcec9596/thumb300p.jpeg
 Chokladtryffel Belgisk|150 g||50,00||||||2|
-Cider|Herrljunga|1,5 l|42,90|frp|||||1|
-Dadlar, smaksatta|Dave & Jon's|100-125 g|30,00||||||2|
-Digestivekex|McVitie's|250-400 g|26,00||||||2|
-Energidryck, burk, 24-p|Monster Energy||249,00|frp|||||1|
-Fläckborttagningsmedel|Vanish||49,90|frp|||||1|
-Fond|Bong Touch of Taste|1,8 dl|31,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/7c49ae91-ab16-4688-eaeb-08d47f3c1412/thumb100p.jpeg
-Frukt, konserv|Foodelicious|170-312 g|25,00||||||2|
-Fruktdryck|Kiviks Musteri|1,5 l|28,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/9fa3852a-701c-4a9d-9043-08d47f4192ef/thumb100p.jpeg
-Godispåse Juleskum|Cloetta|100 g|22,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/4175f09a-cc7a-49f3-37b9-08d4985afd7b/thumb100p.jpeg
-Gravljus|||49,90|st|||||1|
-Gravljus m. lock, budskap|||29,90|st|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/fbdd7c75-75ef-4fb0-a0a1-57a41af94ce4/thumb100p.jpeg
-Gravljus, hjärta|||49,90|st|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/fbdd7c75-75ef-4fb0-a0a1-57a41af94ce4/thumb100p.jpeg
-Gravlykta|||129,00|st|||||1|
-Halstablett, 3-p|Fisherman's friend||34,90|frp|||||1|
-Handdiskmedel|Yes|1,25 l|59,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/9453a318-0e59-4fb9-b811-af7982257e8d/thumb100p.jpeg
-Hasselnötscreme|Nutella|1 kg|89,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/ad4bfd2f-4ea3-4540-0299-08d4ca8f0093/thumb100p.jpeg
-Julgrupp|||99,90|st|||||1|
-Julmust, original/light, 12-p|Nygårda||55,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/028719ee-6ea5-4897-a233-6c76a4f371bb/thumb100p.jpeg
-Julstjärna|||39,90|st|||||1|
-Julstrumpa m. godis|258 g||39,90|frp|||||1|
-Julstrumpa m. godis|159 g||24,90|frp|||||1|
-Kaffe, hela bönor|Gimoka|1 kg|144,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/054c1fb8-fda2-42bd-8cd4-2e31489241b1/thumb100p.jpeg
-Kronljus|20-p||99,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/eebde60f-a591-4253-a1e9-ee029172c735/thumb100p.jpeg
-Krydda i glasburk|Mia Lykke|90-190 g|29,90|frp|||||1|
-Lösviktsgodis|||7,99|hg|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/7c8ad48b-933c-4a5b-ae1a-80e7fc55a3d2/thumb100p.jpeg
-Marschall|2-p||19,90|st|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/0fbab9d3-998d-4dd1-b48f-08d8030ab660/thumb100p.jpeg
+Chokladtub Tryffel|Baileys|320 g|132,90|frp|||||1|
+Cider, äpple|Herrljunga|1,5 l|42,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/c261f604-a240-4ce9-82a3-f0e03a90e350/thumb300p.jpeg
+Dadlar, färska|Fontana|500 g|36,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/d147bb16-8eb2-4a79-22ed-08d4985afd7b/thumb100p.jpeg
+Duschcreme|Soft|750 ml|29,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/9cdc9db0-a68c-4807-a576-9889a526d9e2/thumb300p.jpeg
+Engångsartiklar|||99,00||||||5|
+Engångsmugg, papper|||19,90|frp|||||1|
+Flergångsbestick, silverfärgade|10-p||50,00||||||3|
+Flergångsglas, plast|6-8-p||39,90|frp|||||1|
+Folieform/Uppläggningsfat|||19,90|frp|||||1|
+Fryspåse|Basic|15-40-p|25,00||||||4|
+Fryspåse/Plastpåse Zip-/Överdragshätta|||25,00||||||2|
+Godisask|Raffaello|150 g|59,90|frp|||||1|
+Godispåse Juleskum|Cloetta|100 g|22,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/4175f09a-cc7a-49f3-37b9-08d4985afd7b/thumb300p.jpeg
+Gravljus|||29,90|frp|||||1|
+Hasselnötscreme|Nutella|1 kg|89,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/ad4bfd2f-4ea3-4540-0299-08d4ca8f0093/thumb300p.jpeg
+Julgrupp|||99,90|st|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/101c7357-3ed8-45dc-3005-08d65e27a147/thumb300p.jpeg
+Julmust/Läsk/Lättöl/Tonic Water/Vatten, kolsyrat, 20-p|20x33 cl||79,00|frp|||||1|
+Kaffe|Gevalia|450 g|699,00||||||12|https://mpk-product-images.s3.eu-north-1.amazonaws.com/813132e6-8cc8-47db-9fb5-d9dfc837e87f/thumb300p.jpeg
+Ketchup/Majonnäs|Heinz|0,8-1,35 kg|36,90|frp|||||1|
+Kex|Biscutis|200 g|23,90|frp|||||1|
+Kex|McVitie's|255-400 g|26,00||||||2|
+Kex, mini|Gullón|250-350 g|18,90|frp|||||1|
+Kexchoklad, 8-p|Cloetta||59,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/589b962f-dd56-4176-99f8-12e87c885e4b/thumb300p.jpeg
+Konserver|Mediteran|0,5-1,6 kg|22,90|frp|||||1|
+Läsk, 4-p|Coca-Cola||49,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/7b7c75aa-b0a3-4e2c-8a3b-4a1c842ac1ed/thumb300p.jpeg
 Marsipantårta i ask|Anthon Berg||89,00||||||2|
-Maskindisk All in 1 Power/Ultimate|Finish|60-76-p|89,00|frp|||||1|
-Nötmix|Estrella/OLW|175-200 g|29,90|frp|||||1|
-Papper Hushålls- Blossom|Grite|4-p|99,00||||||3|
-Papper Hushålls-/Papper Toa-|Delicate|8-16-p|50,00|frp|||||1|
-Papper Toalett- Blossom|Grite|32-p|99,00|frp|||||1|
+Oliver, 3-p|Fontana||32,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/6952c2e3-5db3-49b8-60ce-08d7460cd12c/thumb300p.jpeg
+Papper Hushålls-|Maxi||100,00||||||3|
+Papper Hushålls-|Lambi|4-p|99,00||||||3|https://mpk-product-images.s3.eu-north-1.amazonaws.com/f08d3857-3d99-4be5-bc77-8eced2e1e9d3/thumb300p.jpeg
+Papper Toalett-|Lambi|24-p|99,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/3151d470-1fb4-4f8c-b24f-5ba4bc82308e/thumb300p.jpeg
+Pappershållare Torkpapper|Maxi|2-p|100,00||||||2|
+Pasta|Barilla|500 g|50,00||||||5|https://mpk-product-images.s3.eu-north-1.amazonaws.com/632996ab-004b-41fd-53ce-08d569d56bbf/thumb300p.jpeg
 Pepparkakor, original/saffran|Annas|300-450 g|27,90|frp|||||1|
-Power Mousse spray/Toalettrengöring WC gel|Klorin|500-750 ml|49,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/a9e69d84-b8c7-4d35-9188-08d47f4192ef/thumb100p.jpeg
 Rosor|8-p||120,00||||||2|
-Rågsikt/Vetemjöl/Vetemjöl Special|Ramlösa Kvarn|2 kg|25,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/5950dc2c-4b82-4076-bb05-6edf598a4d23/thumb100p.jpeg
-Saffran|Kockens|0,5 g|29,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/e792c847-37f9-455a-7967-08d49846e02b/thumb100p.jpeg
-Snabbkaffe|Nescafé|180 g, 20-p|49,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/7a427382-f2c2-4fc7-a151-3ee3e61da308/thumb100p.jpeg
-Snack Crackers|100 g||20,00||||||2|
-Snacks|40-250 g||10,00|frp|||||1|
-Toalettrengöring Block|Duck|2-p|35,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/471834fe-487e-4e21-e58f-08d47f3c1412/thumb100p.jpeg
-Tvättmedel Essential, flytande/pulver|A+|3,2 l, 4.42 kg|99,00|frp|||||1|
-Tvättmedel, flytande|Via|840 ml|39,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/778a3986-a811-4f46-ab83-5cee323e9e62/thumb100p.jpeg
-Tvättmedel, flytande/kapsel|Effekt|4 l, 50-p|89,90|frp|||||1|
-Tvättmedel, kapsel|Via|40-p|119,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/94a3aebc-7298-4cf8-1102-08d7c3ffaac6/thumb100p.jpeg
-Tvättmedel, pulver|Effekt|8 kg|109,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/ae41d785-45c7-48e5-a4cd-e6a4e1cce52e/thumb100p.jpeg
-Värmeljus|40-p||140,00||||||2|
+Schampo, normal|Barnängen|1 l|54,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/b0f56f30-5ed7-4ccd-bd9b-13eecc82a42a/thumb300p.jpeg
+Sköljmedel|OXO|1,8 l|29,92|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/af809fb8-46ce-47d2-9ad4-344ff087a576/thumb300p.jpeg
+Sköljmedel|Comfort|762 ml|100,00||||||4|https://mpk-product-images.s3.eu-north-1.amazonaws.com/a0ccef6b-b7ed-4c6f-ad91-fd799c7f9ecf/thumb300p.jpeg
+Snack Crackers|100 g||10,00|frp|||||1|
+Snacks|Estrella|150-275 g|25,00|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/dd05c135-35b1-4a31-9a37-fcc22e1891f9/thumb300p.jpeg
+Städservetter|Effekt|40-80-p|29,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/61a96be5-3e7c-44b9-8e15-72c35e2220a1/thumb300p.jpeg
+Såpa, grön|Effekt|4 l|59,90|frp|||||1|
+Toalettrengöring WC Rent|Effekt|750 ml|30,00||||||2|https://mpk-product-images.s3.eu-north-1.amazonaws.com/ab4718c6-7699-4bc8-af73-d2ffb123c075/thumb300p.jpeg
+Tonic Water|Schweppes|33 cl|25,00||||||3|
+Tvål Pump-|Soft|500 ml|19,90|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/cceb49f4-0708-49b3-a8d8-8a939598c788/thumb300p.jpeg
+Tvättmedel Universal|OXO|5 kg|74,93|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/91aa1e29-65d3-4412-9482-66d7b044f559/thumb300p.jpeg
+Tvättmedel, flytande|OXO|3 l|74,93|frp|||||1|https://mpk-product-images.s3.eu-north-1.amazonaws.com/fa69f87e-2f56-4839-9474-19f90ae3c8f9/thumb300p.jpeg
+Tvättmedel, kapsel|OXO|28-p|59,93|frp|||||1|
